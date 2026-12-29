@@ -1,0 +1,29 @@
+% The rigid insertion is empty in the first table.
+\newcommand{\AtlasTable}{%
+\small\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.23}%
+\begin{tabularx}{\linewidth}{@{}l l >{\hsize=.97\hsize\linewidth=\hsize}L >{\hsize=1.03\hsize\linewidth=\hsize}L r@{}}
+\toprule
+\textbf{Placement}&\textbf{Layout}&\textbf{Reference geometry}&\textbf{Current geometry and scope}&\textbf{Proof}\\
+\midrule
+\AtlasBody
+\bottomrule
+\end{tabularx}}
+\newcommand{\AtlasBody}{%
+$\F0$, nonrigid & Uniform & Any fixed direction. & Fixed direction along $\mathbf{F}N$. & \S\ref{sec:fam0}\\[2pt]
+& $\mathrm P$ & Lines in planes normal to a principal axis. & Parallel lines on each plane. Any multiplicities. & \S\ref{sec:fam0}\\[2pt]
+$\F0$, double & Mixed & Parallels or circles in plan. Tilt may vary across them. & Straight lines or helices. Free center for circles in projection. & \S\ref{sec:fam0}\\[2pt]
+& Planar & Planar solution of \eqref{eq:flatprojector} repeated in height. & Uniformly rescaled planar drawing. Smooth matching as in the text. & \S\ref{sec:fam0}\\
+\midrule
+$\F1$ & Normal & $E_1$ across the planes. & Radial lines. & \S\ref{sec:fam1}\\
+& $\mathrm P$ & Inclination $\eta(X_1)$. & Tangents on cylinders. & \S\ref{sec:fam1}\\[2pt]
+$\F2$ & Normal & $E_R$ across the shells. & Straight lines along $e_1$. & \S\ref{sec:fam2}\\
+& $\mathrm R$ & Inclination $\eta(R)$. & Parallel lines on each plane. & \S\ref{sec:fam2}\\[2pt]
+$\F3$ & Normal & $E_R$ across the shells. & Radial lines off the axis. & \S\ref{sec:fam3}\\
+& $\mathrm R$ & Inclination $\eta(R)$. & Helices or their limits. Axis rule \eqref{eq:axis}. & \S\ref{sec:fam3}\\[2pt]
+$\F4$ & Normal & Spherical radius. & Spherical radius only. & \S\ref{sec:fam4}\\
+\midrule
+$\F5$, nonaffine & $\mathrm Q$ & Fixed angle to a radius in each horizontal plane. & Fixed angle given by \eqref{eq:polarimage}. & \S\ref{sec:fam5}\\
+& Axial & $E_Z$. & Axial lines for all $K$. & \S\ref{sec:fam5}\\[2pt]
+$\F5$, $K=0$ & $\mathrm R$ & Inclination $\eta(R)$. & Tangents on cylinders. & \S\ref{sec:fam5}\\
+& Meridian & Normalized pullback in \eqref{eq:meridian}. & Rotated meridian drawing if $E^2=A_r^2\ne A_r^2 M^2$. & \S\ref{sec:fam5}\\
+\AtlasRigidRows}

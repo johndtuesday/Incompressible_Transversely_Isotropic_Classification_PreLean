@@ -1,0 +1,48 @@
+\clearpage
+\section{Copying over planes and cylinders}\label{sec:twolayers}
+\crumb{Identical tractions on every plane of the stack}
+\subsection{A tilted stack}
+Take the translations $T_y,T_z$. Write $N=(f,U)$, with $f$ the $x$ component and $U$ the pair of components in the plane, all depending only on $x$. Primes here denote $x$ derivatives. The force is $((f^2)',(fU)')$. Integrating the first component gives $p=f^2+h(y,z)$. Thus $(fU)'$ is a function of $x$ alone and is also the planar gradient of $h$. It must be a constant pair $A$. For an arbitrary constant pair $B$ the prescription is
+\begin{equation}\label{eq:tplan}
+     fU=Ax+B,\qquad p=f^2+A\cdot(y,z)+p_0 .
+\end{equation}
+Conversely substitution verifies equilibrium. We give the full rule for taking the roots of \eqref{eq:tworoot} below. The two marks $L(x_1),L(x_2)$ on distinct planes already determine the affine law. Alternatively choose the directions there and take their products.
+
+\run{One loading, two drawings.} In \fg{pairplanes} take $L=(a x,0)$ in the $(y,z)$ plane, with $a>0$. Let $\alpha=\tfrac12\arcsin(2ax)$ on $|2ax|<1$. Both
+\[
+ N_1=(\cos\alpha,\sin\alpha,0),\qquad
+ N_2=(\sin\alpha,\cos\alpha,0)
+\]
+supply this traction component. With $p_0=0$ the \emph{entire} traction on every cut of normal $e_x$ is $(-ay,ax,0)$ in both drawings. The pressures differ. The tractions on other cuts need not agree. Both counts are exactly two. The direction varies and the lines do not all lie in the planes.
+
+Start at the gold dot on $x=0$. In the first drawing the fiber crosses that plane normally, with $\dd y/\dd x=\tan\alpha$. In the second it stays on the plane. On neighboring fibers $\dd x/\dd y=\tan\alpha$ and the sign of $x$ cannot change. The parameter $a$ is the initial rate at which the first direction turns with distance from the plane. It also controls how quickly the second family fans out.
+
+\run{What can be recovered from a cut.} Suppose instead we prescribe the full arrow on a single plane, say $x=0$. It fixes $B$. To choose the direction on every neighboring plane with $f\ne0$, we need only the planar pressure gradient $A$ and the choice of root at the mark, provided $|B|<1/2$. For $B=0$ the distinction between zero and nonzero $A$ matters. For a tangent arrow, $A=0$ leaves a whole angle function free. With $A\ne0$ that arrow must be parallel to $A$, since $U$ is parallel to $A$ on every neighboring plane.
+
+\readmark{fig:pairplanes}\lowplate[.97]{pairplanes}{Unit directions and their fibers in $z=0$ for $a=0.45$. The middle cut $x=0$ is dotted on the left and coincides with a fiber on the right. Gold follows the fiber through the origin. Both families are copied by the two translations within the cuts.}
+
+\clearpage
+\crumb{The two traction components on a cylinder}
+\subsection{Inclinations within and across cylinders}
+In the helical panel of \fg{sixcounts}, axial translation and rotation copy the material over each cylinder. Could a fiber cross from one such cylinder to another? Take $T_z,R$. Write $N=f e_r+g e_\theta+w e_z$ with components depending only on $r$. Now $f$ measures crossing of the cylinder. Write $q=c_R$, $c=c_{T_z}$ for the pressure rates in \eqref{eq:drift}. Thus $p=q\theta+cz+\Phi(r)$ for a radial profile $\Phi$. Primes denote $r$ derivatives. The radial, circumferential, and axial force components are
+\[
+ (f^2)'+(f^2-g^2)/r,\qquad (fg)'+2fg/r,\qquad (fw)'+fw/r .
+\]
+Indeed the spreading is $f'+f/r$, and the turning of the cylindrical directions adds $(-g^2 e_r+fg e_\theta)/r$ to the bending. Multiply the last two balances by $r^2$ and $r$ respectively and integrate. Thus for constants $C,D$,
+\begin{equation}\label{eq:tcyl}
+ fg=\frac q2+\frac C{r^2},\qquad fw=\frac{cr}{2}+\frac D r,\qquad
+ \Phi'=(f^2)'+\frac{f^2-g^2}{r}.
+\end{equation}
+Here too we can prescribe the two traction components on two distinct cylinders. The expressions determine all four constants. For a crossing fiber draw by integrating $\dd\theta/\dd r=g/(rf)$ and $\dd z/\dd r=w/f$. A zero of $f$ gives a cylinder carrying its own fibers, by uniqueness for the smooth unit field.
+
+\subsection{All branches of the two traction laws}
+In either formula take $L$ to be the indicated pair of products. If $L$ vanishes identically, either the field is normal throughout or it is tangent throughout, by continuity. The normal choices are uniform lines or cylindrical rays. For the tangent choices take \emph{any smooth angle} in the plane, or draw
+\[
+                    N=\cos\beta(r)e_\theta+\sin\beta(r)e_z .
+\]
+On the developed cylinder the angle to the circle is $\beta$. The signed rise is $2\pi r\tan\beta$ when defined. The angle also handles axial fibers. In particular a helix of nonzero rise can belong to either drawing in \fg{leads} with exactly two comparisons, or to the common-inclination drawing in \fg{threeaxis} with three.
+
+For $L$ not identically zero use \eqref{eq:tworoot} with $s=f$. Require $1-4|L|^2\ge0$ on an interval. Take a smooth \emph{signed} square root of this discriminant, add one, and halve. Take a signed square root again to obtain $f$. The remaining components are $L/f$ by continuation. These operations are exhaustive. Indeed a given solution supplies the roots $2f^2-1$ and $f$. Conversely each radicand is analytic and nonnegative. At an isolated zero it factors as an even power times a positive analytic function. A smooth root must take the corresponding half power with a single overall sign across the zero. The identically zero discriminant simply gives $f^2=1/2$. Isolated zeros of $f$ cause no pole since $|L/f|^2=1-f^2$. Analytic division now supplies both components and the undivided equations hold by continuity.
+
+\subsection{A mark on the cylinder axis}
+Choose $w(0)=1$. Rotation forces $q=0$, and boundedness forces $C=D=0$. For $c\ne0$ we get $g=0$, $fw=cr/2$, and the small root for $f^2$. In particular $f=\sin\alpha$ with $\alpha=\tfrac12\arcsin(cr)$ and $w=\cos\alpha$. For $c=0$ take $f=0$, $g=rG(r^2)$ with arbitrary smooth $G$, and $w=\sqrt{1-g^2}$. Indeed on a signed diameter the transverse components are odd and the axial one even by a half turn. A smooth even function of distance is smooth in squared distance up to zero, by Taylor expansion with differentiated remainders. Conversely $r e_r$ and $r e_\theta$ are linear in $x,y$ and $\Phi'$ is smooth odd, so these expressions extend smoothly through the axis.

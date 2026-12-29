@@ -1,0 +1,117 @@
+\section{Layouts without shearing}\label{sec:noshear}\crumb{Layouts without shearing}
+\subsection{The shape of a bundle}
+Cut a small disk perpendicular to a fiber at its center. Go a short way along this central fiber and make a second plane cut perpendicular to it. Each fiber through the disk meets the second plane at a nearby particle. These crossings define a map from one plane to the other. The body has undergone no motion. The map compares \emph{different} particles lying on the same fibers.
+
+Write $s$ for signed arclength on the central fiber from the first cut, $N_*$ for the initial central tangent, and $F_s$ for the crossing map. The scalar equation for hitting the moving plane has derivative one with respect to fiber arclength at the initial center. The implicit function theorem gives a smooth crossing on a common small disk for small $s$.
+
+Let $O$ be the center and $b$ the initial bending. For a nearby point $Y$ in the first plane, differentiate the condition that the vector from the new center to $F_s(Y)$ be perpendicular to the new central tangent. Since $F_s(Y)$ travels along its own fiber,
+\[
+    \left.\partial_s F_s(Y)\right|_{s=0}
+        =\frac{1-b\cdot(Y-O)}{N_*\cdot N(Y)}N(Y).
+\]
+Now differentiate in a transverse unit direction $v$ at $O$. The derivative of the prefactor contributes along $N_*$ and disappears on taking the scalar product with $v$. Hence
+\begin{equation}\label{eq:roundrate}
+ \left.\partial_s\log|\D F_s(O)v|\right|_{s=0}
+            =v\cdot Lv=H+v\cdot Sv,\qquad H=\sigma/2 .
+\end{equation}
+Here $L,S$ are as in Section~\ref{sec:measurements}. The skew part makes no contribution. For $S=0$ an infinitesimal circle stays round to first order. Its area may change.
+
+Compare the two bundles in \fg{roundcuts}. They have the \emph{same} central fiber along the positive $x$ axis. On the cut $x=1$ start with coordinates $(y,z)$. On the cut $x=2$ the answers are
+\[
+ \begin{array}{ll}
+ \text{Rays from the origin} & (2y,2z),\\
+ \text{Rays from the vertical axis} & (2y,z).
+ \end{array}
+\]
+Both are in equilibrium by Theorem~\ref{thm:straight}. Cylindrical rays have transverse rates $1/r,0$. Only the point rays preserve shape.
+
+\readmark{fig:roundcuts}\plate[.99]{roundcuts}{The same circular cut at $x=1$ and two possible images at $x=2$, viewed along the central fiber. The marked diameters start at equal length. Each dot in a given color lies on the fiber through the corresponding dot in the first panel. The three views have the same scale.}
+
+\run{One cut is insufficient.} All the normal entries of Section~\ref{sec:designcuts} have $L=0$ on the disk. For $p_0=\beta y$ with $\beta\ne0$ the explicit solution \eqref{eq:entryangle} has transverse directions $e_x$ and $(0,\cos\psi,-\sin\psi)$ with rates $0$ and $-\sin\psi\,\psi'$. These differ immediately off the disk. Even zero shear together with zero spreading on the whole disk does not suffice.
+
+\subsection{The complete family}
+Everywhere in this section no shear is a requirement on a neighborhood. There is no free profile in the list.
+
+\begin{theorem}[No shearing]\label{thm:round}
+For a smooth layout satisfying \eqref{eq:Euclidean}, the following are locally equivalent.
+\begin{enumerate}
+\item The shear $S$ vanishes throughout.
+\item The layout is one of the four drawings below, up to a rigid choice of coordinates and the sense of the lift. In the radial row $R=|\X-O|$. In the last two rows $r$ is distance to the chosen axis. The potential is given up to a constant, in fixed length units.
+\[
+\begin{array}{lll}
+ \text{Layout}&N&p\\[2pt]
+ \text{Parallel lines}& e_z&0\\[2pt]
+ \text{Rays from a point}&(\X-O)/R&2\log R\\[2pt]
+ \text{Circles about an axis}&e_\theta&-\log r\\[2pt]
+ \text{Helices about an axis}&
+ (r e_\theta+h e_z)/\sqrt{r^2+h^2}&-\tfrac12\log(r^2+h^2)
+\end{array}
+\]
+The center of the rays and the axis of the circles are excluded. In the last row $h$ is a nonzero constant and the axis is regular, with one straight axial fiber.
+\item For every central fiber and every sufficiently short travel along it, the crossing map on a sufficiently small disk is the restriction of a similarity of the two planes. That is, it multiplies \emph{all} distances by a common positive factor.
+\end{enumerate}
+Each drawing in the list satisfies equilibrium.
+\end{theorem}
+
+Here is what makes the last description useful. In a parallel bundle the second section is just a translate. On point rays the normal planes to the central fiber are parallel and all crossings are obtained by dilation from the center, with factor $R_2/R_1$. On circles rotate the entire disk about the axis. For helices rotate it through the same angle $\theta$ and translate it by $h\theta$ along the axis. This motion carries the central tangent and therefore the perpendicular planes with it. Each point travels along its own fiber. Local transversality gives the desired crossing. This proves the last property from the list. Conversely $|\D F_s(O)v|$ then has the same value for every transverse unit $v$, even if the allowed disk shrinks with $s$. Differentiate at zero travel. By \eqref{eq:roundrate} the quadratic form of $S$ is constant on the unit circle, hence zero since its trace vanishes.
+
+\run{A screw through two sections.} In \fg{screwcaps} mark two points at different radii on the first disk. They turn through the same angle. They advance by the same height, even though they travel different arclengths. An outer fiber travels $\sqrt{r^2+h^2}\,|\theta|$. Requiring equal arclengths along all the fibers would give a different comparison.
+
+\readmark{fig:screwcaps}\plate[.99]{screwcaps}{Two cuts normal to the gold helix at their centers. The rim traces and the center travel through the same rotation. The end views use axes carried with the cuts. Only the center tangent has been required to be normal to each cut. The radius of the gold helix is $1.4$, the disk radius $0.42$, and the rise per radian $0.8$.}
+
+\subsection{Spreading and the centers of the spheres}\label{sec:shearcenters}
+We now derive the four drawings from $S=0$. We need one compatibility result, stated here in the language of the drawing.
+\begin{lemma}\label{lem:strictshear}
+On an open neighborhood with $S=0$ and \eqref{eq:Euclidean}, spreading and twist cannot be nonzero at the same particle.
+\end{lemma}
+The calculation in \appFull{F} commutes derivatives in the frame determined by a bent fiber. It excludes simultaneous bending, spreading, and twist on an open patch. This proves the lemma even at a straight particle. Indeed if $\sigma\tau\ne0$ anywhere, it stays nonzero on a ball. Bending must then vanish throughout that ball. But $\grad p=\sigma N$ gives $0=N\cdot\curl(\sigma N)=\sigma\tau$.
+
+Where $H\ne0$ we therefore have the normal surfaces of Theorem~\ref{thm:front}. Use its coordinate $s$ and denote the normal spacing by $g=e^{-p}$. On a surface the derivative of $N$ in every tangent direction $v$ is $Hv$. Thus $N_u=H\X_u$ and $N_v=H\X_v$. Equality of the mixed derivatives makes $H$ constant on the surface. Hence
+\[
+        R=1/H,\qquad C=\X-RN
+\]
+depend only on $s$. These are spherical patches, now with \emph{signed} radius $R$.
+
+A succession of spheres might have moving centers. To see what equilibrium permits, differentiate $\X=C+RN$ at fixed fiber labels. With primes denoting $s$ derivatives, the normal and tangent components give
+\[
+       g=R'+C'\cdot N,\qquad
+       RN'=-C'+(C'\cdot N)N.
+\]
+The second term in differentiating $C'\cdot N$ matters because a particle on the next sphere generally has a different normal. Substitute into $g'=-2g^2/R$ from \eqref{eq:spacing}. Multiplication by $R$ yields
+\begin{equation}\label{eq:centers}
+ RR''+2(R')^2-|C'|^2+(RC''+4R'C')\cdot N+3(C'\cdot N)^2=0 .
+\end{equation}
+At fixed $s$ the normal ranges over an open patch of the unit sphere since $H\ne0$ and the surface is regular. The polynomial vanishes there. Its restriction is real analytic, so it vanishes on the entire sphere. Compare $N$ and $-N$ to remove the linear part. The square of $C'\cdot N$ can be constant on the sphere only if $C'=0$. This proves concentricity. The remaining equation says $(R^2R')'=0$.
+
+Since $R'=g$, we have $\grad H=-H^2N$ wherever $H\ne0$. The identity holds also in the interior of $\{H=0\}$, hence everywhere by continuity. On any smooth path it gives an ordinary scalar equation with unique zero solution from zero data. On a connected ball $H$ is therefore nowhere zero or identically zero. This rules out even a flat join to a nonspreading region. In the spreading case the locally constant center is one center on the connected ball. The fibers are point rays. Direct differentiation gives $b=0$, $L=I_E/R$ for the outward lift at positive radius, and the listed pressure.
+
+\subsection{The rigid velocity in the mass flux}
+There is a short way to treat the remaining case. Set $H=0$ and use the mass flux of the logotropic flow of Section~\ref{sec:euler},
+\[
+                 K=e^{-p}N .
+\]
+Then $\grad p=b$. Write $[N]_\times v=N\times v$. Since $S=0$, the entire derivative of $K$ is skew,
+\begin{equation}\label{eq:shearK}
+ \D K=e^{-p}\left(b\ot N-N\ot b+\tfrac{\tau}{2}[N]_\times\right).
+\end{equation}
+This is the infinitesimal condition for a rigid motion. Indeed differentiating $K_{i,j}=-K_{j,i}$ and cycling indices gives $K_{i,jk}=-K_{j,ik}=K_{k,ij}=-K_{i,kj}$. Hence
+\[
+                  K=v+\omega\times\X
+\]
+with constant vectors $v,\omega$. A nonzero translation gives parallel fibers. For $\omega\ne0$ shift the origin to remove the component of $v$ perpendicular to $\omega$. Take $e_z=\omega/|\omega|$. Dividing $K$ by $|\omega|$ leaves $r e_\theta+h e_z$ with signed rise per radian $h=v\cdot\omega/|\omega|^2$. The division merely changes the additive constant in $p$.
+
+Conversely let $K$ be any such rigid velocity on a ball where it is nonzero. Put $N=K/|K|$, $p=-\log|K|$. Skew symmetry gives $K\cdot\grad|K|=0$ and $(\D K)K=-\grad(|K|^2/2)$. Thus $\divx N=0$ and $\D_N N=\grad p$. The transverse projection of $\D N$ is skew as well. In the screw case $r e_\theta=(-y,x,0)$ is smooth through the axis, and $\tau=2h/(r^2+h^2)$. This proves all assertions in Theorem~\ref{thm:round}.
+
+\run{Two pitches.} Return to \fg{leads} and to D and E of \fg{sixmeasures}. We held the rise of the marked helix fixed. Zero twisting together with zero spreading required the rise on neighboring cylinders to vary as $r^2$ by Corollary~\ref{cor:hel}. Zero shearing requires a common rise on all cylinders when the layout consists of helices. We have now recovered the two alternatives without assuming a cylinder at the outset. In the second case the mass flux itself generates the screw of \fg{motions}.
+
+\run{The information in one curved arc.} Suppose we can specify just one curved fiber and require no shear throughout. Write $k>0$ for its curvature, $n$ for its principal normal, $B=N\times n$ for its binormal, and $m$ for its signed torsion. By the theorem the fiber must be a circle or a circular helix, with constant $k,m$. In either case we can read off the entire local layout from that arc. Indeed
+\[
+      k=\frac{r}{r^2+h^2},\qquad m=\frac{h}{r^2+h^2},\qquad
+      r=\frac{k}{k^2+m^2},\qquad h=\frac{m}{k^2+m^2}.
+\]
+The first two equalities follow by differentiating the unit helix tangent, with $h=0$ allowed. The axis passes through $\X+rn$ in the direction $mN+kB$. To see this, use $n=-e_r$ and substitute the tangent of Theorem~\ref{thm:round}. Reversal changes the sign of the axis vector and gives the same line. Thus there is no further choice of neighboring pitch or axis. One straight fiber could instead be the axis of any of the screw drawings, a ray, or a member of a uniform bundle.
+
+\subsection{The four restrictions in materials design}
+A prescribed vanishing measurement can remove very different kinds of freedom. With no bending we can construct the straight bundles from rows, or choose the source of the rays. With no spreading we can prescribe pitch profiles in cylindrical bands. The varying-curvature family instead uses finitely many data and ordinary integrations. With no twist the initial surface and a spacing function still leave a spatial equation to solve. The planar subfamily uses two angle profiles. With no shear the four drawings of Theorem~\ref{thm:round} need only geometric parameters.
+
+These answers concern whole neighborhoods. They also overlap. A circular layout has bending and lacks the other three measurements. The screw layout has twist even on its straight axial fiber. Point rays spread but have none of the other three measurements. All four shear-free drawings have a further feature. There are motions that carry the entire layout into itself. How much of a drawing can we determine by requiring such comparisons from the start?

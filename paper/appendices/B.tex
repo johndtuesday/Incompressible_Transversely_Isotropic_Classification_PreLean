@@ -1,0 +1,119 @@
+\FloatBarrier
+\paperappendix{Family 5. Which inclinations survive logarithmic shear?}\label{app:B}\crumb{Appendix B. Family 5. Which inclinations survive logarithmic shear?}
+The rank bound in \appFull{A} still leaves room for one varying reading on a sheet. Here we test whether adjacent sheets can sustain even that variation. A cylindrical sheet permits one inclination per cylinder. A sheet standing over a genuine spiral leaves only the spiral and the axial direction. Keep the notation of \appFull{A}. We shall need the sheet bound only on a hypothetical open set where $(m,n)\ne(0,0)$. Here $\phi$ is a coordinate on each sheet, and we can restrict to $gh\ne0$. By Lemma~\ref{lem:sheet} the variation of $T$ along a level of $\phi$ in a sheet is zero. Using $\phi$ as one sheet coordinate gives $T=T(u,\phi)$ with a smooth function on the right. Set $\lambda=T_\phi$. Then \eqref{eq:sheetT} gives
+\begin{equation}\label{eq:inverse}
+  (\lambda\unit-\mathcal A)\binom{m}{n}=d v_0,\qquad
+  \Delta=\det(\lambda\unit-\mathcal A)=\lambda^2+T^2-1 .
+\end{equation}
+In this appendix $\unit$ in \eqref{eq:inverse} is the two-dimensional identity.
+
+\subsection{Circular cylinders}
+Suppose $d=0$. The nonzero pair $(m,n)$ gives $\lambda^2+T^2=1$. Write $m+\I n=\rho e^{\I\beta}$, $\rho>0$. On complex numbers the action of $\mathcal A$ is conjugation followed by multiplication by $e^{2\I\phi}$, plus multiplication of the original number by $\I T$. Hence
+\[
+ e^{2\I\beta}=e^{2\I\phi}(\lambda+\I T),\quad
+ \mathcal K m=\lambda m,\quad \mathcal K n=(1+\lambda)n,\quad
+ \mathcal K\beta=\sin\beta\cos\beta .
+\]
+On a patch with $\lambda\ne0$, differentiation at fixed $u$ gives $\lambda_\phi=-T$. Thus the phase of $\lambda+\I T$ has $\phi$ derivative one, and for a smooth $B_0(u)$,
+\[
+ \beta=3\phi/2+B_0(u),\qquad T=\sin(\phi+2B_0).
+\]
+Substituting into $\mathcal K\beta$ requires
+\[
+ \tfrac32\sin(\phi+2B_0)+B_0'=\tfrac12\sin(3\phi+2B_0)
+\]
+on an interval in $\phi$ at fixed $u$. The different frequencies preclude this identity. If $\lambda$ vanishes throughout the patch then $T=\pm1$, $\beta=\phi+\text{constant}$ and the same equation for $\mathcal K\beta$ equates a constant to a nonconstant function. Hence $m=n=0$ everywhere. Since $u=\log r$ here, every remaining inclination depends only on $r$. Conversely such a field has force $-\cos^2\psi\,e_r/r$ when the tangent is measured from $e_\theta$, so every profile works.
+
+\subsection{The singular matrix for an oblique axis}
+Now $cd\ne0$. Suppose $\Delta=0$ on an open patch. Multiplying the undivided equation by $\lambda\unit+\mathcal A$ gives $(\lambda\unit+\mathcal A)v_0=0$, since $\mathcal A^2=(1-T^2)\unit$. Consequently
+\[
+                0=\det[v_0,\mathcal A v_0]=T(T^2-g^2).
+\]
+The identity $T=0$ on a patch would give $\lambda=0$ and $\Delta=-1$. On a smaller patch $T=\epsilon g$, $\lambda=\epsilon h$ with $\epsilon=\pm1$. Integrating $\partial_u\phi=\epsilon\sin\phi$ at fixed $v,z$, put
+\[
+ R_0=e^u,\quad \rho=e^{-dv},\qquad
+ \tan(\phi/2)=R_0^\epsilon U(v,z),\qquad
+ A_1=U_v/U,\quad A_2=\rho U_z/U .
+\]
+Then $U\ne0$, $m=g A_1$, $n=gR_0 A_2$. The first row of \eqref{eq:inverse} divided by $g$ is
+\[
+      (\epsilon h-C)A_1-(S-\epsilon g)R_0 A_2=d(\epsilon-h).
+\]
+Clear common nonzero factors. For $\epsilon=-1$ the constant and quadratic coefficients in $R_0$ give, respectively,
+\[
+      UA_2+d+3A_1=0,\qquad -3UA_2+d-A_1=0.
+\]
+For $\epsilon=1$ they give
+\[
+       d-3A_1+A_2/U=0,\qquad d+A_1-3A_2/U=0.
+\]
+Thus $U_v=\epsilon dU/2$ and $U_z=dU^{1+\epsilon}/(2\rho)$. Their mixed derivatives differ by $-3d^2 U^{1+\epsilon}/(4\rho)$ in the order $(U_v)_z-(U_z)_v$. This excludes an open singular patch. It remains to rule out a smaller box with $\Delta\ne0$.
+
+\subsection{The axial derivative and a common vertex}
+On this box \eqref{eq:inverse} makes both $m,n$ functions of $u,\phi$. We examine $n$ before dividing by it. If $n=0$ throughout an open box, $\phi$ is independent of $z$. The first two rows of \eqref{eq:sheetP} then make $P_z$ a function of $z$ alone. The last row makes it a constant, say $p_0$. Thus
+\[
+          g_v-dg=r p_0,\qquad
+          g=A_1(u)e^{dv}+A_2(u)e^{-dv}.
+\]
+The second rate equation in \eqref{eq:sheetT}, multiplied by $h^2$ and using $g_u=hT$, $g_v=hm$, yields
+\[
+           (g_u+2g(1-g^2))g_v-dg^2(1-g^2)=0 .
+\]
+The coefficients of $e^{4dv}$ and $e^{-4dv}$ are $-dA_1^4$ and $3dA_2^4$. Both must vanish, contrary to $g\ne0$.
+
+Restrict therefore to $n\ne0$ and set $x=m/n$. Since $[\mathcal D,\mathcal E]\phi=-dn$ we get $mn_\phi-nm_\phi=-dn$. Consequently
+\[
+           \mathcal E x=d,\quad \mathcal D x=dx,\quad \mathcal K x=-x .
+\]
+The last equality uses $\mathcal K m=\lambda m$, $\mathcal K n=(1+\lambda)n$. All three derivatives of $z-rx/d$ are zero. For a single constant $z_*$,
+\[
+                         x=d(z-z_*)/r .
+\]
+So the levels of this derivative ratio are cones with a common vertex, including the limiting plane. In coordinates $(u,v,x)$ the operators become
+\[
+ \mathcal K=\partial_u-x\partial_x,\qquad
+ \mathcal D=\partial_v+dx\partial_x,\qquad
+ \mathcal E=d\partial_x .
+\]
+Now $\partial_v\phi=m-xn=0$ at fixed $u,x$. Write $\phi=\Phi(u,x)$, so $n=d\Phi_x\ne0$. The three ordinary partial derivatives of $P$ obtained from \eqref{eq:sheetP} are independent of $v$. Thus $P_v$ is constant by commutation. Put $P_v=d(a-1)$ with constant $a$ in the rest of this appendix.
+
+\subsection{The pressure on the cones}
+With $A=(1-x^2)h-2xg$, $B_0=xh+g$, and $M_0=h-xg$ the three pressure equations become
+\begin{equation}\label{eq:cone}
+ A\Phi_x=a+M_0,\qquad P_x=B_0\Phi_x-g,\qquad P_u=xP_x-1-h .
+\end{equation}
+If $A=0$ on a box, $(h,g)=\pm(2x,1-x^2)/(1+x^2)$, giving $M_0=\pm x$. The first row would make $a=\mp x$ on an interval. Restrict to $A\ne0$.
+
+Treat $x,\phi$ as independent arguments for the functions
+\[
+ f=\frac{a+M_0}{A},\qquad V=\frac{aB_0+x}{A},\qquad
+ W=xV-h,\qquad \mathcal D_x=\partial_x+f\partial_\phi .
+\]
+The identity $B_0M_0-gA=x$ gives $\Phi_x=f$, $P_x=V$, $P_u=W-1$. Put $L=V_\phi$ and $J=\mathcal D_x W$. Commutation yields $L\Phi_u=J$ and $(\Phi_u)_x=f_\phi\Phi_u$. Differentiate the first relation along $x$ and multiply by $L$. Without dividing by $L$ this gives
+\[
+              L\mathcal D_x J-J\mathcal D_x L-JL f_\phi=0 .
+\]
+If $\Phi_u$ were nonzero at one point, the image in $(x,\phi)$ would contain an open set. After denominators are cleared, a polynomial in $x$ with trigonometric polynomial coefficients would vanish identically. At $x=0$ with $h\ne0$, multiplying the displayed rational expression by $h^5$ gives
+\[
+ h^5+8ah^4+(12a^2-1)h^3+(6a^3-5a)h^2-6a^2h-3a^3 .
+\]
+Its leading coefficient is one. Thus $\Phi_u=0$ throughout, whence $\mathcal D_x W=0$, and $W=b_0$ is constant on the solution.
+
+\subsection{The remaining polynomial identity}
+Let $t=\tan(\Phi/2)$ on a small interval and $w=1+t^2$. Set $(A_*,B_*,M_*)=w(A,B_0,M_0)$ with $(h,g)=(1-t^2,2t)/w$. The identity $W=b_0$ and its derivative along the solution give two polynomials vanishing at the same finite $x$,
+\[
+ F=(b_0 w+1-t^2)A_*-xw(aB_*+xw),\qquad
+ G=2A_* F_x+w(aw+M_*)F_t .
+\]
+Their degrees in $x$ are bounded by two and three. Use descending coefficients with leading zeros retained, three shifted rows of $F$ followed by two of $G$. Multiplication by the column of powers from $x^4$ down to $1$ proves that the determinant vanishes even at a degree drop. Expansion gives
+\[
+ -4w^6\big((a-1)t-a-1\big)\big((a-1)t+a+1\big)Q(t).
+\]
+Neither linear factor can vanish identically. As $\Phi_x\ne0$, $t$ spans an interval. Hence $Q$ vanishes identically. Its two outer coefficients are
+\begin{align*}
+ [t^0]Q&=(b_0+1)(a+b_0+2)^2(a+2b_0+4)^2,\\
+ [t^{10}]Q&=(b_0-1)(a+b_0-2)^2(a+2b_0-4)^2 .
+\end{align*}
+Intersecting these lines gives only $\pm(3,-1)$, $\pm(6,-1)$, and $\pm(8,-6)$ as $(a,b_0)$. For these three pairs of possibilities $|Q(1)|$ is respectively $96$, $12192$, and $20736$. These polynomial calculations are reproduced in \href{https://github.com/johndtuesday/Incompressible_Transversely_Isotropic_Classification_PreLean/blob/main/verification/code/branches.py}{\texttt{code/branches.py}}. Evaluation at $t=1$ uses the polynomial identity and places no restriction on the geometric range of the angle.
+
+This contradiction disposes of a varying sheet. Therefore $m=n=0$ everywhere. In the oblique case $\mathcal E T=0$ and the last row of \eqref{eq:sheetT} gives $dg^2=0$. The only directions are $\ell$ and $e_z$. The first has force $(-cb-d\ell)/r$, with a local potential linear in $\log r$ and $\theta$. The second has zero force. Together with the circular and meridian calculations this completes Lemma~\ref{lem:rotating}.

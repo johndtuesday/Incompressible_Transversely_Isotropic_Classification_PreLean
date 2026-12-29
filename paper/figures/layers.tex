@@ -1,0 +1,21 @@
+\begin{tikzpicture}[
+  x=1cm,y=1cm, every node/.style={font=\small,align=center},
+  test/.style={draw=navy,rounded corners=2pt,fill=wash,inner sep=5pt},
+  yes/.style={draw=teal,text=teal,rounded corners=2pt,inner sep=5pt},
+  branch/.style={-{Latex[length=2mm]},draw=navy,line width=.55pt}]
+\node[test] (shear) at (0,0) {Zero shear on the layer\\$\Pi Dn=0$};
+\node[yes] (n) at (-4,-1.7) {Normal line\\$k=\pm n$};
+\node[test] (t) at (1.6,-1.7) {Tangent line\\$k\cdot n=0$};
+\node[test] (force) at (1.6,-3.14) {Zero force along the layer\\$\Pi\operatorname{div}D=0$};
+\node[yes] (normal) at (-4,-5.99) {Planes, cylinders\\and spheres};
+\node[test] (par) at (1.6,-4.6) {Parallel tangent field};
+\node[yes] (good) at (-.65,-5.99) {Plane or cylinder\\one angle per layer};
+\node[test,draw=clay,text=clay,fill=white] (fail) at (4.22,-5.99) {Sphere\\local obstruction};
+\draw[branch] (shear.west) -| (n);
+\draw[branch] (shear.south) -- (0,-.81) -| (t);
+\draw[branch] (n) -- node[right]{radial or\\Cartesian} (normal);
+\draw[branch] (t) -- (force);
+\draw[branch] (force) -- node[right]{$s^{-1}=k\cdot B^{-1}k$} (par);
+\draw[branch] (par.west) -| (good);
+\draw[branch] (par.east) -| (fail);
+\end{tikzpicture}

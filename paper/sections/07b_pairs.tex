@@ -1,0 +1,64 @@
+\clearpage
+\section{Layouts with exactly two independent similarities}\label{sec:two}
+\crumb{Copying the material direction over a surface}
+Keep the gold helix of \fg{threeaxis} and allow the inclination on the neighboring cylinders to vary. We can still copy a mark by turning about the axis and moving along it. We can no longer copy the same inclination from one cylinder to the next by changing scale. In this example one angle on each cylinder suffices. Must a fiber stay on the surface over which we can copy its direction?
+
+The \emph{orbit} of a particle under both comparisons consists of all positions reached by composing them locally. At a regular particle, where the two velocities are independent, the orbit is a surface. We will also meet particles on an axis whose orbit is only a line or a ray. To specify the direction on an entire orbit, give it at one particle and use the rotation parts of the comparisons to carry it. At a particle fixed by a rotation, the direction must be axial.
+
+\subsection{Four ways of copying a mark}
+Use right-handed axes. Denote the translations of unit speed along the three axes by $T_x,T_y,T_z$, the rotation of unit angular speed about the $z$ axis by $R$, and the dilation of unit logarithmic rate about the origin by $H$. Thus $R=e_z\times\X$ and $H=\X$ as velocity fields. In Table~\ref{tab:twopairs}, $r,\theta,z$ are cylindrical coordinates, $r_*>0$ is a reference length, $u$ is the angle from the positive axis, and $k$ is the angle turned per unit increase of log scale. An angle about an axis is taken on a local branch.
+
+\readmark{tab:twopairs}\begin{table}[b]\recordfloat{tab:twopairs}
+\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}l l L@{}}
+\toprule
+Generators & Surface and its label & What to choose on successive surfaces\\\midrule
+$T_y,T_z$ & Plane, $x$ & An angle in the plane or an affine law for two traction components.\\[3pt]
+$T_z,R$ & Cylinder, $r$ & An inclination on each cylinder or two traction laws involving the radius.\\[3pt]
+$T_z,H+kR$ & Vertical sheet, $\theta-k\log(r/r_*)$ & A direction and a scale response. The sheets stand over logarithmic spirals, or over radii if $k=0$.\\[3pt]
+$R,H$ & Cone, $u$ & A direction and two rates, equivalently the initial change of direction at a regular cone.\\
+\bottomrule
+\end{tabularx}
+\caption{The four possible pairs. The labels apply off the axis in the last three rows. The last two prescriptions have additional rules at exceptional inclinations.}\label{tab:twopairs}
+\end{table}
+
+\begin{theorem}[Two similarities]\label{thm:two}
+Every smooth local layout in universal equilibrium at identity with exactly two independent infinitesimal similarities is obtained by one row of Table~\ref{tab:twopairs}, in suitable axes. Use the full prescriptions of Sections~\ref{sec:twolayers}--\ref{sec:twocones}, including the axis rules and the continuations in \appsFull{G}{I}. Discard the following choices whenever the indicated form holds on a neighborhood of the mark.
+\begin{enumerate}[nosep]
+\item In every row discard parallel lines.
+\item In the plane row discard the two turning laws of \eqref{eq:threestack}.
+\item In the last three rows discard constant cylindrical components about the indicated axis. In the cone row discard also rays from the dilation center.
+\end{enumerate}
+Conversely every retained choice works and has exactly two independent similarities.
+\end{theorem}
+
+\run{A local qualification.} All exclusions concern a whole smaller neighborhood. A stationary angle at a single particle, even one stationary to every order, need not give any extra comparison. Nor do we count isolated rotations through a fixed finite angle.
+
+Read the table across to construct a layout. To use it in reverse, start with two independent generators, possibly neither of the indicated forms. The first step is to count the translations obtainable by combining them.
+
+\clearpage
+\crumb{Recovering the pair and excluding any further comparison}
+\subsection{Recovering the pair}
+\begin{proof}[Proof of the reduction and the count]
+Take the full two-dimensional space on a common ball. Use the translation space $T$ and bracket of Section~\ref{sec:translationcount}. Two translations give the plane row. With just one translation take it along $e_z$. The other generator has axial rotation vector. If its dilation rate vanishes, normalize its angular speed to one. Otherwise normalize its dilation rate to one and denote its angular speed by $k$. The transverse matrix of Section~\ref{sec:translationcount} is invertible in both cases. Shift the transverse origin to its zero and subtract the axial drift by a translation. This gives exactly the second and third rows, including pure dilation when $k=0$.
+
+With no translation the map to rotation vector and dilation rate is injective. Two independent rotation vectors would supply a third by their cross product. The image must therefore fill the space of axial rotation and scale. Take a pure dilation and put the origin at its center. The other generator can be chosen as $v+R$. Then $[v+R,H]=v$, a translation. Hence $v=0$. In particular a screw with nonzero rise cannot survive as the second generator in this case.
+
+On the regular orbits the labels follow by integrating the indicated fields. For example $H+kR$ multiplies $r$ by $e^t$ and adds $kt$ to $\theta$. Translation removes any dependence on height. The equations of Sections~\ref{sec:twolayers}--\ref{sec:twocones} impose precisely equilibrium for each pair, including at the exceptional marks. It remains to justify every deletion and to show that none is missing.
+
+\run{Testing for a third comparison.} By Theorems~\ref{thm:fourfive} and~\ref{thm:three} only four kinds of enlargement need testing. Uniform lines are already removed. Point rays have no translation. To admit $H$ their center must be the origin.
+
+Two translations can enlarge to a nonuniform stack only by \eqref{eq:anglecount}. Such a stack contains neither a pure rotation nor a pure dilation. Indeed a pure rotation would have to be about the plane normal, with zero velocity across the planes. A pure dilation has zero rotation rate. Both contradict \eqref{eq:anglecount}. This excludes the stack in the cylinder and cone rows and for $k=0$ in the sheet row. For $k\ne0$, the rotation vector $ke_z$ would have to be normal to the translation plane although $e_z$ lies in it.
+
+The remaining enlargement has constant cylindrical components about some axis. It admits just one translation direction and so cannot occur in the plane row. In each other row the given rotation vector or translation fixes the direction of that axis. The transverse zero of $R$ or $H+kR$ then fixes its location by Section~\ref{sec:translationcount}. Conversely with constant components all three axial comparisons work. This proves the count once the constructions below are established.
+\end{proof}
+
+\subsection{A common measurement on the four surfaces}\label{sec:twotraction}
+At a regular orbit let $n$ be its unit normal. Write $N=s n+V$ with $V$ tangent. In the experiment with normalized stress $P_N-p\unit$ the traction across the surface is $(s^2-p)n+sV$. The tangential traction $L=sV$ can be read without knowing the pressure. Since $|V|^2=1-s^2$,
+\begin{equation}\label{eq:tworoot}
+   |L|^2=s^2(1-s^2),\qquad
+   s^2=\tfrac12\big(1\pm\sqrt{1-4|L|^2}\big).
+\end{equation}
+A small tangential traction can mean nearly tangent or nearly normal fibers. At $45^\circ$ the alternatives meet. At tangency the traction loses all information about the in-surface direction. These two events explain the exceptions in the constructions.
+
+For example, if a unit direction makes an angle $\alpha$ with the normal line, $0\le\alpha\le\pi/2$, then $|L|=\frac12\sin(2\alpha)$. A tangential traction of magnitude $\sqrt3/4$ permits inclinations of $30^\circ$ and $60^\circ$. There is a fluid interpretation. By Section~\ref{sec:euler}, $|U\cdot n|/c_s=\sqrt2\,|s|$. Precisely where the two roots meet, the normal flow is sonic. At tangency no mass crosses the surface. Can we maintain the traction ambiguity throughout a whole specimen?

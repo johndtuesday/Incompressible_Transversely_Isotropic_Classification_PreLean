@@ -1,0 +1,1570 @@
+{
+ "98": [
+  [
+   "3",
+   "What must a similarity carry?"
+  ],
+  [
+   "4",
+   "A classification by the motion of the drawing"
+  ],
+  [
+   "5",
+   "Read the entire algebra from the disk"
+  ],
+  [
+   "6",
+   "Three functions along a curve"
+  ],
+  [
+   "7",
+   "What does the pressure increment do?"
+  ],
+  [
+   "8",
+   "Build the actual fibers from one surface"
+  ],
+  [
+   "9",
+   "When is a fiber a similarity orbit?"
+  ],
+  [
+   "10",
+   "Can we choose the pressure rate freely?"
+  ],
+  [
+   "11",
+   "Prevent an unwanted second similarity"
+  ],
+  [
+   "12",
+   "Finish the count and include fixed points"
+  ],
+  [
+   "13",
+   "One rotation, or no motion at all"
+  ]
+ ],
+ "99": [
+  [
+   "2",
+   "Compare drawings at different scales"
+  ],
+  [
+   "3",
+   "The result in physical terms"
+  ],
+  [
+   "4",
+   "Could another generator survive the jet test?"
+  ]
+ ],
+ "100": [
+  [
+   "2",
+   "Start with the motion of the material drawing"
+  ],
+  [
+   "3",
+   "A section carries the whole problem"
+  ],
+  [
+   "18",
+   "A circle and an interval of free data"
+  ],
+  [
+   "19",
+   "Normalize the section before shrinking it"
+  ],
+  [
+   "20",
+   "Two elementary inverses on a disk"
+  ],
+  [
+   "21",
+   "The closest point is a smooth transversal"
+  ],
+  [
+   "22",
+   "The small factor and the converse"
+  ],
+  [
+   "23",
+   "Smoothness and exhaustion of the open region"
+  ],
+  [
+   "24",
+   "Count every generator before integrating fibers"
+  ],
+  [
+   "25",
+   "Exactly one continuous similarity"
+  ],
+  [
+   "27",
+   "A smooth material for the elliptic chart"
+  ],
+  [
+   "28",
+   "What the calculations do and do not establish"
+  ]
+ ],
+ "101": [
+  [
+   "2",
+   "Can an error enter from the infinite end?"
+  ],
+  [
+   "3",
+   "Can the elliptic construction fail at the rim?"
+  ]
+ ],
+ "102": [
+  [
+   "2",
+   "What must the fibers do on their own?"
+  ],
+  [
+   "3",
+   "Can a moving closest point lose a derivative?"
+  ],
+  [
+   "4",
+   "No derivative of an infinite travel time"
+  ],
+  [
+   "5",
+   "What survives the disk reconstruction?"
+  ],
+  [
+   "6",
+   "Follow two motions separately"
+  ],
+  [
+   "7",
+   "The closed orbit fixes the pressure rate"
+  ],
+  [
+   "8",
+   "The return is a spatial similarity"
+  ],
+  [
+   "9",
+   "One scalar tells us the material"
+  ],
+  [
+   "10",
+   "What can be specified by a designer?"
+  ],
+  [
+   "11",
+   "Round meridians fail even if their centers move"
+  ],
+  [
+   "12",
+   "One exact circle is allowed"
+  ],
+  [
+   "13",
+   "A change of winding that can be measured"
+  ],
+  [
+   "14",
+   "Two fibers in one computed material"
+  ],
+  [
+   "15",
+   "Can another similarity hide in a center?"
+  ],
+  [
+   "16",
+   "The exceptional fibers"
+  ],
+  [
+   "17",
+   "Free data at a definite center"
+  ]
+ ],
+ "103": [
+  [
+   "2",
+   "The profile is smooth in a different variable"
+  ],
+  [
+   "3",
+   "The meridian equation and the material"
+  ],
+  [
+   "4",
+   "The two branches suffice"
+  ],
+  [
+   "5",
+   "Recompute the winding by swept area"
+  ],
+  [
+   "6",
+   "Can a second similarity have been missed?"
+  ],
+  [
+   "7",
+   "Round to leading order, then unavoidably oval"
+  ]
+ ],
+ "108": [
+  [
+   "7",
+   "Does the contraction return a smooth material?"
+  ],
+  [
+   "8",
+   "One spiral generator and the pressure it requires"
+  ],
+  [
+   "9",
+   "Equations that remain regular on the sheet"
+  ],
+  [
+   "10",
+   "Recover the singular coefficients from the sheet"
+  ],
+  [
+   "11",
+   "The coupled statement"
+  ],
+  [
+   "12",
+   "A common tangential radius for the two solves"
+  ],
+  [
+   "13",
+   "Closing the two equations"
+  ],
+  [
+   "14",
+   "Smooth joining and the actual similarity count"
+  ],
+  [
+   "15",
+   "A measurable exponential rate"
+  ],
+  [
+   "16",
+   "Removing a possible logarithm"
+  ]
+ ],
+ "109": [
+  [
+   "2",
+   "Read the normal matrix before prescribing the data"
+  ],
+  [
+   "3",
+   "An exact example with identical sheet data"
+  ],
+  [
+   "4",
+   "How to distinguish the Stage 108 materials"
+  ],
+  [
+   "5",
+   "What is classified, and in what sense?"
+  ]
+ ],
+ "133": [
+  [
+   "2",
+   "What is admissible with one similarity?"
+  ],
+  [
+   "3",
+   "The part of the map that took thirty stages"
+  ],
+  [
+   "4",
+   "Four readings with prescribed derivatives"
+  ],
+  [
+   "5",
+   "Close the frame and test compatibility"
+  ],
+  [
+   "6",
+   "A rotation coupled to dilation"
+  ],
+  [
+   "7",
+   "A screw or a rotation"
+  ],
+  [
+   "8",
+   "Recover the extra motion"
+  ]
+ ],
+ "134": [
+  [
+   "2",
+   "Which angle is changing?"
+  ],
+  [
+   "3",
+   "A local classification at a regular level"
+  ],
+  [
+   "4",
+   "Rebuild the frame without freezing the angle"
+  ],
+  [
+   "5",
+   "Do the polynomial obstructions survive?"
+  ],
+  [
+   "6",
+   "Recover the motion and then release the angle"
+  ],
+  [
+   "7",
+   "How to prescribe a crossing"
+  ],
+  [
+   "8",
+   "A contact confined to one particle of the disk"
+  ],
+  [
+   "9",
+   "The acoustic quadratic"
+  ],
+  [
+   "10",
+   "Build coordinates from the projected fibers"
+  ],
+  [
+   "11",
+   "The singular equation and its first derivative"
+  ],
+  [
+   "12",
+   "A finite test at resonance, and convergence"
+  ],
+  [
+   "13",
+   "Prescribe the acoustic fiber itself"
+  ],
+  [
+   "14",
+   "Smooth transverse freedom and a parabolic example"
+  ],
+  [
+   "15",
+   "A line or a circle and the symmetry count"
+  ],
+  [
+   "16",
+   "When do the two solutions really differ?"
+  ],
+  [
+   "17",
+   "Reconstruct and check actual three-dimensional curves"
+  ],
+  [
+   "18",
+   "How much of the one-similarity problem moved?"
+  ],
+  [
+   "19",
+   "Appendix. Evolution across the fiber"
+  ],
+  [
+   "20",
+   "Appendix. Dependency map and limits"
+  ]
+ ],
+ "135": [
+  [
+   "2",
+   "Which crossings does the result cover?"
+  ],
+  [
+   "3",
+   "A local prescription for the smooth family"
+  ],
+  [
+   "4",
+   "Pressure and twist in the moving frame"
+  ],
+  [
+   "5",
+   "Check the reconstructed positions first"
+  ],
+  [
+   "6",
+   "Check resonance in signed distance"
+  ],
+  [
+   "7",
+   "Audit the smooth transverse construction"
+  ],
+  [
+   "8",
+   "Remove a derivative before commuting"
+  ],
+  [
+   "9",
+   "One scalar equation and a radial variable"
+  ],
+  [
+   "10",
+   "Close the derivative count"
+  ],
+  [
+   "11",
+   "The estimates needed on nested rectangles"
+  ],
+  [
+   "12",
+   "An axis estimate in a real radial dimension"
+  ],
+  [
+   "13",
+   "Localize without axis data"
+  ],
+  [
+   "14",
+   "Tangential factorial bounds"
+  ],
+  [
+   "15",
+   "The elliptic side has no hidden flat solution"
+  ],
+  [
+   "16",
+   "The other side has finite propagation"
+  ],
+  [
+   "17",
+   "Which cone can carry a free second derivative?"
+  ],
+  [
+   "18",
+   "Exactly when is there only one motion?"
+  ],
+  [
+   "19",
+   "Reconstruct the fibers directly on the sphere"
+  ],
+  [
+   "20",
+   "Check the original Cartesian force"
+  ],
+  [
+   "21",
+   "Where a designer can choose the geometry"
+  ]
+ ],
+ "136": [
+  [
+   "2",
+   "Two different ways to meet the angle"
+  ],
+  [
+   "3",
+   "The two traces that specify the layout"
+  ],
+  [
+   "4",
+   "Count the derivatives after the radial shift"
+  ],
+  [
+   "5",
+   "The fractional radial estimate and the factorials"
+  ],
+  [
+   "6",
+   "Do both uniqueness arguments rule out flat errors?"
+  ],
+  [
+   "7",
+   "The twist is the missing transverse derivative"
+  ],
+  [
+   "8",
+   "Existence with analytic dependence along the fiber"
+  ],
+  [
+   "9",
+   "Choose coordinates following both directions"
+  ],
+  [
+   "10",
+   "A divergence equation with a vanishing boundary value"
+  ],
+  [
+   "11",
+   "Set up a tangential induction"
+  ],
+  [
+   "12",
+   "Products and the geometric coefficients"
+  ],
+  [
+   "13",
+   "The weighted estimate at the top order"
+  ],
+  [
+   "14",
+   "Finish the induction and recover the data"
+  ],
+  [
+   "15",
+   "Identify the elliptic side"
+  ],
+  [
+   "16",
+   "Identify the hyperbolic side"
+  ],
+  [
+   "17",
+   "Does every enlargement contain a suitable pair?"
+  ],
+  [
+   "18",
+   "The exceptional translation plane and the data test"
+  ],
+  [
+   "19",
+   "Which pairs need to be compared?"
+  ],
+  [
+   "20",
+   "Translation has a short exclusion list"
+  ],
+  [
+   "21",
+   "Circle and logarithmic spiral"
+  ],
+  [
+   "22",
+   "Break rotation without changing the exterior"
+  ],
+  [
+   "23",
+   "A direct numerical march in spatial coordinates"
+  ]
+ ],
+ "137": [
+  [
+   "2",
+   "What is crossing?"
+  ],
+  [
+   "3",
+   "Local data and the meaning of classification"
+  ],
+  [
+   "4",
+   "Does the analytic estimate spend an extra derivative?"
+  ],
+  [
+   "5",
+   "Can the coefficients and the initial curve be controlled?"
+  ],
+  [
+   "6",
+   "Does a second motion produce a pair through the first?"
+  ],
+  [
+   "7",
+   "The twist is the missing transverse derivative"
+  ],
+  [
+   "8",
+   "What the pressure measures along the arc"
+  ],
+  [
+   "9",
+   "Use inclination as the transverse coordinate"
+  ],
+  [
+   "10",
+   "Recover an actual equilibrium from the equations"
+  ],
+  [
+   "11",
+   "A boundary value at each edge"
+  ],
+  [
+   "12",
+   "The linear solver and its natural boundary condition"
+  ],
+  [
+   "13",
+   "A weight that controls the two unequal derivatives"
+  ],
+  [
+   "14",
+   "Solve the nonlinear strip without losing derivatives"
+  ],
+  [
+   "15",
+   "One strip works at every order"
+  ],
+  [
+   "16",
+   "Pass to the hyperbolic side"
+  ],
+  [
+   "17",
+   "Do full data determine the elliptic side?"
+  ],
+  [
+   "18",
+   "The gap between three quarters and one half"
+  ],
+  [
+   "19",
+   "Every compatible finite turning jet occurs"
+  ],
+  [
+   "20",
+   "A smooth direction can fail every extension attempt"
+  ],
+  [
+   "21",
+   "Realizations with exactly one similarity"
+  ],
+  [
+   "22",
+   "A crossing that a finite drawing cannot resolve"
+  ],
+  [
+   "23",
+   "A second way to generate examples"
+  ],
+  [
+   "24",
+   "Existence and motion count for the example"
+  ],
+  [
+   "25",
+   "Return to the original Cartesian equations"
+  ]
+ ],
+ "138": [
+  [
+   "2",
+   "The particle, the angle and the sign"
+  ],
+  [
+   "3",
+   "A local classification over the full acoustic data"
+  ],
+  [
+   "4",
+   "The boundary change and the lost derivative"
+  ],
+  [
+   "5",
+   "Can one keep the same width at every order?"
+  ],
+  [
+   "6",
+   "Flat uniqueness and the impossible infinite jet"
+  ],
+  [
+   "7",
+   "The twist is the missing transverse derivative"
+  ],
+  [
+   "8",
+   "Cross the fibers without dividing by the transverse slope"
+  ],
+  [
+   "9",
+   "Twist, curvature and one quadratic condition"
+  ],
+  [
+   "10",
+   "Why these prescriptions give actual layouts"
+  ],
+  [
+   "11",
+   "Keeping exactly one infinitesimal similarity"
+  ],
+  [
+   "12",
+   "The elliptic side is shared"
+  ],
+  [
+   "13",
+   "A parabolic region where the hyperbolic sides agree"
+  ],
+  [
+   "14",
+   "Negative sign. The entire difference must vanish"
+  ],
+  [
+   "15",
+   "Positive sign. Which information can enter?"
+  ],
+  [
+   "16",
+   "Attach a prescribed pair of flat functions"
+  ],
+  [
+   "17",
+   "Uniform estimates and the limit at the corner"
+  ],
+  [
+   "18",
+   "When the full data are analytic"
+  ],
+  [
+   "19",
+   "Can the two prescriptions be combined?"
+  ],
+  [
+   "20",
+   "A symmetric matrix detects every resonance"
+  ],
+  [
+   "21",
+   "What the resonances mean for design"
+  ],
+  [
+   "22",
+   "What if bend, spread, twist and shear all persist?"
+  ],
+  [
+   "23",
+   "An untwisted pair one can draw"
+  ],
+  [
+   "24",
+   "Check the force in Cartesian coordinates"
+  ]
+ ],
+ "139": [
+  [
+   "2",
+   "Define the material data before counting layouts"
+  ],
+  [
+   "3",
+   "Classification on the negative branch"
+  ],
+  [
+   "4",
+   "Can an unseen elliptic region survive?"
+  ],
+  [
+   "5",
+   "Uniform agreement and opposite weights"
+  ],
+  [
+   "6",
+   "Can both flat functions actually enter?"
+  ],
+  [
+   "7",
+   "The twist is the missing transverse derivative"
+  ],
+  [
+   "8",
+   "Cross the fibers without dividing by the transverse slope"
+  ],
+  [
+   "9",
+   "Twist, curvature and one quadratic condition"
+  ],
+  [
+   "10",
+   "Fix the drift at the boundary"
+  ],
+  [
+   "11",
+   "An equation for the unknown direction on the arc"
+  ],
+  [
+   "12",
+   "Separate the terms that can cost a derivative"
+  ],
+  [
+   "13",
+   "One linear problem at each weight"
+  ],
+  [
+   "14",
+   "Use the same weights for inversion and multiplication"
+  ],
+  [
+   "15",
+   "The extra gain in the boundary row"
+  ],
+  [
+   "16",
+   "Explicit large-order threshold and inverse"
+  ],
+  [
+   "17",
+   "A convergent algebra for the nonlinear terms"
+  ],
+  [
+   "18",
+   "Close the nonlinear recursion"
+  ],
+  [
+   "19",
+   "Why agreement of series is only a beginning"
+  ],
+  [
+   "20",
+   "Measure the unknown acoustic direction by a boundary flux"
+  ],
+  [
+   "21",
+   "What normal differentiation does to the trace"
+  ],
+  [
+   "22",
+   "Control the lower boundary and interior terms"
+  ],
+  [
+   "23",
+   "One layout for each compatible choice"
+  ],
+  [
+   "24",
+   "A second generator would force a translation"
+  ],
+  [
+   "25",
+   "A plane of translations fails at the mark"
+  ],
+  [
+   "26",
+   "Two different designs with exactly one layout each"
+  ],
+  [
+   "27",
+   "Compute fibers independently of the convergence chart"
+  ]
+ ],
+ "140": [
+  [
+   "2",
+   "The material data and the branch"
+  ],
+  [
+   "3",
+   "What is classified by the new result"
+  ],
+  [
+   "4",
+   "First test the scale at the normal particle"
+  ],
+  [
+   "5",
+   "Check the boundary row and the odd last index"
+  ],
+  [
+   "6",
+   "Check the nonlinear estimate in both indices"
+  ],
+  [
+   "7",
+   "Check the differentiated flux before using compactness"
+  ],
+  [
+   "8",
+   "Recover the frame from the two measured functions"
+  ],
+  [
+   "9",
+   "Use inclination to locate a particle along its fiber"
+  ],
+  [
+   "10",
+   "The two ways to leave one function free"
+  ],
+  [
+   "11",
+   "Why the unknown direction must initially agree"
+  ],
+  [
+   "12",
+   "An ordinary bounded weight for every isometry"
+  ],
+  [
+   "13",
+   "Finite order also suffices at other dilation rates"
+  ],
+  [
+   "14",
+   "Enter the elliptic side at an oblique point"
+  ],
+  [
+   "15",
+   "Evolve in the label with analytic fiber profiles"
+  ],
+  [
+   "16",
+   "Start the radial equations inside the elliptic material"
+  ],
+  [
+   "17",
+   "Continue the comparison all the way to the arc"
+  ],
+  [
+   "18",
+   "The missing continuation principle"
+  ],
+  [
+   "19",
+   "Which limits can still be compared?"
+  ],
+  [
+   "20",
+   "Every bounded family misses an open set"
+  ],
+  [
+   "21",
+   "Smooth fixed inputs and invisible changes"
+  ],
+  [
+   "22",
+   "A circle with the same data at every order"
+  ],
+  [
+   "23",
+   "What the material can do when the curve moves"
+  ],
+  [
+   "24",
+   "Compare the construction with Cartesian equilibrium"
+  ]
+ ],
+ "141": [
+  [
+   "2",
+   "How to recognize the contact"
+  ],
+  [
+   "3",
+   "The classification in geometric data"
+  ],
+  [
+   "4",
+   "The circle from Stage 140 is decided"
+  ],
+  [
+   "5",
+   "Does an interior trace secretly supply boundary data?"
+  ],
+  [
+   "6",
+   "Can a limit lose too many derivatives?"
+  ],
+  [
+   "7",
+   "Can a delayed change disprove a local solution?"
+  ],
+  [
+   "8",
+   "Recover the frame from the two measured functions"
+  ],
+  [
+   "9",
+   "Use inclination to locate a particle along its fiber"
+  ],
+  [
+   "10",
+   "A form that separates the two kinds of smoothness"
+  ],
+  [
+   "11",
+   "Enclose the mark without cutting a hyperbolic side"
+  ],
+  [
+   "12",
+   "Keep the commutator that grows with order"
+  ],
+  [
+   "13",
+   "The weight has the right sign near the crossing"
+  ],
+  [
+   "14",
+   "Where the sign fails, the system is elliptic"
+  ],
+  [
+   "15",
+   "A single step from the previous derivative"
+  ],
+  [
+   "16",
+   "What has to be estimated at order j"
+  ],
+  [
+   "17",
+   "A product estimate that pays for every split"
+  ],
+  [
+   "18",
+   "Recover pointwise bounds without spending a label jet"
+  ],
+  [
+   "19",
+   "Close the estimate and return to a real fiber"
+  ],
+  [
+   "20",
+   "Solve for the neighboring labels"
+  ],
+  [
+   "21",
+   "Specify a curve or a twist in place of the drift"
+  ],
+  [
+   "22",
+   "What can be inferred from an entire Taylor series?"
+  ],
+  [
+   "23",
+   "Two layouts that can be drawn from the theorem"
+  ],
+  [
+   "24",
+   "Check the fibers against the original force"
+  ],
+  [
+   "25",
+   "Which layouts have exactly one similarity?"
+  ],
+  [
+   "26",
+   "What carries to the positive side?"
+  ]
+ ],
+ "142": [
+  [
+   "2",
+   "How much closer are we?"
+  ],
+  [
+   "3",
+   "What changes when the sign changes?"
+  ],
+  [
+   "4",
+   "Two results for a simple positive contact"
+  ],
+  [
+   "5",
+   "The cross flux and its two signs"
+  ],
+  [
+   "6",
+   "The price of recovering a missing derivative"
+  ],
+  [
+   "7",
+   "Can a nonlinear product spend the reserve twice?"
+  ],
+  [
+   "8",
+   "The equations needed to run the test"
+  ],
+  [
+   "9",
+   "Start from a cut strictly inside the elliptic side"
+  ],
+  [
+   "10",
+   "A test with three incoming functions"
+  ],
+  [
+   "11",
+   "Why the test recovers exactly the elliptic half"
+  ],
+  [
+   "12",
+   "First go across the edge on either side of the mark"
+  ],
+  [
+   "13",
+   "The dangerous derivative of the inverse matrix"
+  ],
+  [
+   "14",
+   "Fill the exterior from three incoming segments"
+  ],
+  [
+   "15",
+   "Control the corner without differentiating a cutoff"
+  ],
+  [
+   "16",
+   "A conserved label for translation"
+  ],
+  [
+   "17",
+   "Follow the drift before estimating derivatives"
+  ],
+  [
+   "18",
+   "One existence interval for infinitely many scales"
+  ],
+  [
+   "19",
+   "Every jet, and freedom invisible to every jet"
+  ],
+  [
+   "20",
+   "A designer can hold the outgoing fiber fixed"
+  ],
+  [
+   "21",
+   "A numerical check in Cartesian coordinates"
+  ]
+ ],
+ "143": [
+  [
+   "2",
+   "What exactly is being held fixed?"
+  ],
+  [
+   "3",
+   "An exact relative classification at all finite orders"
+  ],
+  [
+   "4",
+   "Why cubic drift is different"
+  ],
+  [
+   "5",
+   "Keep the label derivatives out of the auxiliary rows"
+  ],
+  [
+   "6",
+   "Divide by the speed only after projection"
+  ],
+  [
+   "7",
+   "Can the cutoff leave a spurious initial condition?"
+  ],
+  [
+   "8",
+   "Uniform complex time on the shrinking strips"
+  ],
+  [
+   "9",
+   "Use the cross flux on two smooth completions"
+  ],
+  [
+   "10",
+   "A weight with two different spatial scales"
+  ],
+  [
+   "11",
+   "What arrives at the marked fiber?"
+  ],
+  [
+   "12",
+   "The inner region has a unique smooth continuation"
+  ],
+  [
+   "13",
+   "Attach any allowed change to a reference material"
+  ],
+  [
+   "14",
+   "Complete the estimate and rule out hidden changes"
+  ],
+  [
+   "15",
+   "An exact test using only regular initial problems"
+  ],
+  [
+   "16",
+   "Why the truncation test loses no germs"
+  ],
+  [
+   "17",
+   "A direct prescription for an analytic incoming fiber"
+  ],
+  [
+   "18",
+   "Which changes to the circle survive?"
+  ],
+  [
+   "19",
+   "Two independent numerical questions"
+  ]
+ ],
+ "144": [
+  [
+   "2",
+   "Which part of the classification has moved?"
+  ],
+  [
+   "3",
+   "The new statement"
+  ],
+  [
+   "4",
+   "The two-sided cross flux"
+  ],
+  [
+   "5",
+   "Does the exponential weight assume uniqueness?"
+  ],
+  [
+   "6",
+   "Does the regular truncation test admit false limits?"
+  ],
+  [
+   "7",
+   "Keep the label derivatives out of the auxiliary rows"
+  ],
+  [
+   "8",
+   "Keep a real label and complexify only inclination"
+  ],
+  [
+   "9",
+   "A strictly positive moving endpoint"
+  ],
+  [
+   "10",
+   "Which part of the complex plane can we keep?"
+  ],
+  [
+   "11",
+   "Both characteristic families leave the domain"
+  ],
+  [
+   "12",
+   "Short evolution and the boundary norm"
+  ],
+  [
+   "13",
+   "Why a small perturbation stays small"
+  ],
+  [
+   "14",
+   "A factorial bound at fixed list length"
+  ],
+  [
+   "15",
+   "A collar can be recovered without crossing the slit"
+  ],
+  [
+   "16",
+   "One new term and a real hyperbolic continuation"
+  ],
+  [
+   "17",
+   "Close the induction on a fixed real neighborhood"
+  ],
+  [
+   "18",
+   "The actual fiber and the number of similarities"
+  ],
+  [
+   "19",
+   "A finite example tested in the original equations"
+  ],
+  [
+   "20",
+   "What is actually free in these examples?"
+  ]
+ ],
+ "145": [
+  [
+   "2",
+   "What would count as a classification?"
+  ],
+  [
+   "3",
+   "What a crossing measures"
+  ],
+  [
+   "4",
+   "A test and all remaining choices"
+  ],
+  [
+   "5",
+   "A velocity must leave every active face"
+  ],
+  [
+   "6",
+   "The maximum must carry coefficient one"
+  ],
+  [
+   "7",
+   "Which real solution is being continued?"
+  ],
+  [
+   "8",
+   "The two readings and the radial equations"
+  ],
+  [
+   "9",
+   "Read the edge before extending anything"
+  ],
+  [
+   "10",
+   "One deterministic sequence of fits"
+  ],
+  [
+   "11",
+   "A forced version of the two-sided estimate"
+  ],
+  [
+   "12",
+   "How much does one frozen step cost?"
+  ],
+  [
+   "13",
+   "Why every true completion passes the test"
+  ],
+  [
+   "14",
+   "Neighboring fits must agree to exponential accuracy"
+  ],
+  [
+   "15",
+   "Assemble the representative and recompute the ODE"
+  ],
+  [
+   "16",
+   "Restore the exact solution on the two thin arms"
+  ],
+  [
+   "17",
+   "An exponentially accurate field has an exact correction"
+  ],
+  [
+   "18",
+   "Existence, exhaustion and the role of the pressure"
+  ],
+  [
+   "19",
+   "Remove the cubic term before fitting"
+  ],
+  [
+   "20",
+   "How to specify a member of the family"
+  ]
+ ],
+ "146": [
+  [
+   "2",
+   "The precise assertion and the strategy"
+  ],
+  [
+   "3",
+   "The top coefficient and the changing orders"
+  ],
+  [
+   "4",
+   "The radial integral and the exact solution"
+  ],
+  [
+   "5",
+   "The given twist removes the auxiliary ODE"
+  ],
+  [
+   "6",
+   "A reference with cubic contact"
+  ],
+  [
+   "7",
+   "Why a single finite-order disturbance will not do"
+  ],
+  [
+   "8",
+   "An integrated slope cost"
+  ],
+  [
+   "9",
+   "Keeping both roots under control"
+  ],
+  [
+   "10",
+   "Closing the estimates without changing the exponent"
+  ],
+  [
+   "11",
+   "Existence at every step and a quadratic error bound"
+  ],
+  [
+   "12",
+   "Magnification at one scale"
+  ],
+  [
+   "13",
+   "Move the density in a real hyperbolic equation"
+  ],
+  [
+   "14",
+   "A symmetrizer for the two primitives"
+  ],
+  [
+   "15",
+   "Return to negative inclination"
+  ],
+  [
+   "16",
+   "Enclose the mark, with a thin exit at each end"
+  ],
+  [
+   "17",
+   "The favorable part of the cap"
+  ],
+  [
+   "18",
+   "From inverse powers to an unweighted bound"
+  ],
+  [
+   "19",
+   "A harmonic function in seven variables"
+  ],
+  [
+   "20",
+   "Exactly one generator and a failure of closedness"
+  ],
+  [
+   "21",
+   ""
+  ],
+  [
+   "22",
+   "Higher outward contact and transfer to other PDEs"
+  ],
+  [
+   "23",
+   "Finite checks on the scales and coefficients"
+  ]
+ ],
+ "147": [
+  [
+   "2",
+   "The geometry and the local question"
+  ],
+  [
+   "3",
+   "The proposed classification"
+  ],
+  [
+   "4",
+   "Does the radius argument actually exclude an exit?"
+  ],
+  [
+   "5",
+   "Could an arbitrary smooth exit evade the cap?"
+  ],
+  [
+   "6",
+   "Two primitives and a boundary term worth keeping"
+  ],
+  [
+   "7",
+   "The moving holomorphic domains"
+  ],
+  [
+   "8",
+   "The two readings and the radial equations"
+  ],
+  [
+   "9",
+   "Read the edge before extending anything"
+  ],
+  [
+   "10",
+   "The appropriate measure of distance"
+  ],
+  [
+   "11",
+   "The test on a single sign"
+  ],
+  [
+   "12",
+   "Why the estimate works on just one side"
+  ],
+  [
+   "13",
+   "Passing the test and comparing the winners"
+  ],
+  [
+   "14",
+   "Obtain a representative without assuming an exit"
+  ],
+  [
+   "15",
+   "First continue across the edge off the mark"
+  ],
+  [
+   "16",
+   "Repair the fit and prescribe the free trace"
+  ],
+  [
+   "17",
+   "Time evolution within the strip"
+  ],
+  [
+   "18",
+   "Derivative count at the upper boundary"
+  ],
+  [
+   "19",
+   "Fill the exterior and obtain the marked fiber"
+  ],
+  [
+   "20",
+   "Make the drift flat while preserving the obstruction"
+  ],
+  [
+   "21",
+   "Control the common incoming neighborhood"
+  ],
+  [
+   "22",
+   "Separate the two pressure comparisons"
+  ],
+  [
+   "23",
+   "An analytic comparison on a short interval"
+  ],
+  [
+   "24",
+   "Close the flat counterexample"
+  ],
+  [
+   "25",
+   "A sharp threshold for a translating layout"
+  ],
+  [
+   "26",
+   "Similarity count, checks and interpretation"
+  ]
+ ],
+ "148": [
+  [
+   "R1",
+   "Exactly which design question was answered?"
+  ],
+  [
+   "R2",
+   "Can the fits or the boundary hide another function?"
+  ],
+  [
+   "R3",
+   "Incoming derivatives and disconnected slices"
+  ],
+  [
+   "R4",
+   "The marked fiber and the obstruction"
+  ]
+ ]
+}

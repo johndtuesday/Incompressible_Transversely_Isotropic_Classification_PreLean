@@ -1,0 +1,12 @@
+normal 32 min_margin=0.23348 max_unit=1.1102e-16 max_relative_entropy=3.0224e-06 rms_res=0.002617 max_res=0.038615 change=0.36424
+normal 64 min_margin=0.23325 max_unit=1.1102e-16 max_relative_entropy=1.9403e-07 rms_res=0.00070687 max_res=0.011778 pathdiff=0.00010301 statediff=0.002097 change=0.36427
+normal 128 min_margin=0.23322 max_unit=1.1102e-16 max_relative_entropy=1.2234e-08 rms_res=0.00018117 max_res=0.0031338 pathdiff=6.824e-06 statediff=0.00013783 change=0.36427
+shear 32 min_margin=0.22585 max_unit=1.1102e-16 max_relative_entropy=0 rms_res=3.9442e-16 max_res=1.4174e-15 shear_err=5.2083e-05
+shear 64 min_margin=0.22585 max_unit=1.1102e-16 max_relative_entropy=2.2204e-16 rms_res=1.1173e-15 max_res=4.85e-15 shear_err=3.5509e-06 pathdiff=4.9965e-05 statediff=6.2824e-16
+shear 128 min_margin=0.22585 max_unit=1.1102e-16 max_relative_entropy=1.1102e-16 rms_res=3.3247e-15 max_res=1.3489e-14 shear_err=2.172e-07 pathdiff=3.5283e-06 statediff=1.0163e-15
+cross 32 min_margin=0.16166 max_unit=1.1102e-16 max_relative_entropy=1.0736e-06 rms_res=0.0023892 max_res=0.017996 change=0.2179
+cross 64 min_margin=0.1614 max_unit=1.1102e-16 max_relative_entropy=6.8199e-08 rms_res=0.00079507 max_res=0.009509 pathdiff=0.00030889 statediff=0.0030332 change=0.21791
+cross 128 min_margin=0.1614 max_unit=1.1102e-16 max_relative_entropy=4.2963e-09 rms_res=0.00022372 max_res=0.003467 pathdiff=3.9539e-05 statediff=0.00051658 change=0.21791
+cells 32 min_margin=0.2318 max_unit=1.1102e-16 max_relative_entropy=5.6123e-08 rms_res=0.00050197 max_res=0.0027702 ratio=6.0907
+cells 64 min_margin=0.23181 max_unit=1.1102e-16 max_relative_entropy=3.5654e-09 rms_res=0.00015013 max_res=0.0013143 pathdiff=0.00082661 statediff=0.0012157 ratio=6.0917
+cells 128 min_margin=0.23181 max_unit=1.1102e-16 max_relative_entropy=2.2378e-10 rms_res=4.0374e-05 max_res=0.00046944 pathdiff=6.6132e-05 statediff=0.00036306 ratio=6.0918

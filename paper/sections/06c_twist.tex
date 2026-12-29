@@ -1,0 +1,195 @@
+\section{Layouts without twisting}\label{sec:notwist}\crumb{Layouts without twisting}
+\subsection{Two families of surfaces}
+If we hold a small card perpendicular to a fiber we can always mark the crossing. Can we bend the card so that every nearby fiber crosses it normally? Can we fit a succession of such cards through the material? We saw in Section~\ref{sec:measurements} how twist obstructs this drawing.
+
+Consider the following example off a fixed axis. Use a continuous angle $\theta$ on a small patch and choose a constant $c$ with units of inverse length. Set
+\begin{equation}\label{eq:helsheets}
+ N=\frac{e_\theta+cr e_z}{\sqrt{1+c^2r^2}},\qquad
+ \phi=L(\theta+cz),\qquad p=\log\!\left(L\sqrt{r^{-2}+c^2}\right),\quad L>0.
+\end{equation}
+Here $L$ is a length. Direct differentiation gives $\grad\phi=e^p N$ and $p_r=-1/[r(1+c^2r^2)]$. The second equality gives exactly the force in \eqref{eq:bandlaw}. The first gives the desired cards, the levels of $\phi$.
+
+Compare the gold arcs in \fg{normals}. Each stays on a cylinder of constant $p$ and cuts across the levels of $\phi$. For $c\ne0$ a level of $\phi$ is a piece of a helicoid, the surface traced by a horizontal radius turning at constant rate with height. For $c=0$ the fibers are circles and the cards are meridian half-planes. A fiber can wind around an axis and still have no twist.
+
+\readmark{fig:normals}\plate[.99]{normals}{The same fibers and marks in two drawings of \eqref{eq:helsheets}. At left the gold arc lies on the pressure cylinder through its mark. At right each marked fiber pierces the same helicoid normally. The thin curves there are radii and screw trajectories of their points. Here $c=0.78$ in the chosen units.}
+
+\subsection{A scalar potential and the data on a disk}
+In panel F of \fg{sixmeasures}, the entry plane itself is the first card. Can we choose its spacing from the next card independently at each particle? We now allow the bundle to spread as well. We give the cards consecutive labels $\phi$ increasing along the chosen lift. Equilibrium selects the spacing of the labels up to a common factor.
+
+\begin{theorem}[No twisting]\label{thm:twistfree}
+All the smooth local layouts with $\tau=0$ in universal equilibrium are given by
+\begin{equation}\label{eq:phase}
+ \boxed{\quad\divx\left(\frac{\grad\phi}{|\grad\phi|^2}\right)=0,\qquad
+ |\grad\phi|>0,\qquad N=\frac{\grad\phi}{|\grad\phi|},\qquad p=\log|\grad\phi|.\quad}
+\end{equation}
+Two potentials give the same line layout precisely when they differ by $\phi\mapsto A\phi+B$ with constants $A\ne0,B$. In orthonormal coordinates on a disk $z=0$ take any two smooth functions
+\begin{equation}\label{eq:phasedata}
+ f=\phi|_{z=0},\qquad g=\phi_z|_{z=0},\qquad
+ g>\sqrt{f_x^2+f_y^2}.
+\end{equation}
+There is a unique smooth solution locally on both sides with those data. Every local layout with zero twist is obtained on a suitable disk.
+\end{theorem}
+
+\begin{proof}
+By \eqref{eq:weighted} we can integrate $e^pN$ to get $\grad\phi=e^pN$ on a ball. The other equation there gives \eqref{eq:phase}. Conversely, $\curl(e^pN)=0$ gives $\tau=0$ by taking its component along $N$. Crossing $\curl N=N\times\grad p$ on the right by $N$ gives $b=(\unit-N\ot N)\grad p$. The divergence equation gives $\sigma=\D_Np$. These are exactly \eqref{eq:components}. For the same line, the lifts differ by a constant sign and $p$ by an additive constant. Thus the gradients differ by a constant nonzero multiplier. Conversely these changes preserve the drawing.
+
+There is a test on the disk alone. Given the traces of Theorem~\ref{thm:disk}, write $N_{0x},N_{0y}$ for the two tangential components. Take the normal component of the first equation in \eqref{eq:weighted}. The result is
+\begin{equation}\label{eq:cardtest}
+ \partial_x(e^{p_0}N_{0y})-\partial_y(e^{p_0}N_{0x})
+             =e^{p_0}(N_0\cdot e_z)\,\tau|_{z=0}.
+\end{equation}
+The factor on the right is positive. Since $\tau e^{2p}$ is constant along a fiber by Section~\ref{sec:euler} and the fibers cross the disk, vanishing of the left side is necessary and sufficient for no twist throughout a smaller neighborhood.
+
+Now set $w=(f_x,f_y,g)$, $N_0=w/|w|$, $p_0=\log|w|$. Precisely the strict inequality in \eqref{eq:phasedata} puts this lift in the positive cone. The disk test holds by equality of mixed partials. Solve for $N,p$ by Theorem~\ref{thm:disk} and integrate $e^p N$, fixing the constant at one point of the disk. Its tangential components recover $f$ there and its normal component recovers $g$. The same argument gives uniqueness. A disk normal to the fiber at its center works after shrinking.
+\end{proof}
+
+The scalar equation has a preferred direction of evolution. Expanding the divergence gives
+\[
+              \Delta\phi-2N\cdot(\D^2\phi)N=0 .
+\]
+In axes aligned at one particle with the two sheet tangents and the normal, the coefficients of the three pure second derivatives are $1,1,-1$. The equation is hyperbolic. In the fluid description of Proposition~\ref{prop:log}, $U=\grad\phi$ is the velocity of an irrotational flow. Its mass flux is the vector inside the divergence in \eqref{eq:phase}. Even in the example of \fg{normals} the unit velocity of the \emph{incompressible} description can have nonzero curl. Indeed $\curl N=N\times b$ here. The speed factor cancels this term.
+
+\subsection{The first surface and the spacing of its neighbors}\label{sec:normalmap}
+Suppose the designer already knows the shape of one card. Give it coordinates $u,v$ and choose its front by the order of these coordinates. Label the first surface $s=\phi=0$. Starting from each mark $(u,v)$ follow its fiber to the surface $\phi=s$. Write $\X(u,v,s)$ for the particle reached. This is a system of coordinates in the unmoved body. Put
+\[
+ P=\X_u,\qquad Q=\X_v,\qquad J=|P\times Q|,\qquad n=\frac{P\times Q}{J}.
+\]
+Thus $J\,\dd u\,\dd v$ measures sheet area. With the lift pointing to the front, $N=n$. The normal distance per unit label is $h=1/|\grad\phi|=e^{-p}$. Indeed $\X_s=h n$ since $\grad\phi\cdot\X_s=1$.
+
+\begin{theorem}[Normal surfaces]\label{thm:front}
+Choose any smooth regular surface patch $\X_0(u,v)$ and any positive smooth spacing $h_0(u,v)$. Write $\omega=h_0|(\X_0)_u\times(\X_0)_v|$. The equation
+\begin{equation}\label{eq:front}
+ \boxed{\qquad \X_s=\omega\,\frac{\X_u\times\X_v}{|\X_u\times\X_v|^2},
+                    \qquad \X(u,v,0)=\X_0(u,v) \qquad}
+\end{equation}
+has a unique smooth solution locally on both sides. The curves of fixed $(u,v)$ give every no-twist layout in universal equilibrium as these data vary. For a fixed first sheet and choice of front, the same drawing results exactly for spacings proportional by a positive constant.
+\end{theorem}
+
+\begin{proof}
+The volume per unit coordinate box is $hJ$. The field $hN$ advances at unit rate in $s$ holding $u,v$ fixed. Its divergence is $\partial_s(hJ)/(hJ)$, as one sees by comparing fluxes across the two ends of the box. Thus \eqref{eq:weighted} gives $hJ=\omega$, proving necessity. Conversely \eqref{eq:front} gives a positive volume factor $\omega$. Invert the coordinates locally and set $\phi=s$. Then $\grad\phi=n/h$ and $\divx(hn)=0$, which proves \eqref{eq:phase}. Rescaling $s$ changes $h_0$ by the reciprocal factor. The affine freedom in Theorem~\ref{thm:twistfree} gives the converse.
+
+For the existence proof only, replace $(u,v)$ by $(u,\int_0^v\omega(u,t)\,\dd t)$. The positive Jacobian $\omega$ divides the area factor by $\omega$, so in the new labels the prescribed density is one. Drop the distinction between labels and write $F(P,Q)=n/J$ for the right side of \eqref{eq:front}. Let $P^*,Q^*$ be the two tangent vectors dual to $P,Q$. Thus $P^*\cdot P=Q^*\cdot Q=1$ and the two other pairings vanish. For a variation $w$ in $P$, the variations of $n$ and $\log J$ are $-(n\cdot w)P^*$ and $P^*\cdot w$. In particular both derivative matrices are symmetric,
+\[
+ A=F_P=-h(P^*\ot n+n\ot P^*),\qquad
+ B=F_Q=-h(Q^*\ot n+n\ot Q^*),\qquad h=1/J .
+\]
+First treat $P,Q$ as independent fields. With their prescribed initial values solve
+\[
+ P_s=A P_u+B P_v,\qquad Q_s=A Q_u+B Q_v .
+\]
+The leading matrix is the identity. The two tangential matrices have repeated symmetric blocks $A,B$, respectively. Shrink the initial patch about the mark so the pair stays in a small ball with $J$ bounded away from zero. The two-sided smooth existence and localization argument of Theorem~\ref{thm:disk} applies. Extensions of the two fields outside this patch need not be derivatives of one map.
+
+It remains to verify that these are derivatives of one map. Put $d=Q_u-P_v$. Using total derivatives gives $P_s=\partial_u F-Bd$ and $Q_s=\partial_v F+Ad$. Hence
+\[
+                  d_s=\partial_u(Ad)+\partial_v(Bd),\qquad d|_{s=0}=0 .
+\]
+The same local energy estimate, now with lower order coefficient $A_u+B_v$, gives $d=0$ on both sides after shrinking. Thus for $\X=\X_0+\int_0^s F\,\dd s$ both $\X_u-P$ and $\X_v-Q$ have zero $s$ derivative and zero initial value. Conversely differentiating a solution of \eqref{eq:front} gives this system, since its mixed derivatives agree. Undo the change of labels.
+\end{proof}
+
+The data have distinct geometric effects. Write $\grad_{\!S}$ for the tangential part of the gradient on a sheet. Then
+\begin{equation}\label{eq:spacing}
+ b=-\grad_{\!S}\log h,\qquad \sigma=\divx n,\qquad
+             J_s=h\sigma J,\qquad h_s=-h^2\sigma .
+\end{equation}
+Indeed \eqref{eq:components} gives the first and last identities and $hJ$ is fixed. The divergence uses only the two tangential rates of the normal since $n$ is unit. The shape of the first sheet sets the initial spreading. The fibers bend towards smaller spacing. A growing area leaves less normal distance for the next increment of label. In particular the plane of normal crossings in \eqref{eq:entry} is just the choice of a flat first sheet with $h_0=e^{-p_0}$.
+
+
+\subsection{All the drawings perpendicular to a fixed direction}\label{sec:bisectors}
+There is a complete family we can draw by integrations in a plane. Prescribe that every fiber be perpendicular to the same fixed direction, say $e_z$. Allow initially a different drawing at each height. If $N=(\cos\psi,\sin\psi,0)$ then $\tau=-\psi_z$. Hence the same drawing repeats at every height. The force is horizontal and $p$ is independent of height as well.
+
+Here is a convenient way to control the drawing. Turn the fiber direction through $45^\circ$ on either side to obtain two mutually perpendicular directions. Write $D$ for the clockwise choice and $T$ for the counterclockwise choice, so $T$ is the positive quarter turn of $D$ and $N=(D+T)/\sqrt2$. Let $\alpha=\psi-\pi/4$ be the angle of $D$. In the notation of \eqref{eq:flatprojector} the two equations are
+\begin{equation}\label{eq:bis}
+              \D_D(p+\alpha)=0,\qquad \D_T(p-\alpha)=0 .
+\end{equation}
+It is the two families of bisectors that transmit the two numbers without change. They are called the characteristic curves of this planar system.
+
+\begin{theorem}[Two angle profiles]\label{thm:profiles}
+Fix a marked point in the plane. Choose any two smooth angle profiles $\alpha_1(u),\alpha_2(v)$ with $\alpha_1(0)=0$. Here $u,v$ measure signed arclength on the $D,T$ curves through the mark, respectively. Set
+\[
+ \alpha=\alpha_1(u)+\alpha_2(v),\qquad p=\alpha_2(v)-\alpha_1(u),\qquad
+ D=(\cos\alpha,\sin\alpha),\qquad T=(-\sin\alpha,\cos\alpha).
+\]
+The two positive length factors $A,B$ are determined locally by the integrations
+\begin{equation}\label{eq:bisquad}
+ A=1-\alpha_1'(u)\int_0^v B(u,t)\,\dd t,\qquad
+ B=1+\alpha_2'(v)\int_0^u A(t,v)\,\dd t.
+\end{equation}
+To locate the points $\X$ and give each fiber a constant label $\varpi$, integrate
+\begin{equation}\label{eq:bisdraw}
+ \dd\X=A D\,\dd u+B T\,\dd v,\qquad
+ \sqrt2\,\dd\varpi=e^{-p}(-A\,\dd u+B\,\dd v).
+\end{equation}
+The images of $\varpi=\mathrm{constant}$ give all the local untwisted equilibrium drawings perpendicular to $e_z$. This includes stationary values of either or both angle profiles.
+\end{theorem}
+
+\begin{proof}
+Label each $T$ curve by arclength $u$ to its intersection along the central $D$ curve. Use the central $T$ curve similarly for $v$. Smooth dependence of the integral curves and transversality give smooth labels. At the mark their gradients are $D,T$, so these are coordinates regardless of the turning rates. Thus $\X_u=A D$, $\X_v=B T$ with $A(u,0)=B(0,v)=1$. By \eqref{eq:bis}, $p+\alpha$ depends only on $v$ and $p-\alpha$ only on $u$. Choose the pressure constant so that $p=\alpha$ at the mark. This gives precisely $\alpha_1,\alpha_2$ above. Equality of the two mixed derivatives of $\X$ now says
+\[
+                 A_v=-\alpha_1' B,\qquad B_u=\alpha_2' A ,
+\]
+giving \eqref{eq:bisquad} without dividing by an angle derivative.
+
+Conversely the right side of \eqref{eq:bisquad} is a contraction on continuous pairs in the maximum norm on a sufficiently small rectangle. Indeed its Lipschitz constant is bounded by the larger of $\sup |v|\sup|\alpha_1'|$ and $\sup |u|\sup|\alpha_2'|$. Starting with $A=B=1$ gives convergent successive integrations. At order $j\ge1$ the differential equations supply all derivatives except $\partial_u^j A,\partial_v^j B$ from derivatives through order $j-1$. These last two follow by differentiating the integrals, since $\partial_u^j B,\partial_v^j A$ are already continuous.
+
+The first form in \eqref{eq:bisdraw} is closed by the mixed derivative equations. Its area factor $AB$ stays positive near the mark. Even on an entire stationary interval of $\alpha_1$, the factor $A$ is one there. The same holds for $B$ and $\alpha_2$. Equation \eqref{eq:bis} now gives equilibrium. The second form is closed since $-(e^{-p}A)_v=(e^{-p}B)_u$. Its nonzero gradient $e^{-p}(T-D)/\sqrt2$ is perpendicular to the fibers.
+\end{proof}
+
+\run{One guide curve.} Take $\alpha_1=0$. The designer can now supply an arbitrary plane curve $C(v)$ at unit speed. Choose $D$ so that $C'=T$, and write $\kappa=\alpha_2'$ for the rate of turning. The first family of coordinate lines consists of the straight normals to the guide. On the patch $1+u\kappa>0$ the entire answer is
+\begin{equation}\label{eq:guide}
+ \X=C(v)+uD(v),\qquad
+ u=e^{\alpha_2(v)}\left(d+\int_0^v e^{-\alpha_2(t)}\,\dd t\right).
+\end{equation}
+The constant $d$ selects the fiber. Indeed the length factors are $1,1+u\kappa$, so the fiber equation is $\dd u/\dd v=1+u\kappa$. The magnitude of bending and the signed spreading are $|\kappa|/[\sqrt2(1+u\kappa)]$ and $\kappa/[\sqrt2(1+u\kappa)]$, respectively. A circular guide gives the logarithmic spirals of inclination $45^\circ$. An inflection of the guide gives a whole normal along which both readings vanish.
+
+In \fg{guide} the same guide supplies the entire $u=0$ curve. Varying the first profile changes the other family of characteristics. To read the result anywhere, put $d_1=\alpha_1'/A$, $d_2=\alpha_2'/B$. Differentiating the fiber angle along $N$ and $(T-D)/\sqrt2$ gives signed curvature $(d_1+d_2)/\sqrt2$ and spreading $(d_2-d_1)/\sqrt2$, respectively. Thus both vanish exactly at the crossings of the two stationary sets $\alpha_1'(u)=0$ and $\alpha_2'(v)=0$. Either set may contain an interval. No extra choice of layout is available there.
+
+\readmark{fig:guide}\plate[.99]{guide}{Two untwisted layouts from the same guide through the dot. The gray curves are the two characteristic families. The darker blue curve is $u=0$. In both drawings $\alpha_2(v)=0.52v+0.24v^2$ in the chosen length unit. The gold fiber passes through the mark.}
+
+\subsection{No twisting and no spreading}\label{sec:intersection}
+We can now remove the assumption of cylindrical geometry from the no-twist choice following \eqref{eq:lead}.
+
+\begin{corollary}\label{cor:hel}
+The complete local list with $\tau=\sigma=0$ consists of the uniform layout and \eqref{eq:helsheets} off a fixed axis. In the curved case the rise in one positive turn is $2\pi c r^2$.
+\end{corollary}
+
+\begin{proof}
+We first exclude any arc of varying curvature. Otherwise work near a point of $\mathcal A$ in Section~\ref{sec:nospread}. Use the two constants $e^{-3p}M,e^{-3p}C$ of \appFull{E}. With dots denoting differentiation with respect to $p$ and $t=\tau=0$, they and \eqref{eq:pressureflow} give
+\[
+ \dot\eta=\eta/2,\quad \dot W=7W/2,\quad
+ M=\eta W-\delta,\quad C=W^2-2\eta\delta,\quad
+ \dot M=3M,\quad\dot C=3C .
+\]
+But $C=W^2-2\eta^2W+2\eta M$. The three terms on the right are constant multiples of $e^{7p},e^{9p/2},e^{7p/2}$, whereas the left is a multiple of $e^{3p}$. The pressure varies over an interval since $k>0$. Distinct exponentials are independent there, and $W=q^2+m^2+k^2/4>0$. This is impossible. The argument requires no division by $\delta$.
+
+At any point with bending we are therefore in a band of Theorem~\ref{thm:nospread}. On a connected curved component use the fixed axis recovered in Section~\ref{sec:recoverbands}. The calculation following \eqref{eq:lead} gives $rh'=2h$ for the signed rise per radian. Hence $h=cr^2$, giving \eqref{eq:helsheets}. Its curvature $1/[r(1+c^2r^2)]$ cannot tend to zero at a finite positive radius and diverges at the axis. Thus no curved component can end at an interior straight particle. On a connected ball either it fills the ball or there is no bending at all.
+
+In the latter case $p$ is constant. By \eqref{eq:weighted}, $N$ is divergence free and curl free. Hence $\Delta N=0$ and $0=\Delta|N|^2=2|\D N|^2$. A uniform drawing works, and we checked the curved drawings directly in \eqref{eq:helsheets}.
+\end{proof}
+
+If we keep no twist and instead impose no bending, Theorem~\ref{thm:straight} and the same constant-pressure argument leave only parallel lines, cylindrical radii, and spherical radii. All three have perpendicular surfaces.
+
+\subsection{A layout without any continuous similarity}
+The guide drawings admit translation in height. One might suspect that the perpendicular surfaces themselves force some similarity. The disk data allow a short test of this possibility.
+
+Use the disk $x=0$ with normal $e_x$ and mark the origin. In fixed units prescribe
+\[
+ f=\tfrac12 y^2+yz+\tfrac13 y^3+\tfrac12 y^2z+O(4),
+ \qquad g=1+y-yz+O(3).
+\]
+Here $O(j)$ denotes any smooth remainder with derivatives of orders below $j$ zero at the mark. The disk is positive after shrinking. Through degree three the solution of \eqref{eq:phase} is
+\begin{equation}\label{eq:phasejet}
+ \phi=f+x(1+y-yz)+\tfrac12 x^2(1-2y-3z)-\tfrac23 x^3+O(4).
+\end{equation}
+To check it, multiply the expanded scalar equation by $|\grad\phi|^2$ and equate the constant and linear terms. The coefficient of $\phi_{xx}$ at the mark is $-1$, determining that derivative and then its three first derivatives. At the mark $N=e_x$, $b=e_y$, and $\sigma=1$.
+
+Suppose a similarity group carries this layout. By \eqref{eq:drift} and the transformation of the lift, the gradient of $\phi\circ g_t$ is a spatially constant multiple of $\grad\phi$. Differentiating in $t$ gives
+\[
+        (v+\gamma\X+\omega\times\X)\cdot\grad\phi=\lambda\phi+\mu
+\]
+for constants $\lambda,\mu$. Even the terms through degree two exclude a nonzero generator. For a reproducible small determinant take coefficients of the left side minus the right in the order
+\[
+              1,\ x,\ y,\ z,\ x^2,\ xy,\ xz,\ y^2,\ yz .
+\]
+In column order $(v_1,v_2,v_3,\gamma,\omega_1,\omega_2,\omega_3,\lambda,\mu)$ the determinant from \eqref{eq:phasejet} is $-3/2$. Thus the two arbitrary smooth remainders give only drawings with similarity count zero. No convergence of a Taylor series is needed.
+
+The perpendicular sheets alone have left room for considerable variation in the shapes of neighboring bundles. We now place the restriction directly on that shape. Can the cross section of a small round bundle remain round?

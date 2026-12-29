@@ -1,0 +1,234 @@
+\section{Prescribing a fiber and designing its neighbors}\label{sec:neighborone}
+\crumb{A fiber crossing the acoustic surface}
+Draw a short circular arc on a vertical plane. At the selected point its tangent makes $45^\circ$ with the vertical, and the angle changes along the arc. Require the entire material to repeat by vertical translation. Can we keep this one fiber circular? Can we keep the part already drawn on one side of the mark and turn the remainder out of its plane?
+
+These are local questions. We need neither a full circle nor a complete cylindrical specimen. We shall compare two layouts containing exactly the same circular arc. A change of the arc that can be accommodated by one set of neighbors can be impossible for the other.
+
+\subsection{Two measurements on the fiber}
+Use the ruler and the fields $X,Y$ of Section~\ref{sec:onelevel}. Let $\ell$ be arc length along the spatial fiber. Follow its tangent $N$ and measure the inclination $\theta$ and the turning of $e$ towards $f$. Knowing the two readings $\mu=Xs$ and $A=f\cdot\D_X e$ on that fiber gives its shape by
+\begin{equation}\label{eq:drawlast}
+ \frac{\dd\X}{\dd\ell}=N,\qquad
+ L\frac{\dd s}{\dd\ell}=\mu\sin\theta,\qquad
+ L\frac{\dd e}{\dd\ell}
+    =\cos\theta\,\omega\times e+\sin\theta(-\gamma k+A f).
+\end{equation}
+Indeed $s$ is constant along the comparison while $e$ rotates with it. Resolve $\D_N$ along $k,e$ and use \eqref{eq:guideone}. Conversely the spatial curve with a chosen sense gives both readings by differentiation. When $\mu\ne0$ we may use $s$ itself as parameter, on either side of zero. Here $s>0$ means the more transverse side regardless of the sense of travel along the fiber.
+
+\run{Reading the two rates from a tool path.} The tilt rate comes directly from $\dd\theta/\dd\ell$. For the turning rate subtract the rotation due to moving along the comparison itself,
+\[
+ \mu=\frac{L}{\sin\theta}\frac{\dd\theta}{\dd\ell},\qquad
+ A=\frac{L f\cdot(\dd e/\dd\ell)-(\omega\cdot k)\cos\theta}{\sin\theta}.
+\]
+The correction is zero for a translation. For a screw we would otherwise attribute some of the turning of the comparison frame to the projected fiber.
+
+\subsection{A measurement across the fibers}
+Let the projected fiber meet the acoustic curve normally at the mark. Thus $s=n=0$ and $\mu\ne0$ there. Travel along the acoustic curve using signed length $v$ measured with our ruler, starting at the mark and moving initially along $Y$. Give each projected fiber the label $v$ of its crossing and keep it along that fiber. Use the same label on copies by the comparison. Then $Xv=0$ and $d=Yv>0$ nearby.
+
+The inclination changes as we step across the fibers. Measure that change per unit change of label and record its value on the acoustic curve,
+\begin{equation}\label{eq:incidenceone}
+                \eta(v)=\left.\frac{Ys}{Yv}\right|_{s=0}.
+\end{equation}
+There is a way to read this quantity directly from angles and a slope. Write the unit crossing tangent in projection as $-\sin\psi\,X+\cos\psi\,Y$. Applying this tangent to $v$ and $s$ gives
+\[
+             d\cos\psi=1,\qquad
+             \eta=n\cos\psi=\mu\sin\psi \qquad(s=0).
+\]
+Thus $\eta(0)=0$. Call $\eta$ the \emph{incidence function}. It records how the crossings on either side of the mark depart from normal incidence. A simple normal contact has $\eta'(0)\ne0$. The contact is inward when $v\eta(v)<0$ on both punctured sides, outward when $v\eta(v)>0$ there. These words concern the neighboring crossings. They do not specify a sense for the material lines.
+
+\readmark{fig:incidenceone}\plate{incidenceone}{Three local models in the orbit plane. Horizontal arrows give the projected fibers. The rust curve is the acoustic level, and the short dark arrows point across the fibers away from the mark. The angle increases towards the right. In the last two drawings both dark steps enter the side of larger inclination.}
+
+Read \fg{incidenceone} by taking one of the dark steps. The projected fiber at the mark is the same in all three drawings. In local orthogonal coordinates $(x,y)$ the levels illustrated are $s=x-b y^2$ for $b>0$, $s=x+b y^2$, and $s=x+b y^4$, respectively. In the last drawing the transverse slope vanishes to third order along the level. These are local models of incidence. The ordinate $y$ is a Cartesian distance. The label $v$ measures distance \emph{along the curved level}. At the mark $\dd v/\dd y=1$, so the two distances give the same order of vanishing there. Equilibrium must still furnish the neighboring directions.
+
+\subsection{What changes sign in the equations}
+Why should the neighbors on the acoustic curve have any say in how we continue the central fiber? In the coordinates $(s,v)$ on the orbit disk,
+\[
+               X=\mu\partial_s,\qquad Y=n\partial_s+d\partial_v .
+\]
+These formulas act on readings constant along the comparison. The two most useful are $\mu,A$. Write $q=2/\cos(2s)$ and $b_*=2\tan(2s)$. Commutation of the two pressure derivatives and of the frame derivatives gives
+\begin{equation}\label{eq:crossmatrix}
+ W_v+\frac1d
+ \begin{pmatrix}n&-\mu/q\\-b_*\mu&n\end{pmatrix}W_s
+       =\mathcal F,\qquad W=(\mu,A)\T .
+\end{equation}
+Here $\mathcal F$ contains no derivatives of $W$. The remaining readings are recovered along the fibers. The calculation and the reverse reconstruction are given in \appFull{K} and \cite[147, p.~8]{Comp}.
+
+The two characteristic slopes $\dd s/\dd v$ are $(n\pm\mu\sqrt{b_*/q})/d$. They are real and distinct for small $s>0$. For $s<0$ the slopes are complex. At zero both have the value $\eta(v)$. Thus the incidence we read from the drawing measures the common slope at which information can enter the more transverse side. At the mark this slope vanishes. The rate at which it vanishes matters.
+
+\run{Normality along an arc.} There is a separate case if every projected fiber hits the curve normally. For unit vertical translation the projected crossing has signed curvature $2c$ in the orientation along $Y$. Give the pressure $\Pi(v)$ along its horizontal lift. The possible nonzero slopes satisfy
+\[
+                \mu^2=\tfrac12\Pi''-(\Pi')^2-c^2 .
+\]
+Indeed the transverse turn is $2c$ there and $A=2\Pi'$ by the force equations. The frame equation gives $YA=A^2+4c^2+4\mu^2$. For analytic pressure each nonzero real root gives one local solution in this translational case. For general motions the quadratic changes and a positive integer resonance may require an extra test~\cite[134, pp.~9--12 and 135, pp.~3--6]{Comp}. The following designs concern a normal mark surrounded by other angles of incidence.
+
+\subsection{When the whole fiber is a design variable}
+Fix $K,c$, the mark, and the initial frame. First assume simple inward contact. Draw an oriented real analytic spatial fiber at unit speed with initial tangent $(k+e)/\sqrt2$ and nonzero derivative of inclination there. Choose any smooth incidence function with $\eta(0)=0$, $\eta'(0)<0$.
+
+\begin{theorem}[Inward design]\label{thm:inwardone}
+These two choices determine a unique smooth local layout for the prescribed comparison, up to the pressure origin. Every such layout at simple inward contact occurs. In particular analyticity of the marked fiber follows from smooth equilibrium in this class.
+\end{theorem}
+
+The same prescription works if $-\int_0^v\eta(t)\,\dd t$ takes positive values arbitrarily close to zero on each side. In particular it includes strictly inward contacts even with infinite-order vanishing. The interior analytic estimates and construction in \cite[141, pp.~3--21 and 142, pp.~5--11]{Comp} concern analyticity along the fiber. The incidence may be smooth without being analytic. Treating both as arbitrary analytic functions would lose solutions.
+
+\run{How the curve enters the construction.} Read $W(s,0)$ from \eqref{eq:drawlast}. Advance these profiles in $v$ by \eqref{eq:crossmatrix}, integrating the remaining equations in $s$ from the crossing. There the horizontal tangent and the direction $e$ are advanced together by the frame equations, using $\sin\psi=\eta/\mu$. On smaller intervals $\mu$ stays away from zero. The hard part of necessity is that every smooth solution in this class actually permits that analytic advance in the fiber coordinate.
+
+For a vertical translation with an isolated normal crossing the count is automatic. A second comparison tilting the axis gives a horizontal translation by the bracket, which would move the normal mark to other normal marks. Otherwise its planar projection fixes the mark. As in Section~\ref{sec:onelevel}, invariance of a scalar with nonzero gradient there then forces that planar generator to vanish. For a general $K$ apply the disk test.
+
+\subsection{When a whole half of the material is given}
+Now keep a genuine smooth equilibrium throughout $s\le0$, up to its edge, for the chosen comparison. Call it the given half. We know considerably more than the curve and the inclination at the mark. In particular we know all spatial derivatives on the edge. A completion is a smooth equilibrium on both sides agreeing with this half and retaining the comparison and its pressure rate.
+
+\begin{theorem}[Outward design at finite order]\label{thm:outwardone}
+Suppose $\eta(v)=a v^{2j+1}+O(v^{2j+2})$, $a>0$, with $j$ a nonnegative integer. At $j=0$ every given half admits a completion. For $j\ge1$ assume a completion exists. Use one completion as reference. Locally all completions for $K,c$ are obtained exactly once by adding two functions, smooth up to $s=0$, to its marked readings $\mu(s,0),A(s,0)$ for $s\ge0$. Identify choices that agree on some interval at zero.
+\begin{enumerate}[itemsep=1pt,topsep=3pt]
+\item For simple contact ($j=0$) the two additions are arbitrary and flat at zero.
+\item For $j\ge1$ each addition $g$ must satisfy, for every $B>0$,
+\begin{equation}\label{eq:costfinite}
+                       |g(s)|\le C_B e^{-B/s^j}
+          \quad\text{for all sufficiently small }s>0 .
+\end{equation}
+Subject to these bounds the two choices are independent.
+\end{enumerate}
+\end{theorem}
+
+\run{Where the power of $s$ comes from.} Let $k_0=2j+1$. At crossing labels of size $T$ the two speeds start together at order $T^{k_0}$. They separate by order $\sqrt{s}$. At $s$ of order $T^{2k_0}$ these effects compete. Across a label interval of size $T$ the ratio $T/T^{k_0}$ measures the loss in resolving the two readings. On the marked fiber the estimate uses $T$ proportional to $\sqrt{s}$, giving $s^{-j}$. The two scales $T^{2k_0}$ and $T^2$ coincide only for simple contact. The calculation in Section~\ref{sec:rateproof} explains both scales and why the bound has to hold for \emph{every} $B$.
+
+The proof for simple contact~\cite[142, pp.~4--16]{Comp} constructs the whole extension from an actual half. For higher contact the narrow regions adjacent to the crossing require the estimates of \cite[143, pp.~3--17]{Comp}. A useful class for which one has a reference in advance is an analytic marked fiber through the crossing with a smooth outward incidence function. The analytic construction along the fiber in \cite[141, p.~20]{Comp} works for either sign of incidence and supplies the reference. The additions describe the remaining smooth freedom over its given half.
+
+\run{Why a condition remains after matching every derivative.} A profile $e^{-h/s}$, $h>0$, joins zero smoothly. For cubic contact it fails \eqref{eq:costfinite} as soon as $B>h$. The profile $e^{-(h/s)^2}$ passes for cubic contact but fails for quintic contact. No measurement of finitely many derivatives at the join can distinguish these alternatives. We can see their effect on an actual tool path.
+
+\subsection{Turning a circle out of its plane}
+Take $K=e_z$, $c=0$, $R_*=3\sqrt2$ in fixed length units. For signed arc length $\ell$ prescribe
+\begin{equation}\label{eq:markedarc}
+ \theta=\pi/4-\ell/R_*,\qquad
+ \X(\ell)=R_*(\cos\theta-1/\sqrt2,\ 0,\ 1/\sqrt2-\sin\theta).
+\end{equation}
+The tangent is $(\sin\theta,0,\cos\theta)$. Thus $\mu=-1/(R_*\sin\theta)$ and $A=0$. In particular $\mu_*=-1/3$. The half we propose to change has $\ell<0$. Make two materials using the very same circular fiber, one with $\eta=v^3$ and one with $\eta=v^5$. Keep each material fixed on its own $s\le0$ side.
+
+Keep $\mu$ on the marked fiber and try $A=2\exp[-(h/s)^i]$ on $s>0$, for $i=1$ or $2$. To draw the candidate, turn the horizontal direction through an azimuth $\varphi$ starting at zero. Equations \eqref{eq:drawlast} become
+\[
+ \frac{\dd\varphi}{\dd s}=A/\mu,\qquad
+ \frac{\dd\X}{\dd s}=(\cos\varphi,\sin\varphi,\cot\theta)/\mu .
+\]
+Here $\mu<0$, so increasing $s$ takes us backwards in arc length. The azimuth decreases and $y$ increases. Both proposed arcs turn out of the plane smoothly. In \fg{turnout} follow the departure from the original plane at left, then check the rate of departure at right. The second choice is possible for the cubic material. Neither is possible for the quintic material. Changing to $i=3$ permits both materials to accommodate the change locally. Indeed $-s^j\log(A/2)=h^i s^{j-i}$ tends to infinity exactly for $i>j$. Multiplying the exponent by a larger fixed number at equality cannot help. For two actual completions we can make the same test on the distance between their points at equal arc lengths from the mark~\cite[check C2]{Comp}.
+
+In particular it is possible to specify the same first bend, the same curvature derivatives of every order, and even the same entire circular arc on the given side, yet face different restrictions on the rest of the path. To tell the specimens apart one must step off the circle and measure how the nearby fibers cross.
+
+\readmark{fig:turnout}\plate{turnout}{The two proposed paths for $h=0.024$. Left, the transverse coordinate $y$ multiplied by $1000$. Right, the cubic-contact test. The plotted ratio must tend to infinity towards the mark. The curves on the left are kinematic candidates, including the excluded one.}
+
+\subsection{Two measurements off the marked fiber}
+Can a smooth given half fail to admit any completion? And what if the incidence has no first nonzero derivative? There is a common way to pose both questions. Keep a regular normal crossing with $\mu_* \ne 0$, assume $v\eta(v)>0$ on the punctured interval and $\eta'(0)=0$. Neither side need have a power law. Work separately at $v=\epsilon t$, $t>0$, $\epsilon=\pm1$. Put
+\[
+ h_\epsilon(t)=\epsilon\eta(\epsilon t)>0,\qquad
+ Z_\epsilon(t)=\int_t^{t_*}\frac{\dd u}{h_\epsilon(u)} .
+\]
+This integral records the effect of a small transverse slope over many neighboring fibers. Its divergence measures how stringent the matching becomes. The endpoint $t_*$ merely sets its origin.
+
+On the more transverse side use the two graphs in \fg{twographs}. Choose a sufficiently large fixed $D$ as in \cite[147, pp.~9--13]{Comp}. On each graph read one linear combination of turning and inclination slope,
+\begin{equation}\label{eq:graphreading}
+ B_\epsilon(t)=
+  \left[A+\epsilon\operatorname{sign}(\mu_*)\sqrt{q b_*}\,\mu\right]
+       \big(D^2 h_\epsilon(t)^2,\epsilon t\big) .
+\end{equation}
+The weights in this reading form a left characteristic row of \eqref{eq:crossmatrix}, up to normalization. Each graph samples a \emph{different} set of fibers. In particular these are not two functions measured on the marked fiber.
+
+\readmark{fig:twographs}\plate[.946]{twographs}{Sampling the two sides in inclination and label coordinates. Each vertical line is one projected fiber. The gold dashed line is the marked one. The rust graphs show where \eqref{eq:graphreading} is read for a cubic model. Right, the test for a flat example, with $h_\epsilon(t)=\exp(-1/t^2)$.}
+
+\run{Existence and remaining choices.} The one-sided tests of \cite[147, pp.~10--19, with 148, R1--R4]{Comp} use the given crossing readings. On success on both sides they construct a reference. For any one reference all completions correspond to independent changes $g_\epsilon$ of the two readings in \eqref{eq:graphreading}, smooth \emph{up to and including} $t=0$ and satisfying
+\begin{equation}\label{eq:costinfinite}
+    |g_\epsilon(t)|\le C_B\exp[-B Z_\epsilon(t)]
+                  \qquad\text{for every }B>0\text{ near }0 .
+\end{equation}
+The solution also determines the marked fiber. For finite order $2j+1>1$, $Z_\epsilon$ grows as $t^{-2j}/(2ja)$ and the alternative description directly on the marked fiber is Theorem~\ref{thm:outwardone}.
+
+For example take $h_\epsilon(t)=\exp(-1/t^2)$. Integration, or comparison of derivatives, gives $Z_\epsilon(t)\sim t^3\exp(1/t^2)/2$. A proposed change $\exp[-t^\alpha\exp(1/t^2)]$ passes precisely for $\alpha<3$. The ratio of its negative logarithm to $Z_\epsilon$ is asymptotic to $2t^{\alpha-3}$ as plotted at right in \fg{twographs}. At $\alpha=3$ no finite increase of the coefficient in the exponent suffices. For different incidence laws the two signs can have different thresholds.
+
+\run{A change with an unbounded derivative.} Write $Z=Z_\epsilon(t)$. The function $e^{-Z^2}\sin(e^{2Z^2})$ passes every value bound in \eqref{eq:costinfinite}. Where $e^{2Z^2}$ is a multiple of $2\pi$, the magnitude of its derivative is $4Ze^{Z^2}/h_\epsilon$. It cannot be a change of readings in a smooth specimen. Conversely for a function smooth through zero, the value bounds imply the same bounds on every fixed derivative, as shown in Section~\ref{sec:graphproof}.
+
+\run{Why one reading on each side suffices.} Follow increasing $t$ on either side, so the principal matrix is multiplied by $\epsilon$. At $s=C^2 h_\epsilon^2$ for a fixed positive $C$ the two speeds are
+\[
+ h_\epsilon(t)\left(1\pm C\sqrt2\,|\mu_*|/d_*+o(1)\right),\qquad
+                              d_*=d(0,0).
+\]
+Indeed $b_*/q=\sin(2s)$ and $n/d=\eta+O(s)$. The graph itself moves with speed $2C^2 h_\epsilon h_\epsilon'=o(h_\epsilon)$. On the lower edge $s=0$ both speeds point in. On the upper graph with $C=D$ large, just the smaller speed points back into the strip. Its row is precisely \eqref{eq:graphreading}. The force equations carry the other reading out to the graph. Counting two arbitrary functions there would prescribe one too many on that side.
+
+\run{What is tested before changing a reading.} We give the structure of the existence test so that the role of the given half is explicit. Write $\mathcal B$ for the matrix multiplying $W_s$ in \eqref{eq:crossmatrix}. Obtain $W_i(v)=\partial_s^iW(0,v)$ from that half. They can even be recovered from the three edge readings $\eta,\mu_0,A_0$ in \appFull{K}. Away from the marked fiber,
+\[
+ W_1=\mathcal B_0^{-1}(\mathcal F_0-\partial_v W_0),
+                  \qquad \det\mathcal B_0=\eta^2 .
+\]
+For each further derivative use the same matrix after differentiating in $s$ and using \eqref{eq:krebuild} for the other fields. Take limits through the neighboring crossings. Existence of those limits follows from the given half. This procedure gives no reason for the Taylor series to converge.
+
+Fix a sign and shorten $Z_\epsilon(t)$ to $Z$. For integers $l$ tending to infinity put $R=2^l$. Over $R/4\le Z\le 8R$ fit the two readings starting with
+\[
+                 \sum_{i=0}^j W_i(\epsilon t)\frac{s^i}{i!},
+                    \qquad 3\le j\le l .
+\]
+The fit adds an integrated polynomial so that these derivatives stay fixed. At each step recompute the other fields by integration along the fibers. Use the bounded coefficient sets, weighted least squares rule, and number of repetitions in \cite[147, p.~11]{Comp}. These specifications fix the fit including the choice in a tie. With $M=8D$ keep an order if the fit stays in the prescribed chart and the recomputed residual satisfies
+\[
+ \sup_{\substack{R/2\le Z\le4R\\0\le s\le(M h_\epsilon/2)^2}}
+       |W_t+\epsilon\mathcal B W_s-\epsilon\mathcal F|
+                                  \le e^{-\sqrt j\,R}.
+\]
+Take the greatest passing order, or zero if none passes. It must tend to infinity along the full sequence on each side. One very good fit in a small neighborhood would not answer this question.
+
+This is a criterion with exact data. The polynomial degrees in the proof can exceed $\exp(R^2)$. Its significance for design is the separation of the existence question from the choices \eqref{eq:costinfinite} once existence is known. Necessity follows by fitting an actual completion at each sufficiently high fixed order. For sufficiency the overlap estimates allow the fits to be joined, their errors corrected, and the field continued beyond the graphs. This is where the order of the limits matters~\cite[147, pp.~12--19 and 148, R2--R3]{Comp}.
+
+No finite list of derivatives at the mark can replace the test. The obstruction constructions in \cite[146, pp.~5--20, and 147, pp.~20--24, with check C4]{Comp} give smooth incoming examples at cubic and at infinitely flat contact that cannot be completed with the comparison. This concerns continuation retaining the similarity. It makes no such assertion about unrestricted extensions. For the cubic example the construction can preserve any prescribed finite order of the reference data at the mark. For infinite order the example uses one particular strictly outward function with long flat portions away from zero. It does not decide existence for every flat incidence.
+
+To see the issue with a finite inspection, keep $\eta$ and replace the two readings on the incoming marked fiber by their Taylor polynomials through any chosen order. The analytic construction gives a two-sided layout with these polynomial readings. Repeated differentiation of \eqref{eq:crossmatrix} in $v$, using \eqref{eq:krebuild} for the remaining fields, recovers each finite list of spatial derivatives from a finite list of the input derivatives. Thus one can match any finite inspection at the mark while changing the incoming material arbitrarily close to it. This replacement cannot be made when the entire half is fixed.
+
+\run{A cut through the specimen.} Imagine putting a dot on each fiber where it meets a small cut transverse to the marked fiber. Pass from one completion to another without moving the cut. The dots in the prescribed half keep their directions. In the other half we must look at the neighboring dots themselves. Even the complete sequence of derivatives at the dividing line can fail to register the change. Smooth matching requires this agreement of derivatives.
+
+There is a distinction here between two uses of the measured data. The test above asks whether a drawing on one side can be continued at all. If it can, the remaining choices concern the other side. In the disk experiment of Section~\ref{sec:put} the prescription already extends across the dividing line. Let us check geometrically why it must do so.
+
+\subsection{Returning to the disk}
+Table~\ref{tab:onechoices} starts with the disk because it covers even critical levels and accumulating changes of incidence. We have no equally direct list of free shape profiles for all such cases. In each construction check whether the completed layout admits a second comparison. The disk test makes this check even at a fixed point.
+
+Consider two ways of designing for the same vertical translation. On a vertical cut with a sufficiently steep crossing we could start from one transverse arc and copy its data in height. In the nearly vertical bundle of \fg{rimdesign} every vertical cut fails that steepness test. There we were able to prescribe the flux around a horizontal ellipse. A single amplitude controlled the opening of the saddle in \eqref{eq:rimopening} and excluded a second comparison. The vertical translation itself was the same in both experiments. Its angle to the \emph{material line} decided which prescription was available.
+
+\run{Checking the count.} A stack of identical sections gives a particularly simple test of the distinction between imposing a comparison and counting comparisons. Let $K=e_y$ and use the entries of \eqref{eq:gallerydata} with $d=0$. Let the amplitude $a$ of $\sin x$ vary. The initial arrows stay vertical. At the origin the horizontal bend is
+\[
+                    (\D_N N)_0=a\,e_x.
+\]
+For every nonzero $a$ the calculation of Section~\ref{sec:gallerytest} leaves just the prescribed translation. Set $a=0$. Constant arrows and constant potential now solve the problem throughout the thickness. Uniqueness gives parallel lines, with five comparisons. We can make the initial bend as small as we please without gaining a second comparison.
+
+Thus it matters what the first column of the table asks us to keep. Starting with a comparison, we may want the freedom to increase the count. Starting with a specified count, we have to test the choices we made. The test involves the neighbors even if our only design requirement concerns the fiber through one particle.
+
+\run{A disk across the circle.} In \fg{crosscut} take the normal to the disk to be $N_*=(e_x+e_z)/\sqrt2$. At the mark $\grad s=-e_x/3$. Step a distance $\rho$ along the diameter in the direction $(e_z-e_x)/\sqrt2$ to $P_+$, or retrace that step in the opposite direction from the mark to $P_-$. Then
+\[
+           s(P_\pm)=\pm\rho/(3\sqrt2)+O(\rho^2).
+\]
+However small we make the disk, the two ends lie in different halves.
+
+\readmark{fig:crosscut}\begin{figure}[!b]\recordfloat{fig:crosscut}\centering
+\includegraphics[width=.90\linewidth]{figures/crosscut.pdf}
+\caption{A positive disk through the gold mark. Left, the given arc and one possible continuation (dashed) in the plane $y=0$. Right, the same diameter on the disk. The teal line here is the tangent to the dividing curve. The shading gives the two sides to first order.}\label{fig:crosscut}\end{figure}
+
+\readmark{tab:onechoices}\begin{table}[!b]\recordfloat{tab:onechoices}\centering\small\renewcommand{\arraystretch}{1.43}
+\begin{tabularx}{\linewidth}{@{}p{.30\linewidth}X@{}}\toprule
+What is fixed & What can be chosen and what remains to solve\\\midrule
+Exactly one comparison & Give data on a positive disk satisfying the linear test \eqref{eq:diskcarrying} with a one-dimensional solution space. Solve from the disk.\\
+A mark with $K\ne0$ & Solve \eqref{eq:sectionone} on a section and copy the drawing along the orbits. Check the count on the section.\\
+A rotation fixing the mark & Choose two radial coefficients for the arrows and one for pressure on a disk normal to the axis, as in \eqref{eq:oneaxis}.\\
+Inclination above $45^\circ$ & Give three functions along a transverse arc with a positive swept normal, then solve from the swept surface.\\
+Between alignment and $45^\circ$ & Give the rim flux variation, a central reading, and twist across the projected fibers. Solve the small disk problem.\\
+A single vertical translation & Take zero twist and perturb the rim flux by the third harmonic in \eqref{eq:rimthird}. Proposition~\ref{prop:rimsaddle} excludes every additional generator.\\
+Regular acoustic fiber & Give the analytic projected guide and smooth transverse tilt of Theorem~\ref{thm:acousticfiber}.\\
+Oblique acoustic crossing & Give the acoustic arc, one oblique direction at the mark, and twist along the arc. A further function on the edge of a strip enters the solution.\\
+Simple inward normal contact & Give an analytic spatial fiber and smooth incidence. Recover its neighbors.\\
+Strictly outward normal contact & Fix the layout on $s\le0$. At simple contact choose two flat changes. At higher contact check existence and use \eqref{eq:costfinite} or \eqref{eq:costinfinite}.\\\bottomrule
+\end{tabularx}
+\caption{Data for a single comparison. The first row covers all local layouts of count one. Subsequent rows give constructions under additional specifications.}\label{tab:onechoices}
+\end{table}
+
+\newpage
+\run{Why uniqueness survives.} We began with a bend profile along one diameter. We ended by changing fibers while keeping half the material fixed. In the last experiment every positive disk through the mark samples \emph{both} sides of the acoustic surface.
+
+A disk through the mark lying entirely in the given half would maximize $s$ at its center. It would be tangent to the regular level containing the comparison orbit. Its unit normal $\nu$ would satisfy
+\[
+        \nu\cdot K=0,\qquad |N\cdot\nu|\le\sin\theta=1/\sqrt2
+\]
+by \eqref{eq:bestcut}. This rules out positivity. The same argument applies on the other side.
+
+Here is a way to see the limiting angle directly. The component of $N$ along the comparison already accounts for half its squared length. The two components perpendicular to the comparison share the other half. Even if we align the cut normal with the entire perpendicular component, we can only reach equality. Turning the normal towards $N$ makes the disk positive, but now a short segment of the orbit passes from one face of the disk to the other.
+
+Return to the face of the disk in \fg{crosscut}. Two distinct completions must differ in their arrows or colors on every such disk, however small. The difference can be invisible to every derivative at the center. The disk test of Section~\ref{sec:put} reads the arrows and the potential on that whole neighborhood of the mark. To repeat the experiment of \fg{markcuts} here, paint the potential on the cut as well as drawing the arrows. Set the two colors equal at the center by fixing the additive constants. If the arrows agree everywhere on the cut, some colors away from the center must differ.

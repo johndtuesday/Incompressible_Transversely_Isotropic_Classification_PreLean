@@ -1,0 +1,129 @@
+\FloatBarrier
+\paperappendix{No spreading. Finding the motion of a pressure surface}\label{app:D}\crumb{Appendix D. No spreading. Finding the motion of a pressure surface}
+In Section~\ref{sec:nospread} one can slide a helical bundle along its axis without changing the pressure. Do pressure levels still carry a rigid motion when the curvature changes along a fiber? We recover the motion from the force balance and separate this case from the cylindrical bands of Section~\ref{sec:bands}. We start at a bent fiber, where $k>0$. Two quantities that might vary along or across a fiber have to be eliminated before this direction is visible.
+
+\subsection{A frame on a pressure surface}
+Use the frame and scalars of Section~\ref{sec:turns}, with $d=Y\log k$, $\ell=n\cdot\D_Y Y$. We temporarily use vector fields as differentiation operators. In frame components let $w_i$ give the rotation of the frame in direction $e_i$, so $\D_{e_i}e_j=w_i\times e_j$ for $(e_1,e_2,e_3)=(X,Y,n)$. Then
+\begin{equation}\label{eq:angular}
+ w_1=(m,-k,0),\quad w_2=(\ell,-m,q),\quad
+ w_3=(-d,q,m-t).
+\end{equation}
+Indeed symmetry of $\D g$ gives $\D_n n=qX+dY$ and $n\cdot\D_Y X=m$. Incompressibility gives $Y\cdot\D_Y X=q$ and the remaining component follows from $X\cdot\curl X=t$. Set $V=kY$, $Z=n/k$, so $Zp=1$. Commutation of Cartesian derivatives says
+\[
+ e_iw_j-e_jw_i+w_i\times w_j=w([e_i,e_j])
+\]
+using ordinary component derivatives and linear extension of $w$. The three entries for $(1,2)$ and the second for $(3,1)$ yield, with primes along $X$,
+\begin{align*}
+ k\ell&=m^2-q'-q^2,& m'&=V\log k-2qm,\\
+ \ell'&=Ym+q(k-\ell),& nk&=U+m^2+2m(m-t)+q^2-q'.
+\end{align*}
+Thus $Vm=(k\ell)'-qU$. The brackets from \eqref{eq:angular} are
+\[
+ [X,V]=0,\quad [Z,X]=X+B V,\quad [Z,V]=tX+C V,
+ \qquad B=2h/U,\quad C=1+(4mh-2q')/U.
+\]
+The Jacobi identity gives $t'=0$, $C'=VB$. Set
+\[
+ R=q^2+h^2,\quad G=R+U/4,\qquad D=V-tX.
+\]
+Substitution gives $0=U(C'-VB)=4G'+Vt$, whence $G''=0$. Since $[X,D]=0$ we obtain
+\begin{equation}\label{eq:Dtangent}
+ D\log k=h'+2qh,\quad Dq=(h'+2qh)',\quad Dh=(3h^2+q^2-q')'.
+\end{equation}
+
+\subsection{The affine variation along a fiber}
+Put $w=(q,h)$, $P w=(-h,q)$, and $J=\det(w,w')+(G+R)h$. Expanding \eqref{eq:Dtangent} gives $2J'=DG$. Thus along any fiber $G$ is affine and $J,DJ$ are polynomials of degree at most two.
+
+Suppose $G'\ne0$. Then $R>0$ since at a zero of $w$ we would have $0=R'=G'-Uq/2$. Use just the two polynomials $G,J$ and continue the real ordinary equations
+\[
+ w'=\frac{G'-Uq/2}{2R}w+\frac{J-(G+R)h}{R}Pw,
+ \qquad U'=2qU,\quad R=G-U/4 .
+\]
+They preserve $|w|^2=R$. Continue toward the finite zero of $G$. On $R>0$ the bound $|w|\le\sqrt G$ keeps $U$ bounded above and away from zero by integration. The interval must end earlier. Bounded $U'$ gives a limit, and positive limiting $R$ would permit continuation. Thus at distance $x$ from this nearer endpoint,
+\[
+ R\sim |G'|x,\quad w=O(x^{1/2}),\quad w'=O(x^{-1/2}),\quad
+ w''=O(x^{-3/2}),\quad R'''=-U'''/4=O(x^{-3/2}).
+\]
+These follow successively from $q\to0$, the equation and its derivative.
+
+In $DJ$ eliminate $D$ by \eqref{eq:Dtangent} and commutation with primes. The resulting expression in ordinary derivatives equals a bounded quadratic polynomial on the original arc. Both sides are analytic on the continued interval by analytic ordinary differential equations. Only this identity is continued. No extension of the physical neighborhood has been assumed.
+
+In fact $Dw=-Pw''+L$ with $L$ bilinear in $w,w'$. Its contribution from $L,L'$ in $D\det(w,w')$ is $O(x^{-1/2})$. The other terms there are
+\[
+ w''\cdot w'-w\cdot w'''=2(|w'|^2)'-R'''/2 .
+\]
+The derivative $D((G+R)h)$ costs at most $O(x^{-3/2})$. Thus $(|w'|^2)'=O(x^{-3/2})$ and integration gives $|w'|^2=O(x^{-1/2})$. This contradicts $|w'|^2\ge (R')^2/(4R)\sim |G'|/(4x)$. Hence $G'=0$ and $Vt=0$.
+
+\subsection{The transverse variation on a surface}
+Now $C_0=DG$ is constant along a fiber. Work provisionally where $q\ne0$ and set $\lambda=(D\log k)/q$, $T=D-\lambda X$. Substitution gives
+\begin{align}
+ h'&=(\lambda-2h)q,& q'&=-U/4-(\lambda-2h)h,\nonumber\\
+ J&=\lambda R+Uh/2,& C_0&=2R\lambda'.\label{eq:reduce}
+\end{align}
+In particular $TU=0$, $Tq=\lambda'q$, $Th=\lambda'h$ (use $Dh=(G+\lambda h)'$), and $[T,X]=\lambda'X$. Applying $T$ to $h'$ gives
+\[
+ T\lambda=\lambda\lambda'+(h/q)\lambda''=(J/R)\lambda',
+ \qquad \lambda''=Uq\lambda'/(2R).
+\]
+If $C_0\ne0$, use $TR=C_0$ and $T\lambda'=(T\lambda)'+(\lambda')^2$ in $T(2R\lambda')$. This gives
+\[
+ \frac{DC_0}{C_0}=\frac{2C_0}{R}+2J(1/R)' .
+\]
+The left side is constant along $X$. With $z=J\ne0$ on a shorter interval and $z'=C_0/2$, integration gives $1/R=A+B_0/z^2$ for constants $A,B_0$. Here $B_0\ne0$ since $R'=-Uq/2$. Consequently
+\[
+ R=\frac{z^2}{Az^2+B_0},\quad U=4(G-R),\quad
+ q=\frac{-C_0 B_0 z}{2(Az^2+B_0)((GA-1)z^2+GB_0)}.
+\]
+Multiplying the expression for $J$ by $h$, using $q'$, and squaring gives the necessary identity
+\[
+ z^2(R-q^2)=\big[-R(U/4+q')+2G(R-q^2)\big]^2 .
+\]
+As rational functions these cannot agree. For $A\ne0$ the left side grows as $z^2/A$ and the right is bounded, even when $GA=1$. For $A=0$ the degrees at infinity are four and eight. This comparison only clears denominators on an interval.
+
+Thus $C_0=0$ wherever $q\ne0$. On the interior of $q=0$, $U'=G'=0$ makes $h^2$ and hence $h$ constant on each arc, so $J'=0$ there as well. By continuity $G$ and $t$ depend locally only on $p$. Where $q\ne0$, both $X\lambda$ and $V\lambda$ vanish by \eqref{eq:reduce} and the equation for $T\lambda$.
+
+\subsection{Turns and neighboring surfaces}
+Take product coordinates $(s,v,p)$ by applying the commuting flows $X=\partial_s$, $V=\partial_v$ to a transverse curve. Call an $s$ interval active if $q$ is nonzero somewhere on it. On an arc with $q\ne0$, \eqref{eq:reduce} and $U'=2qU$ form an autonomous system with constant $\lambda$. Any endpoint with $q=q'=0$ would be an equilibrium, impossible by uniqueness. Every intervening zero is simple, and $\lambda=2h+h''/q'$ there fixes the same constant on both sides. Accumulation of such zeros would give $q=q'=0$ for the continued system with that fixed constant. Thus on an active interval the equations hold through every turn.
+
+Activity is open in $(v,p)$. Evaluate at a nonzero station to see that $\eta=\lambda+t$ is smooth on active labels and constant in $v$ on each connected active interval at fixed pressure. There $Vq=\eta Xq$. At a proposed inactive endpoint in $v$, start sufficiently close on the interval with $q\ne0$ in the middle third of the $s$ range. Translation by $-\eta\Delta v$ in $s$ carries this value to the endpoint, a contradiction. Each surface in the box is wholly active or wholly inactive.
+
+On active surfaces $K_0=V-\eta X$ annihilates $U,q,h,t$ and $ZU=2(U+F+\eta h)$. The brackets give
+\[
+ [Z,K_0]=-(\lambda+\dot\eta)X+\tfrac32 V,
+\]
+where dots denote pressure derivatives. Apply to $U$ where $q\ne0$ to find $\dot\eta=\eta/2+t$. This keeps $\eta$ bounded toward any interior pressure endpoint of an active interval. Moreover $[Z,X]\log k$ gives
+\[
+                 Zq=q\{1+[\eta(\eta-2m)-2F]/U\}.
+\]
+On a smaller closed box the coefficient is bounded. A short $Z$ trajectory starting with nonzero $q$ at a middle station reaches the proposed endpoint keeping $q$ nonzero, since $Zp=1$. This again contradicts inactivity.
+
+Hence the alternatives are locally separated on $k>0$. In the active case
+\[
+                K=e^{-3p/2}(V-\eta X)
+\]
+commutes with $X,V,Z$ and preserves their metric $\diag(1,U,1/U)$. Thus $\D K$ is skew. Differentiating the skew equations and cyclically permuting indices makes all second derivatives zero. The affine field has nonzero angular velocity since $|K|$ varies along an active fiber. It preserves $p$ and carries $X$ into itself.
+
+\subsection{Recovery of the cylindrical bands}\label{sec:recoverbands}
+Suppose $\mathcal A$ is empty on a ball. On $k>0$, $q=h'=0$ gives $V\log k=0$, hence $k=k(p)$ locally. Also $m$ is constant on each local sheet since $t,G$ are and $h^2=G-U/4$. In the tangentially parallel frame $X,Y$ the normal components of the tangent derivatives form the matrix
+\[
+                     \begin{pmatrix}k&m\\m&m^2/k\end{pmatrix}.
+\]
+Its kernel has a constant unit direction in space along the sheet. Indeed both the tangential and normal derivatives of this unit vector vanish. The other eigenvalue is $\Lambda=k+m^2/k$. The derivative of $\X+n/\Lambda$ on the sheet projects onto the kernel. This gives a circular cylinder, and $\D_n n=0$ makes its offsets coaxial. The components of $X$ along its principal directions are constant on each cylinder, giving \eqref{eq:bandlaw}.
+
+\run{One axis through finite-order zeros.} Let $\mathcal O$ consist of points with some positive-order derivative of $p$ nonzero. At such a point let $j$ be the first nonconstant Taylor degree. This includes a critical point where $j$ may be arbitrarily large. We need to recover a line in space through nearby data even at such a point. A cap of directions where the gradient of its homogeneous polynomial is nonzero gives a connected open cone of bent points sufficiently near the vertex. The local axes agree by overlap since an open cylinder patch determines its axis. Both axial translation and rotation annihilate $p$ throughout the cone and hence to every order at its vertex. In fact any first nonzero Taylor polynomial of either derivative would have to vanish on an open set of directions.
+
+In formal Taylor series this says $p=P(\rho)$ with $\rho$ squared distance to that axis, expanded at the value at the vertex. Off the axis use $\rho$, angle, and height as coordinates. On it, invariance removes height and leaves only the radial powers of each homogeneous polynomial. For a rigid velocity $L=b_0+\omega\times\X$, $Lp=P'(\rho)L\rho$. With the axis on the vertical through the origin,
+\[
+ L\rho/2=x(b_0)_1+y(b_0)_2+z(x\omega_2-y\omega_1).
+\]
+Unless $L$ preserves the axis, this is a nonzero polynomial of degree at most two. Orders of nonzero series add. Thus some coefficient through degree $j+1$ of $Lp$ detects $L$, since the onset of $P'(\rho)$ is $j-1$ off the axis and $j-2$ on it.
+
+The full kernel in the six-dimensional space of rigid velocities therefore has dimension two. This finite bound depends on the point. For example, off an axis, winding an axial field by a circumferential component vanishing to order $l$ in $r-r_0$ gives $j=2l+1$ by \eqref{eq:bandlaw}. Four independent linear tests from the list at the given point stay independent nearby. Their common kernel equals the full kernel there and its orthogonal projector in this fixed space is smooth. On the bent subset the axis is locally fixed, so the derivative of the projector vanishes. This subset is dense in $\mathcal O$ since a whole open set with $\grad p=0$ contains only flat points. Thus the derivative vanishes everywhere in $\mathcal O$. This determines one axis on each connected component.
+
+\run{Whole cylinders and the background.} The motion equations for $p$ and the carrying equations for the line hold there by density. A fixed-radius slice of the ball is connected. Its angles form an arc or a circle and every vertical interval contains the height of the ball center. At zero radius the slice is a segment. On a connected piece in the component some positive-order derivative norm of $p$ stays constant and nonzero by these motions. Indeed a local axial translation or rotation carries every Cartesian derivative tensor by an orthogonal transformation. A relative limit still has this positive norm by continuity. A small ball about it lies in $\mathcal O$, meets the given component, and cuts out a connected neighborhood in the slice after shrinking. The limit is therefore in the same piece. The piece is open and closed in the slice. This argument includes the axis, where translation alone moves along the slice. The attained radii form an interval by connectedness, relatively open by openness of the component. Hence it is an entire band. A local lift is carried by small motions with positive sign by continuity. Thus off the axis its two signed components are functions of radius even at finite-order straight crossings.
+
+Write $P_X=X\ot X$ and let $P_i$ be its band's axial projector. Inside that band
+\[
+                  |P_X-P_i|_{\rm F}^2=2r|\grad p|
+\]
+with the Frobenius norm. At an interior edge all positive-order derivatives of $p$ vanish. On approaching an edge point $o$ from the band, the identity bounds $|P_X-P_i|_{\rm F}$ by $C_l|\X-o|^l$ for every $l$, using flatness of $\grad p$ through order $2l$. The smooth ambient difference has zero Taylor series there, since the estimate holds on an inward cone, also at an axis edge. In particular two bands touching inside the ball must have identical axial projectors. The axes can be distinct parallel lines. At a nonflat straight crossing there was no such choice of two axes. Along distinct bands meeting a compact subset their distances from points of that subset in the bands to interior edges tend uniformly to zero, since disjoint balls of a fixed positive radius cannot accumulate there. For any such point choose an edge point at a distance tending to zero. At order zero subtract its value $P_i$ and at every positive order subtract the zero derivative there. Uniform continuity of each derivative of $P_X$ on a slightly larger compact subset proves \eqref{eq:tails}. Subtracting the extensions $L_i$ leaves a smooth projector constant inside each band and agreeing to every order with $P_X$ outside. Its divergence is zero everywhere, so its lift is straight with no spreading. Section~\ref{sec:chords} recovers precisely the required background.

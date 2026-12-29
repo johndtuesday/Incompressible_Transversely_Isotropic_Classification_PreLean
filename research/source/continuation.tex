@@ -1,0 +1,90 @@
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=1.02in,top=.98in,bottom=.97in]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{19384B}\definecolor{teal}{HTML}{006464}
+\definecolor{rust}{HTML}{A03B16}
+\pagestyle{fancy}\fancyhf{}\setlength{\headheight}{15pt}
+\fancyhead[L]{\sffamily\small\bfseries\color{teal}TRANSVERSE ISOTROPY\quad / \quad PART VII}
+\fancyhead[R]{\sffamily\small\color{teal}CONTINUATION\qquad C\thepage}
+\fancyfoot[L]{\small\itshape\color{ink}Supporting calculations for Sections 47 and 48}
+\fancyfoot[R]{\small\color{ink}Working paper\qquad 167}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.7pt}\raggedbottom
+\newcommand{\heading}[2]{{\sffamily\bfseries\small\color{rust}#1\par}\vspace{2pt}{\LARGE\bfseries\color{ink}#2\par}\vspace{4pt}}
+\newcommand{\lead}[1]{\par{\bfseries\color{teal}#1}\enspace}
+\newcommand{\dd}{\mathrm d}
+\begin{document}
+\heading{READING THE TRACES\quad / \quad ITEMS 134--137}{What is kept fixed on the level?}
+The acoustic level is the set where the tangent to a material fiber makes an angle of $45^\circ$ with the line of the prescribed similarity $K$. In the plane of orbits, a regular level is a curve. A single tangent vector there does not determine how adjacent fibers meet the curve. Use $s=\theta-\pi/4$, $X=Le$, $Y=L(k\times e)$, $\mu=Xs$, and $n=Ys$ as in Section 47. The earlier papers often use $m$ for $\mu$.
+
+\lead{Tangency on an arc.} For the projected fiber itself to run along the acoustic curve, $\mu$ must vanish on an interval. In item 136, pp.~9--14, the tangential derivatives of this zero trace also vanish. This is what permits the weighted estimate on the elliptic side. For example, for a transverse parameter $t$ starting at the arc and a differentiated trace $v$ with $v(0)=0$,
+\[
+ \int_0^T\frac{|v(t)|^2}{t}\,\dd t
+ \le \int_0^T\int_0^t|v'(a)|^2\,\dd a\,\dd t
+ \le T\int_0^T|v'(a)|^2\,\dd a .
+\]
+It would be invalid to infer these differentiated boundary conditions from tangency at one point. The analytic estimate differentiates along the arc. The transverse data can still be smooth and flat relative to another choice. Item 137, pp.~4--5, checks the order in which the two estimates are used. The one-sided uniqueness calculation in Section 47.2 uses the value at the starting station, so the energy must also control one derivative along the arc.
+
+\lead{A change of normalization.} Multiply $K$ and its pressure rate by $\lambda>0$. The ruler divides lengths by $\lambda L$. Both $A$ and $n$ are multiplied by $\lambda$, whereas the physical twist $\tau=N\cdot\operatorname{curl}N$ is unchanged. For a translation $L\tau=A/2-n$ on the guide. The vertical example in Figure 70 uses $L=1$. For $c\ne0$ the candidate with an additional rotation has
+\[
+ d\,w^2-w+b^2=0,\qquad
+ w=Z^2,\quad d=1+r^{-2},\quad b=c(r-r^{-1})/2 .
+\]
+At $r=1$, $w=1/2$, $2dw-1=1$, and $w'=1/2$. The transverse path has $r'(0)=-1$. Hence $g'_0(0)=1/2$ for either sign of $c$. The cylindrical inclination evaluated at the perturbed point need not equal its value at the original station.
+
+\lead{Oblique incidence.} In $Q'=\alpha X+\beta Y$ both coefficients are nonzero. Eliminating $\alpha\mu+\beta n$ from the pressure trace, as in Section 47.4, retains the unknown direction. The elliptic construction uses a second boundary. Its auxiliary choices can be redundant. Uniqueness with direction and twist fixed uses the strict gap $3/4-1/2$ in item 137, pp.~17--18. It supplies neither a free third profile nor an existence result for arbitrary complete traces. The finite turning data on p.~19 can require smaller and smaller strips.
+
+\newpage
+\heading{A WHOLE HALF OF THE MATERIAL\quad / \quad ITEMS 141--144}{Why changing the parameter is harmless here}
+Take a regular normal mark. On a projected fiber use inclination excess $s$ in place of spatial arclength $\ell$. At the mark $\dd s/\dd\ell=\mu_*/(\sqrt2 L_*)\ne0$. Set $a=|\ell|$ on the side $s>0$, measuring distance from the mark. Then $s(a)/a$ tends to a strictly positive number. The outward side can be the part of the path traced \emph{backwards} in $\ell$, as in the circular example.
+
+\lead{Reading the condition on the curve itself.} For $j\ge1$ let $\mathcal I_j$ consist of smooth functions through zero on the positive side satisfying the bounds $C_B e^{-B/s^j}$ for every $B>0$. Use the corresponding class of flat functions for $j=0$. Both are closed under differentiation, integration from zero, and multiplication by smooth factors. For differentiation use the short forward differences of Appendix K.5. For integration the exponential is increasing. A smooth parameter change fixing zero with positive derivative preserves the class in both directions by comparing its argument with two constant multiples of $s$. This last assertion uses the quantifier \emph{every}.
+
+Compare two actual completions with the same incoming half. Assume their differences in $\mu,A$ on the central fiber belong to $\mathcal I_j$. Write the position, frame, and arclength equations of Section 48.1 with $s$ as independent variable. All denominators are separated from zero. If $D(s)$ denotes the norm of the state difference, then on a common interval
+\[
+ D(s)\le C\int_0^s\big[D(u)+|\Delta\mu(u)|+|\Delta A(u)|\big]\,\dd u .
+\]
+The integral inequality gives $D\in O_B(e^{-B/s^j})$ for every $B$ when $j>0$, with the analogous power bounds at $j=0$. For the respective inverse functions $s_1(a),s_2(a)$, the mean value theorem gives
+\[
+ |s_1(a)-s_2(a)|\le C\,|a_1(s_2(a))-a_2(s_2(a))|.
+\]
+Consequently the Cartesian displacement between the curves at equal $a$ satisfies the same rate. Conversely, differentiate the displacements and use the two formulas for recovering $\mu,A$ in Section 48.1. The same inverse argument returns to equal $s$. This is an equivalent test between actual completions. A curve proposed on its own still has to match the initial point, tangent, and incoming geometry.
+
+\lead{The two signs of contact.} For inward contact the estimate on the enclosing region in item 141 yields analyticity \emph{along} the fiber. Its construction on p.~20 also supplies a reference at outward contact for analytic marked readings. It cannot turn an arbitrary given smooth half into one of these references. For simple outward contact the direct construction in item 142 starts with the whole given half. For higher orders item 143 starts the relative construction with a two-sided reference. Appendix K.4 explains the estimate separating the two cases.
+
+\newpage
+\heading{THE TWO GRAPH READINGS\quad / \quad ITEMS 145, 147, AND 148}{Where a hidden degree of freedom could enter}
+Fix the entire smooth half on $s\le0$. Work on one label side $v=\epsilon t$, with $h(t)=\epsilon\eta(\epsilon t)>0$, $h(0)=h'(0)=0$, and $Z(t)=\int_t^{t_*}\dd u/h(u)$. The following checks use the conventions of Section 48.7. Item 147 uses $\gamma$ for $h$ and $T$ for $Z$.
+
+\lead{Can the edge determine the next derivative?} Write $W_i=\partial_s^iW|_0$ and $\mathcal B_i=\partial_s^i\mathcal B|_0$ for the signed-label system, before changing to $t$. At nonzero $v$ we have
+\[
+ \mathcal B_0 W_{i+1}=(\partial_s^i\mathcal F)_0-\partial_v W_i
+           -\sum_{a=1}^i \binom{i}{a}\mathcal B_a W_{i+1-a},
+ \qquad \det\mathcal B_0=\eta^2 .
+\]
+Use the auxiliary ordinary equations first. The right side involves only orders already available. At zero the determinant vanishes. The limits exist because the input is a genuine smooth half. Freely assigning three edge functions would remove this justification.
+
+\lead{Can a trial pass on isolated scales?} The test requires the highest passing order to tend to infinity on the full tail, on each side. Necessity fixes a sufficiently high order first and only then takes $R$ large. For that order the integrated trial terms gain a factor of order $\kappa^2$, where $\kappa=\max h$ on the interval. The potentially large derivative of the coefficient difference hitting a known first derivative has no factor of the order. The first commutator that does carry this factor stays in the flux. These are different terms. See item 147, pp.~11--13. In (6) the weight is the \emph{product} of a positive-part power and a label exponential.
+
+\lead{Can a splice alter the auxiliary field?} Adjacent accepted intervals overlap on $[R,4R]$ in $Z$. Compare the fits at a fresh fixed order below both winning orders. The interval $[1.4R,2.6R]$ has margins proportional to $R$ and contains the whole transition $[1.6R,2.4R]$. The estimate covers the radial interval from zero to $(2Dh)^2$, including the graph $(Dh)^2$. Therefore the integral from zero used to recompute the frame stays inside the comparison region. An estimate restricted to the graph would leave a gap here. On the true inner region replace the fit by the continuation from the edge before imposing the new trace.
+
+\lead{Can a correction appear at the tip?} Appendix K.5 checks the sign and the incoming derivatives. For uniqueness of two solutions with the same graph traces one also needs their difference to obey all rates \emph{before} applying the homogeneous weighted estimate. Item 147, p.~14, obtains this by the flux comparison of actual solutions. Smooth matching alone would only give all power bounds. Use item 148, R3, for the exterior when slices are disconnected.
+
+\newpage
+\heading{FAILURE OF EXISTENCE\quad / \quad ITEMS 144, 146, 147, AND 148}{What the obstruction proves}
+Consider $K=e_z$ and $c=0$. In items 146 and 147 the label $u$ is set by $\nabla u=(\cos 2s)f$ in the projection plane. Along the acoustic curve $\dd u/\dd v=\cos\psi>0$, equal to one at the mark. Consequently $\eta_v=(\dd u/\dd v)\eta_u$ when the subscripts denote the choice of label. The order and the leading sign are unchanged. The comparison below fixes this flux label.
+
+\lead{Cubic incidence.} Set $\mu(s,0)=1$, $A(s,0)=0$, and use the pressure derivative $P(u)=2u+7u^3$ of item 146. With the force projections of Appendix K, the flux form gives at $s=0$
+\[
+ \mu(0,u)=1+4u^2+O(u^4),\qquad A(0,u)=4u+16u^3+O(u^4).
+\]
+Thus $A/2-P=u^3+O(u^4)$. This polynomial calculation checks the reference. It does not exclude another layout continuing a perturbed half.
+
+\lead{The contradiction.} On the selected shrinking scales $s=T^2x$, $u=Ty$, normalize the difference in tilt rate by the amplitude and the difference in turn by a further factor $1/T$. The limiting pair, denoted $M,V$, satisfies
+\[
+ M_y=V_x/2,\qquad V_y=4xM_x+8M,\qquad
+ M_{yy}=2xM_{xx}+6M_x .
+\]
+For $\xi\in\mathbb R^6$, $\Delta_\xi M(-|\xi|^2/2,y)=-2xM_{xx}-6M_x$. A $C^2$ limit across $x=0$ would therefore give a harmonic function of seven variables on a ball containing the closed ball of radius three. On any diameter through zero the Poisson denominator has the form $(9-2\zeta\,e\cdot\omega+\zeta^2)^{7/2}$ with $|e|=1$, $|\omega|=3$. Its complex zeros have modulus three. The branch from zero is uniformly bounded away from singularities on smaller closed disks. Integration therefore extends the diameter trace to $|\zeta|<3$. The constructed trace $G_0(-\zeta^2/2)$ has radius exactly $\sqrt2$ by the positive moments in item 146, p.~6. This is the contradiction.
+
+\lead{What bears the analytic load.} The conclusion uses a common incoming neighborhood and a compact limit for \emph{any} proposed exit. The moving complex domains need collars only at each finite step (144, pp.~12--15). The primitive estimate needs a zero band at the lower edge and retains an affine tail (146, pp.~13--15). Its cancellation is $8\mu+2(-4\mu)=0$. Fix the amplitude constant before taking the high derivative order in the weighted estimate (146, pp.~16--18). At flat contact the comparison uses the new pressure forcing on the old initial data (147, pp.~22--24). Omitting that change would require an unavailable estimate at zero. These analytic steps remain dependencies of the argument. The algebra checks do not independently establish the uniform estimates. The flat example concerns one specially constructed drift and a continuation retaining the translation.
+\end{document}

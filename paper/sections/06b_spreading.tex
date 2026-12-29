@@ -1,0 +1,129 @@
+\section{Layouts without spreading}\label{sec:nospread}\crumb{Layouts without spreading}
+\subsection{An incompressible flow of constant speed}
+Let two ink marks travel at unit speed along neighboring fibers. Their separation can change while the normal area of an infinitesimal bundle remains fixed. By Section~\ref{sec:measurements} this is precisely $\sigma=0$.
+
+In this section and \appsFull{D}{E}, $X=N$ denotes unit velocity and $\X$ position. Arclength measures travel time. With density one the equations of Section~\ref{sec:euler} become
+
+\begin{equation}\label{eq:steady}
+ |X|=1,\qquad \divx X=0,\qquad
+ \D_X X=\grad p=-\grad\widehat P .
+\end{equation}
+Every steady incompressible Euler flow of unit speed gives such a layout. Reversing the velocity gives the same lines. For constant speed $u_0>0$ and density $\rho_0>0$ use $u_0 X$ and pressure $-\rho_0 u_0^2 p$ up to a constant. The solid is at rest with the normalized pressure $p$.
+
+Write $g=\grad p$ and $k=|g|$. The curvature of a fiber is $k$. Since $X\cdot g=0$, each fiber stays on one pressure level. Where $k>0$ the level is a smooth surface and the fiber is a geodesic on it, meaning that its acceleration is entirely normal to the surface. Differentiating $X\cdot g=0$ in space gives
+\begin{equation}\label{eq:straightprop}
+                  \D_X g=-(\D X)\T g .
+\end{equation}
+Consequently a fiber straight at one point stays straight along its local length. Between two straight fibers there may still be curved fibers on which the pressure gradient is nonzero.
+
+\subsection{The variation of curvature}
+In both helical drawings of Figure~\ref{fig:leads} the pressure levels are cylinders. Along each fiber the curvature is constant. Does preservation of area impose this additional restriction? Consider the set
+\[
+ \mathcal A=\{\X:k>0,\ \D_X k\ne0\}.
+\]
+We test whether every neighborhood of the marked particle meets $\mathcal A$. This includes a possible turning value of curvature at the particle and even a straight fiber surrounded by curved ones.
+
+\begin{theorem}[No spreading]\label{thm:nospread}
+On a sufficiently small ball centered at the mark, the following alternatives give all smooth solutions of \eqref{eq:steady}.
+\begin{enumerate}
+\item Outside $\overline{\mathcal A}$, choose a straight bundle of constant normal area by Section~\ref{sec:chords}. On disjoint cylindrical bands where this background is axial, insert the helical layers of Section~\ref{sec:bands} with the matching conditions given there. The list of bands may be empty, finite, or countably infinite.
+\item At a mark in $\overline{\mathcal A}$, the field is real analytic and admits a rotation or screw preserving $p$. With position, oriented frame, and pressure constant fixed, a curved fiber at the mark takes five real data subject to the tests of Section~\ref{sec:turns}. At a straight fiber there are two data after a choice of axes. The straight set is then one diameter and the pressure has a saddle in a transverse cut.
+\end{enumerate}
+Every allowed choice produces a local layout. The data refer to a lift. Reversing the lift describes the same material.
+\end{theorem}
+
+Constancy here is tested \emph{along} a fiber. The first family allows arbitrary smooth changes of pitch from cylinder to cylinder. In the second family even a very short arc with varying curvature places restrictions on a neighborhood in space. The proof of this distinction is in \appFull{D}. We give the drawings first.
+
+\subsection{Cylindrical bands}\label{sec:bands}
+Choose a line and let $r$ measure distance to that line. A band consists of all points of our ball whose radii belong to an interval open relative to the attained radii. In particular it can include the axis. Write $P_*=N_*\ot N_*$ for the straight background projector. Throughout each chosen band require $P_*=e_z\ot e_z$ in axes adapted to that band. Draw
+\begin{equation}\label{eq:bandlaw}
+       X=A(r)e_\theta+B(r)e_z,\qquad A^2+B^2=1,\qquad
+       p_r=-A^2/r .
+\end{equation}
+The signed rise in one positive turn is $2\pi r B/A$ wherever $A\ne0$. Circles and straight generators are included. The two components stay useful where the rise becomes infinite. If the axis belongs to the band require $A=r\,a_1(r^2)$ and $B=a_2(r^2)$ for smooth functions up to zero. This is necessary as well as sufficient. On a diameter the corresponding Cartesian components are odd and even by rotation. Divide the odd one by the signed radius. An even smooth function is smooth in the squared radius up to zero, since each successive derivative in that variable amounts to dividing an odd derivative by twice the signed radius.
+
+\run{The edges.} In band $i$ form $L_i=X\ot X-e_z\ot e_z$ in its own axes and extend it by zero elsewhere. The extension must be smooth and vanish with every derivative at edges inside the ball. At an accumulation of bands require also, for each compact subset $C$ and each order $j\ge0$,
+\begin{equation}\label{eq:tails}
+                 \sup_C|\D^j L_i|\longrightarrow0
+                 \quad\text{along distinct bands}.
+\end{equation}
+A lift can approach opposite axial directions at two edges. Use $P_*+\sum_i L_i$. Even at touching edges at most one summand contributes at each derivative order. Hence \eqref{eq:tails} gives smooth convergence on compact sets. At every point we have a line projector.
+
+Inside each band \eqref{eq:bandlaw} gives zero spreading and acceleration $-A^2e_r/r$ directly. These conclusions extend over an included axis by smoothness. Elsewhere all derivatives agree with those of the background. Thus the divergence of the new projector has zero curl everywhere, and integrating it on the ball gives one potential. No separate pressure constants have to be fitted across infinitely many edges. The proof that this construction misses no layouts with curvature constant along each fiber is in Section~\ref{sec:recoverbands}.
+
+\run{A design with two axes.} With $z$ vertical choose the background $(\cos\beta(z),\sin\beta(z),0)$. Give $\beta$ two plateaus with different angles. Center a horizontal tube in each plateau along the corresponding direction $e$. For radius $R$, let $w$ be the perpendicular displacement from the axis divided by $R$. Normalize the following vector in the tube,
+\[
+ e+\epsilon\chi_{\rm b}(|w|^2)\,e\times w,\qquad
+ \chi_{\rm b}(u)=\exp[-u/(1-u)]\quad(0\le u<1).
+\]
+Set $\chi_{\rm b}=0$ for $u\ge1$. In Figure~\ref{fig:bands} the transverse marks turn most at an intermediate radius and approach the background at both the axis and the rim. The streamlines use skew axes.
+
+\readmark{fig:bands}\plate[.99]{bands}{Two horizontal tubes cut out of a straight background. The second axis turns through $55^\circ$ in plan. The end views show the projections of the colored arcs, with dots at their starts. The graph gives the angle from the axis for $\epsilon=3$ and $6$.}
+
+The extra condition at accumulating bands has content. Take parallel horizontal axes through $(0,0,2^{-i})$, radii $R_i=2^{-i}/8$, and $\epsilon_i=R_i$. At each edge the join is smooth. Yet on the vertical through the origin the difference quotient of the projector relative to its value at zero vanishes in the gaps and has a nonzero limit at heights $2^{-i}+R_i/2$. In contrast $\epsilon_i=2^{-i^2}$ works since the order $j$ cost is bounded by a constant times $\epsilon_i R_i^{-j}$.
+
+\subsection{A fiber of varying curvature}\label{sec:turns}\crumb{A fiber of varying curvature}
+Where $k>0$ take $n=g/k$ and $Y=n\times X$. Use the positively oriented frame $(X,Y,n)$. In this section $Xf$ denotes $\D_X f$ for a scalar $f$. At the mark set $p=0$ and record
+\[
+ \boxed{\qquad k,\quad q=X\log k,\quad m=n\cdot\D_X Y,\quad
+          \eta=\frac{kY\log k}{q},\quad t=\tau .\qquad}
+\]
+Here $m$ is the signed torsion of the fiber, whose binormal is $-Y$. The scalar $\eta$ compares two rates of change of curvature on the pressure surface. It extends across a turn by continuity as proved in \appFull{D}. It is unrelated to the inclination angle in \eqref{eq:lead}. These quantities have units of inverse length. Reversal changes the sign of $q$ and reverses $X,Y$.
+
+Form the auxiliary numbers
+\[
+ U=k^2,\quad h=m-t/2,\ %
+ F=q^2+m(m-t)+U/4,\quad W=F+\eta t/2,\quad
+ H=2W-\eta^2,\  \delta=U(m-\eta/2).
+\]
+The tests on the data are
+\begin{equation}\label{eq:seedchecks}
+ k>0,\quad (q,q')\ne(0,0),\qquad
+ \delta=0\ \Longrightarrow\ H=0,\qquad
+ q'=-U/4-(\eta-2m)h .
+\end{equation}
+A prime denotes differentiation along the fiber by arc length. On the marked pressure surface $\eta$ and $t$ are constant. To draw its marked fiber integrate
+\begin{equation}\label{eq:curveEuler}
+ k'=kq,\quad m'=(\eta-2m)q,\quad
+ X'=kn,\quad Y'=mn,\quad n'=-kX-mY,\quad \X'=X
+\end{equation}
+with the equation for $q'$ in \eqref{eq:seedchecks}. Copy this arc by the rigid motion with velocity $K$ and angular velocity $\omega$ given at the mark in frame components by
+\[
+             K=(-\eta,k,0),\qquad
+             \omega=(U/2-W,k(\eta-m),kq).
+\]
+In space the velocity is $K(O)+\omega\times(\X-O)$ for mark $O$. This motion and the fiber sweep out the surface because $k>0$. For the neighboring surfaces one more ordinary integration is needed, specified in \appFull{E}. In particular no data function across the surfaces is free.
+
+Take $(k,q,m,\eta,t)=(1,0,0,1,5/2)$. Then $q'=1$, $H=2$, $\delta=-1/2$, and $K=\omega=(-1,1,0)$ at the mark. The screw axis passes through this particle. The fiber crosses the axis at a minimum of its curvature. Figure~\ref{fig:turn} shows the arc and the directions of copying. The data $(1,0,0,0,0)$ also give a curve equation with $\delta=0$ and $H=1/2$. The final implication in \eqref{eq:seedchecks} rules out a material neighborhood.
+
+\run{The shape of the arc.} For the admitted example the pressure surface itself supplies two constants of integration. Along this fiber $\delta=-1/2$ and $G=29/16$ give
+\[
+                   m=\frac12-\frac{1}{2k^2},\qquad
+                   k''=\frac54 k-\frac12 k^3+\frac{1}{4k^3}.
+\]
+Indeed $k''=k(q^2+q')$. Substitute $q^2=G-U/4-h^2$ and use \eqref{eq:seedchecks}. The initial values are $k=1$, $k'=0$. Thus $k$ is even in arc length about the mark. The graph in \fg{turn} has a level tangent in both traces there. The zero of the torsion does not make the fiber planar. Its neighbors on the pressure surface are rigid copies with the same two traces measured from their respective crossings of the axis.
+
+To locate these crossings, let the copy turn through $\varphi$ radians. Its marked particle moves along the axis by $\varphi\, K(O)/|\omega|$ in this example, since $K(O)=\omega$. In particular a turn of one radian advances the crossing by one length unit. Follow the gray curves for the comparison and the colored curves for the streamlines, as distinguished in Section~\ref{sec:threefields}. At the dot their directions differ by $45^\circ$ as unoriented lines.
+
+\readmark{fig:turn}\plate[.99]{turn}{A pressure surface swept out by screw copies of the gold arc. The dot marks the axis crossing. The graph follows the curvature and signed torsion of the gold fiber. Lengths use its radius of curvature at the mark as unit. The picture follows the curve equations and implies no lower bound on the extent of a smooth three-dimensional neighborhood.}
+
+\clearpage\subsection{A straight fiber in the variable family}
+At $k=0$ we lose the normal used in the preceding drawing. Place the straight fiber on the $z$ axis with lift $e_z$. Prescribe a nonzero scalar $a$ and the axial twist $t_0$ at the mark. Put
+\[
+ c=-a^2/2,\qquad f_0=a(a-t_0)/2,\qquad D_0=\sqrt{f_0^2+c^2}.
+\]
+The screw velocity is $cr e_\theta-a e_z$. After a rotation of the transverse axes, the pressure begins with
+\[
+ p=\tfrac12 r^2\{f_0+D_0\cos(2\theta+2cz/a)\}+O(r^3).
+\]
+The two signs are unavoidable because $D_0>|f_0|$. In a transverse cut, the sector of positive $p$ has opening angle $\gamma$ with $\cos\gamma=-f_0/D_0$. Thus the signed rise per radian $-a/c=2/a$ and the angle $\gamma$ can serve as controls, since $t_0=a(1+\cot\gamma)$. Section~\ref{sec:saddle} gives the exact construction and proves that no additional function can be inserted at the straight fiber.
+
+Figure~\ref{fig:saddle} shows this relation in a normal cut. The angle need not be a right angle. As we move along the straight fiber both crossing directions rotate at rate $-c/a$, while the opening between them stays fixed. The drawing gives the limiting directions of the zero level. The actual curves at finite radius follow from the pressure equation.
+
+\readmark{fig:saddle}\lowplate[.96]{saddle}{Normal cuts through three straight fibers of the saddle family. The gold sectors have positive quadratic pressure $p$, the blue sectors negative. The rays give the tangents to the level $p=0$. Here $a=1$ in the chosen length unit and $z=0$.}
+
+There is another way to read the drawing. Holding $a$ fixed, change only the twist of the straight fiber. At $t_0=a$ the two tangent lines are perpendicular. If $t_0/a$ increases, the sectors with $p>0$ close up. In the fluid description it is the sectors of \emph{lower} fluid pressure that close up. Reversing the lift preserves the twist and leaves the pressure sectors in place.
+
+For instance the first cut has $t_0/a=1+1/\sqrt3$. Its acute sectors occupy one third of the limiting disk. The sign of the rise can also be chosen. With $a$ and $t_0$ both reversed the ratio $t_0/a$ and the opening stay fixed while the rotation of the pattern with height reverses. This is a change in the handedness of the drawing.
+
+For an engineer the distinction is substantial. In a band one can select an entire pitch profile. At a straight fiber in the second family a screw rise and an angle already fix the surrounding layout. Both drawings conserve the same normal area. One more choice suggests a different design problem. Set $t_0=0$. The whole straight fiber then has zero twist. Can we require the same of every neighboring fiber?

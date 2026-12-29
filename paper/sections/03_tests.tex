@@ -1,0 +1,127 @@
+\clearpage\part{Material layouts supported by nonrigid deformations}\label{part:nonrigid}
+\crumb{Nonrigid material layouts}
+\section{Additional constitutive tests for a prescribed placement}\label{sec:additional}\crumb{Additional constitutive tests}
+In the experiment with the wider hole the radius was available before a single line had been drawn. So was the family of cylinders on which we eventually drew helices. What can we learn from one of these surfaces alone?
+
+
+For Families 1--4, once the overlapping formulas have been assigned as in Section~\ref{sec:maps}, the calculation in Lemma~\ref{lem:input} gives a first invariant that is analytic in the thickness coordinate and nonconstant on every open interval. Analytic here means locally given by a convergent power series. Its derivative can vanish at individual thicknesses.
+
+\subsection{The layers of the placement}
+Consider Families 1--4 after the reductions in Section~\ref{sec:maps}. The current layers are cylinders $r=\text{constant}$ in Families 1 and 3, planes $x_1=\text{constant}$ in Family 2, and spheres $r=\text{constant}$ in Family 4. Take the unit normal $n$ in the direction of increasing layer coordinate $u=r$ or $u=x_1$. Work first on a regular coordinate box, with connected layers. Here $\grad u=n$ and $\D_n n=0$.
+
+The gradient $\mathbf{F}$ takes the material normal into the current normal line and the material tangent plane into the current tangent plane. The entries of $\mathbf{F}$ in the physical frames of the two layers depend only on $u$, with the corresponding spherical frames identified by $Q$. In particular $Bn$ is normal. On the tangent plane the restriction of $B^{-1}$ is constant in a parallel frame on a plane or a cylinder. On a sphere it is a scalar multiple of the tangent identity, constant over that sphere. These facts follow from the two plane-to-cylinder and cylinder-to-plane gradients in Lemma~\ref{lem:input}, the block in \eqref{eq:twoGrids} and the two spherical stretches $|\dd r/\dd R|$ and $r/R$.
+
+\subsection{One direction and one force}
+In Theorem~\ref{thm:criterion} four linear tests were supplemented by first derivative conditions. For the present maps even the linear balances can be dispensed with. Put $\Pi=\unit-n\ot n$ as in Section~\ref{sec:diff} and recall $D=a\ot a$.
+
+\begin{theorem}[A test on the current layers]\label{thm:oneforce}
+In Families 1--4 a smooth drawing on a regular coordinate box is universal if and only if
+\begin{equation}\label{eq:oneforce}
+                   \Pi Dn=0,\qquad \Pi\divx D=0 .
+\end{equation}
+Equivalently, the current line is normal to the layers, or it is tangent and parallel on each layer. The first test is algebraic. The second requires only first derivatives.
+\end{theorem}
+
+For the law $W=s/2$ the elastic traction on a layer is $Dn$ and the force per unit volume is $\divx D$. The first equation removes the tangential part of the traction, called the shear traction. The second removes the tangential part of the force per unit volume. Ordinary equilibrium for $W=s/2$ alone would allow a tangential pressure gradient. The gold spiral in the wider hole is one example of the difference.
+
+\begin{proof}
+\par\lead{Necessity.} The first reading $X$ is a nonconstant analytic function of the layer coordinate by the calculations in Lemma~\ref{lem:input}. On a dense open set $\grad X$ is a nonzero multiple of $n$. The last two conditions of Theorem~\ref{thm:criterion} immediately give \eqref{eq:oneforce}. We can also see directly which laws supply the two equalities. Center the cubes of $X+\xi s$ for all constant $\xi$. Lemma~\ref{lem:pencil} rules out independent gradients exactly as in the regular-$X$ argument for Theorem~\ref{thm:16}. Hence $s$ depends only on $X$ locally and $Dn$ is normal. The eigenvalue of $D$ on $n$ is either $0$ or $s$, with the choice fixed locally by continuity. In \eqref{eq:layer} for $Xs$ the term containing $f_X$ vanishes because $B$ has normal force. Indeed its physical block is constant along the layer, with equal tangent entries in the spherical case. The remaining term gives $\grad X\times\divx D=0$. This proves both equalities on the dense open set and hence everywhere by continuity. We have used analyticity only of a known scalar function of one coordinate.
+
+\par\lead{The tangent alternative.} Since $Dn=(a\cdot n)a$ and $a$ never vanishes, the first equality gives either a normal or a tangent. The continuous function $(k\cdot n)^2$ takes its values in $\{0,1\}$, so one alternative holds throughout the box. Suppose it is the tangent one. Choose a tangent unit vector $m$ perpendicular to $k$ locally. The surface divergence $\divx_\Sigma k$ is $k\cdot\D_k k+m\cdot\D_m k$, the trace of the tangential derivative in the orthonormal pair $k,m$. In computing the ambient divergence the remaining term is $n\cdot\D_n k=-k\cdot\D_n n=0$. Using $D=s k\ot k$ gives
+\begin{equation}\label{eq:tangentforce}
+   \Pi\divx D=s\nabla^\Sigma_k k+
+             (\D_k s+s\divx_\Sigma k)k .
+\end{equation}
+The two terms are perpendicular. Since $s>0$, $\nabla^\Sigma_k k=0$.
+
+The coefficient $s$ could appear to compensate for spreading. The material unit constraint prevents this. In fact,
+\[
+       s^{-1}=k\cdot B^{-1}k,\qquad
+       \D_k(s^{-1})=2\,\nabla^\Sigma_k k\cdot B^{-1}k=0 .
+\]
+For a plane or cylinder differentiate the physical tangent components in a parallel frame. For a sphere the quadratic form on unit tangents is already constant. Thus $\divx_\Sigma k=0$. Its only remaining term is $m\cdot\D_m k$. The component of $\D_m k$ along $k$ is zero by unit length, so $\nabla^\Sigma_m k=0$ as well. This is parallelism in every tangent direction. Conversely a parallel field has constant $s$ along the layer and satisfies \eqref{eq:tangentforce} with zero left side.
+
+\par\lead{The sphere.} Suppose $k$ were parallel on a spherical patch. For any tangent field $v$ we would have
+\[
+             \D_v k=-\frac{k\cdot v}{r}n .
+\]
+In particular $\D_k k=-n/r$ and $\D_m k=0$. The Lie bracket $[m,k]=\D_m k-\D_k m$ is tangent. Applied componentwise to the Cartesian vector $k$, commutation of ordinary partial derivatives gives
+\[
+       \D_m\D_k k-\D_k\D_m k=\D_{[m,k]}k .
+\]
+The left side is $-m/r^2$ and the right side is normal. This is impossible. No global assumption on the drawing has entered.
+
+\par\lead{The pressure for an arbitrary law.} It remains to check the normal option and the parallel tangent options on planes and cylinders. For the normal option $a$ is a multiple of $n$ with squared length depending only on $u$. For a parallel tangent option the components of $k$ in the parallel basis are constant on each layer. So are those of $a$, up to the sign of the lift, by \eqref{eq:norm}. Thus in every surviving case the readings depend only on $u$. All the tensors of \eqref{eq:channels} preserve the normal line. The physical components of the full elastic stress $\Sigma_W$ depend only on $u$. On the sphere the two tangent entries agree and the tangent shear vanishes.
+
+Write $S_{ij}$ for the components of $\Sigma_W$ in the physical frame. The force is $q(u)n$, where
+\begin{equation}\label{eq:quadrature}
+ q(u)=\begin{cases}
+ S_{11}' &\text{plane},\\
+ S_{rr}'+(S_{rr}-S_{\theta\theta})/r &\text{cylinder},\\
+ S_{rr}'+2(S_{rr}-S_{\rm tan})/r &\text{sphere}.
+ \end{cases}
+\end{equation}
+Follow the right branch of \fg{layers}. Once a line lies in a layer we still have to balance its force within that layer. This second test is what distinguishes a cylinder from a sphere.
+
+\readmark{fig:layers}
+The plane formula is Cartesian differentiation and the cylinder formula is \eqref{eq:cylforce}. For the sphere use $\Sigma_W=S_{\rm tan}\unit+(S_{rr}-S_{\rm tan})n\ot n$, with $\divx n=2/r$. In all three cases
+\[
+                   \pi_W=c_W+\int_{u_*}^u q(v)\,\dd v
+\]
+balances the elastic force. This proves sufficiency for every energy in the stated class.
+\end{proof}
+
+\begin{figure}[tb]\recordfloat{fig:layers}\centering
+\input{figures/layers}
+\caption{The two tests on a current layer. A tangent line has a length inherited from the reference unit step. That length ties the two components of the force in \eqref{eq:tangentforce} together. Each surviving path gives a pressure by \eqref{eq:quadrature}.}\label{fig:layers}\end{figure}
+The second equality in \eqref{eq:oneforce} can be evaluated on the layer in the tangent case. The calculation uses no derivative of the inclination across layers. Thus the freedom to choose a separate inclination on each new cylinder or plane is visible already in the force formula.
+
+
+\subsection{The separate roles of shear and force}
+Neither equality in \eqref{eq:oneforce} can be dropped. For the first example bend a block with $r^2=2X_1$, $\theta=X_2$, $z=Z$. On an interval of radii choose
+\[
+ N=\cos\eta\,E_1+\sin\eta\,E_2,\qquad
+       \sin\eta\cos\eta=b/r^2,\qquad 0<2|b|<r^2 .
+\]
+A smooth branch exists. Since $a_r=\cos\eta/r$ and $a_\theta=r\sin\eta$, the shear $D_{r\theta}=b/r^2$ is nonzero. But $D_{r\theta}'+2D_{r\theta}/r=0$ and the other tangential force is zero. The law $W=s$ even admits a pressure. For $W=Xs$ the angular force of the half stress multiplied by $r$ is
+\[
+     r f_\theta=bX'/r=2b(1-r^{-4}) .
+\]
+It varies with $r$, contrary to \eqref{eq:circulation}. The first test detects a failure invisible to the second.
+
+Now open a sector by $x_1=R^2/2$, $x_2=\Theta$, $z=Z$. Put $\psi=\kappa x_2$ with $\kappa\ne0$, draw $k=\cos\psi\,e_2+\sin\psi\,e_z$, and take the normalized pullback \eqref{eq:line}. There is no normal shear. The component of $\divx D$ along $-\sin\psi\,e_2+\cos\psi\,e_z$ is $s\kappa\cos\psi$ by \eqref{eq:tangentforce}. The second test fails on a patch about $x_2=0$.
+
+\section{Family 1. Bending of a block}\label{sec:fam1}\crumb{Nonrigid material layouts}
+We can now put the two tests to work. On the plane $X_1=\text{constant}$ take coordinates $(X_2,Z)$. On its image cylinder take $(r\theta,z)$ in the unrolled sheet. The same two steps are related by
+\[
+ \binom{r\,\dd\theta}{\dd z}=
+ \begin{pmatrix}\beta r&0\\\gamma&1/(\alpha\beta)\end{pmatrix}
+ \binom{\dd X_2}{\dd Z}.
+\]
+The matrix is constant on that plane and has determinant $r/\alpha\ne0$. Consequently its inverse takes a constant tangent direction on the sheet to a constant line in the reference plane. Restrict a smooth lift to a curve crossing the planes to obtain a smooth angle $\eta(X_1)$. This gives $\mathrm P$. The normal option pulls back to $E_1$ since $\mathbf{F}E_1=(\alpha/r)e_r$. Both choices satisfy Theorem~\ref{thm:oneforce}. Compare Figure~\ref{fig:atlas_F1}. The factor $\alpha/r$ prevents a smooth extension at $r=0$.
+
+\section{Family 2. Opening of a sector}\label{sec:fam2}
+Now the roles of the two flat drawings are reversed. Unroll the reference cylinder first. The current plane has Cartesian axes $e_2,e_z$ and
+\[
+ \binom{\dd x_2}{\dd z}=
+ \begin{pmatrix}\beta/R&0\\\gamma/R&1/(\alpha\beta)\end{pmatrix}
+ \binom{R\,\dd\Theta}{\dd Z}.
+\]
+The determinant of this matrix is $1/(\alpha R)$. Thus precisely the lines of $\mathrm R$ give the parallel tangent fields in the current plane. The radial direction goes to the current normal since $\mathbf{F}E_R=\alpha R e_1$. A negative $\alpha$ changes the orientation of this step and leaves the line unchanged. This proves both alternatives. The shell case is shown in Figure~\ref{fig:atlas_F2}. The factor $\beta/R$ excludes a smooth extension at $R=0$.
+
+\section{Family 3. Cylindrical shear and torsion}\label{sec:fam3}
+We can now bend a sheet and wrap it onto another cylinder. Both drawings unroll, as in \fg{atlas_F3}. The normal step is $\mathbf{F}E_R=(AR/r)e_r$. On the unrolled shells the determinant of the block in \eqref{eq:twoGrids} is $r/(AR)$, the reciprocal normal factor. Again it is constant on each shell. Thus the reference lines away from an axis are exactly $E_R$ and $\mathrm R$. This argument allows arbitrary coincidence of the two tangent stretches and also a stationary value of $X$ on an intermediate shell.
+
+\par\lead{Cartesian extension.} As $R\to0$ the angular column $(k_0r/R,a_0/R)$ must stay bounded. Thus $a_0=0$, whence $k_0\ne0$ by the determinant condition. We must have $r\to0$, $C_0=0$, and $A>0$. The derivative on a horizontal disk through its center would have to take every radial unit vector to a vector of length $\sqrt A$ with argument $k_0\Theta+\delta Z$ up to a fixed origin. It must be $\sqrt A$ times an orthogonal map, so $k_0=\pm1$. Conversely the horizontal map is then
+\[
+ U\longmapsto\sqrt A\,\mathcal R_{\delta Z} Q_{k_0}U,\qquad
+ Q_{k_0}=\diag(1,k_0),
+\]
+where $\mathcal R_\alpha$ denotes plane rotation by $\alpha$. The height is $Z/(Ak_0)$. This is smooth at $U=0$. The case $\delta=0$ is affine. An apparent axis $r=0$ with $R>0$ has unbounded radial derivative and cannot occur in a smooth placement.
+
+The punctured tube is connected. A radial projector has incompatible limits on two perpendicular radii. For a shell line the limiting projector must be invariant under rotations around the axis, hence axial. Choose the axial-positive lift there. Its horizontal projection on a signed diameter has just one component $g(t)$ in the perpendicular horizontal direction. Rotation through $\pi$ makes $g$ odd. It is independent of height because the inclination is. Now $g(t)/t=\int_0^1g'(\lambda t)\,\dd\lambda$ is smooth and even. Any smooth even function of $t$ is a smooth function of $t^2$ up to zero on the right. Indeed, differentiation in $t^2$ replaces an even function $h$ by the smooth even function $h'(t)/(2t)$, and this can be iterated. Rotation about the axis now gives exactly \eqref{eq:axis}. Conversely this formula gives a smooth unit lift through the axis. For each law the Cartesian force curl vanishes there by continuity and a potential exists on the full small ball.
+
+\section{Family 4. Spherical shells}\label{sec:fam4}
+What changes when both tangent directions turn on a curved surface? The reference radial direction maps onto the current normal line. The tangent alternative fails on every patch by Theorem~\ref{thm:oneforce}. Thus Figure~\ref{fig:atlas_F4} gives the only material line for a nonrigid member of this family. If $C_0\ne0$ the spherical center cannot be an interior point of a regular extension. At a reference center a positive limiting image radius would depend in direction on the approach, and a vanishing image radius at positive reference radius would give an unbounded radial derivative.
+
+In particular a single line supplies exactly the marking the spherical deformation permits. The remaining nonrigid placements, affine stretches and logarithmic cylinders, have constant strain invariants. For them the placement alone no longer supplies the regular layers used in Theorem~\ref{thm:oneforce}.

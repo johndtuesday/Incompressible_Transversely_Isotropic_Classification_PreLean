@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the pre-Lean manuscript and identify the release or commit you used."
+title: "Universal placement/material layout pairs for incompressible transversely isotropic solids"
+type: software
+authors:
+  - family-names: Evans
+    given-names: John A.
+    affiliation: University of Colorado Boulder
+    email: john.a.evans@colorado.edu
+version: "prelean-2026-12-29"
+date-released: "2026-12-29"
+repository-code: "https://github.com/johndtuesday/Incompressible_Transversely_Isotropic_Classification_PreLean"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - nonlinear elasticity
+  - transverse isotropy
+  - universal deformations
+  - fiber geometry
+preferred-citation:
+  type: unpublished
+  title: "Universal placement/material layout pairs for incompressible transversely isotropic solids"
+  authors:
+    - family-names: Evans
+      given-names: John A.
+  year: 2026
+  notes: "Pre-Lean working manuscript, 29 December 2026. University of Colorado Boulder."
+  url: "https://github.com/johndtuesday/Incompressible_Transversely_Isotropic_Classification_PreLean/blob/main/release/Transverse_Isotropy.pdf"

@@ -1,0 +1,176 @@
+\FloatBarrier
+\paperappendix{No spreading. Reconstructing the fibers at a pressure saddle}\label{app:E}\crumb{Appendix E. No spreading. Reconstructing the fibers at a pressure saddle}
+The motion found in \appFull{D} copies an arc over one pressure surface. To fill a specimen we must pass from surface to surface. First start with a bent fiber as in Section~\ref{sec:turns}. Then let the pressure gradient vanish on a straight fiber. The four sectors of the transverse saddle must give one smooth material. These are the two reconstructions in the second alternative of Theorem~\ref{thm:nospread}.
+
+\subsection{The pressure equations at a bent particle}
+Retain the notation of \appFull{D}. On an active box the fields $\eta,t,W,H,\delta$ are functions of $p$, since $G,t,\eta$ are, $m'=(\eta-2m)q$, and $V=\eta X$ on $k,q,m$. Put $E=e^{3p}$. Differentiate $\sqrt E K$ in the two tangent directions using \eqref{eq:angular}. The two columns of the resulting skew map determine its axial vector. In frame components we obtain
+\[
+ L=\sqrt E K=(-\eta,k,0),\qquad J=\sqrt E\omega=(U/2-W,k(\eta-m),kq).
+\]
+Here $J$ denotes a vector. Squaring and taking a scalar product give
+\[
+ C=|J|^2=W^2+(t-2\eta)\delta,\qquad M=J\cdot L=\eta W-\delta .
+\]
+Both $\omega$ and $\omega\cdot K$ are constant in space, so $\dot C=3C$, $\dot M=3M$. Here $C$ is a scalar, distinct from the bracket coefficient of \appFull{D}. The first component of $\D_ZJ$ includes the rotation of the frame. With $ZU=2(U+F+\eta h)$ it reads
+\[
+ ZU/2-\dot W+q^2-(m-t)(\eta-m)=3(U/2-W)/2 .
+\]
+Solve this for $\dot W$ and substitute successively in $\dot M$ and $\dot C$. Together with the equation for $\eta$ the result is
+\begin{equation}\label{eq:pressureflow}
+\begin{aligned}
+ \dot\eta&=\eta/2+t,& \dot W&=(7W-\eta t)/2,\\
+ \dot\delta&=3\delta+(\eta+t)H/2+\eta^3/2,&
+ \delta\dot t&=\delta(\eta+2t)-2GH,
+\end{aligned}
+\end{equation}
+where $G=W-\eta t/2+t^2/4$. At $k>0$ we have $G>0$, so $\delta=0$ forces $H=0$ as claimed.
+
+\run{A zero of the coefficient.} At $\delta=H=0$ the data give $m=\eta/2$, $4q^2+U=\eta^2>0$. More generally consider any initial values $p=0$, $\delta=H=0$, $\eta\ne0$. Then $\dot\delta=\eta^3/2\ne0$. It is useful to prove more than smooth uniqueness at this point.
+
+\begin{lemma}[Continuation from one pressure side]\label{lem:edgeODE}
+Take $a\ne0$, $t_0$ arbitrary. On either side of zero a solution of \eqref{eq:pressureflow} continuous up to $(\eta,t,H,\delta)=(a,t_0,0,0)$ must restrict from the same unique real analytic solution through zero.
+\end{lemma}
+\begin{proof}
+Write $y=(\eta,t)$, $w=(H,\delta)$. The two regular equations for $w$ are $\dot w=Q(y,w)$, where
+\[
+ Q(y,w)=\left(\tfrac72 H+\tfrac52\eta^2-3\eta t,\quad
+       3\delta+\tfrac12(\eta+t)H+\tfrac12\eta^3\right).
+\]
+For a candidate on one side these derivatives have limits by continuity. Integrating from zero, even for negative $p$, gives
+\[
+ z=w/p\longrightarrow z_0=Q(y_0,0)
+       =(\tfrac52 a^2-3at_0,\ a^3/2).
+\]
+In particular $\delta$ has no further zero sufficiently close to the endpoint. With $w=pz$ the other two equations become
+\[
+ \dot y=P(y,z,p)=\left(\eta/2+t,\ \eta+2t-2G z_1/z_2\right),
+ \qquad W=(pz_1+\eta^2)/2.
+\]
+This right side is analytic near the initial data. A vanishing first component of $z_0$ causes no singularity. The limit forces $\dot t(0)$ even if no derivative was prescribed.
+
+On a short real half interval or on a small complex disk use the uniform norm. In the latter case take continuous functions holomorphic in the interior. For $z$ in a fixed closed ball about the constant $z_0$ with $z_2$ bounded away from zero solve
+\[
+ y(p)=y_0+p\int_0^1 P(y(vp),z(vp),vp)\,\dd v .
+\]
+On radius $\epsilon$ this is a contraction on a fixed small ball about $y_0$ since all first derivatives of $P$ are bounded there. Its solutions obey
+$\|\Delta y\|\le L\epsilon(\|\Delta y\|+\|\Delta z\|)$. Now use
+\[
+ \mathcal Tz(p)=\int_0^1Q(y(vp),vpz(vp))\,\dd v .
+\]
+The image lies within $O(\epsilon)$ of $z_0$. The last estimate and the factor $vp$ give a Lipschitz constant $O(\epsilon)$ for $\mathcal T$. Its fixed point yields an analytic solution on the disk, real on the real axis by uniqueness. Any continuous one-sided candidate satisfies both integral equations and lies in the specified balls after shrinking. The same contractions give agreement on that side.
+\end{proof}
+
+Where $\delta\ne0$ ordinary analytic existence and uniqueness suffice.
+
+\subsection{The spatial derivatives}
+Solve \eqref{eq:pressureflow} through the proposed readings and use $Q=(X,Y,n)$ now for the frame matrix. In $(p,k,q,m)$ impose agreement of $H,\delta$ computed from the readings with these two pressure functions. The minors in $(q,m)$ and $(k,m)$ are $4qU$ and $-4kq'$, so the two constraints are regular even at a turn. For a fixed Cartesian step $v$ put $\xi=Q\T v$. With $[w]_\times u=w\times u$ prescribe
+\begin{align*}
+ \D_v Q&=Q[w(\xi)]_\times,\qquad \D_vp=k\xi_3,\\
+ \D_v(k,q,m)&=(\xi_1+\eta\xi_2/k)(kq,q',(\eta-2m)q)
+                  +k\xi_3(Zk,Zq,Zm),\\
+ Zk&=(U+F+\eta h)/k,\qquad
+ Zq=q[1+(\eta(\eta-2m)-2F)/U],\\
+ Zm&=\dot\eta/2+\dot\delta/U-\delta\,ZU/U^2 .
+\end{align*}
+Use \eqref{eq:angular} with $kd=\eta q$ and $k\ell=U/2-F+\eta h$. These rates are forced by \appFull{D} and differentiation of $\delta$. In the last row $\delta$ on the right is computed from $k,m,\eta$.
+
+For clarity we give the cancellation for the fixed spatial steps. Temporarily leave $\dot t$ free and write $\mathcal R=\delta\dot t-\delta(\eta+2t)+2GH$. Along $X,Y$ the constraint differences have zero derivative. Along $Z$ the two derivatives are $-2\mathcal R/U,0$. For a second fixed step $v_2$ with components $\zeta$ use $\D_v\zeta=-w(\xi)\times\zeta$. Thus for scalar rates $f_i$ the commutator at steps initially along $e_i,e_j$ is
+\[
+ e_i f_j-e_j f_i-f(w_i\times e_j-w_j\times e_i),
+ \qquad f(\xi)=\sum_i \xi_i f_i .
+\]
+For angular rates add $w_i\times w_j$ to this formula. Inserting the displayed rates and collecting terms gives zero for $p,k,m$ and the following entries for the others,
+\[
+\begin{array}{c|cc}
+ (i,j)&\text{angular vector}& q\\ \hline
+ (1,2)&0&0\\
+ (3,1)&0&-\mathcal R/k\\
+ (3,2)&(\mathcal R/U,0,0)&-\eta\mathcal R/U .
+\end{array}
+\]
+For example the angular entry in the last row uses $e_3\ell-e_2(-d)$ and the derivatives of the components of both steps. The polynomial check in \href{https://github.com/johndtuesday/Incompressible_Transversely_Isotropic_Classification_PreLean/blob/main/verification/code/euler.py}{\texttt{code/euler.py}} expands all entries by this rule.
+
+On \eqref{eq:pressureflow} the three Cartesian derivatives are therefore tangent to the constraints and commute. Starting with the given data, integrate the three fields along the three coordinate axes in succession, including translation of the base particle. Their local flows commute by ordinary uniqueness, and the resulting graph has exactly the prescribed derivatives. This also proves uniqueness and analyticity by analytic dependence of ordinary flows. Equation~\eqref{eq:angular} gives unit length, zero divergence, twist $t$, and acceleration $kn=\grad p$. The turn test ensures activity. This proves both directions at bent marks.
+
+\subsection{The axis of a straight fiber}\label{sec:saddle}\crumb{A straight fiber and a pressure saddle}
+On a connected active component $K$ is a single affine field. On overlaps its formula agrees where $q\ne0$, a dense set. Extend this affine field to the ball and put $\eta=-\sqrt E K\cdot X$ there. On the component and by continuity at its boundary we have
+\begin{equation}\label{eq:screwid}
+       \sqrt E K=g\times X-\eta X,\qquad
+       \grad\eta=(\eta/2+t)g .
+\end{equation}
+Interior boundary points have $g=0$ by the separation in \appFull{D}. Differentiate the first identity along $X$ there, using \eqref{eq:straightprop}. Thus $\omega\times X=0$ and $K$ is parallel to $X$ or zero. Every such boundary point lies on the motion axis. The ball minus this line is connected, and its intersection with the component is nonempty, relatively open, and relatively closed. It is therefore filled by the component. If the mark is straight and in $\overline{\mathcal A}$, take any active component in the ball. The mark must lie on its axis. By \eqref{eq:straightprop} the fiber through it stays straight, giving the whole axial diameter.
+
+Set $p=0$, $X=e_z$ along the axis, $K=cr e_\theta-a e_z$ with $c\ne0$. Here $a$ is the axial value of $\eta$ and $t_0$ that of $t$, constant by \eqref{eq:screwid} and $Xt=0$. Let $P$ be the positive transverse quarter turn. On the axis put
+\[
+ T=\D X|_\perp=S+t_0P/2,\quad S^2=\mu I,\quad T^2=f_0 I,\quad
+ f_0=\mu-t_0^2/4,\qquad A=\D^2p|_\perp .
+\]
+Here $S$ is symmetric trace free and the other entries of $\D X$ vanish. Differentiating \eqref{eq:screwid}, the acceleration equation, and $[K,X]=0$ gives
+\[
+ A=-cI+aPT=\partial_zT+T^2,\qquad
+ -a\partial_zT=c[P,T]=2cPS .
+\]
+Thus $c=-f_0-at_0/2$ and $\partial_zT=aPS$. If $S=0$ at the mark it vanishes along the axis, $A=-t_0^2 I/4$ and $t_0(t_0-2a)\ne0$. Otherwise $c=-a^2/2$, $f_0=a(a-t_0)/2$, $\det A=-a^4/4$. In particular a degenerate transverse Hessian has been excluded without dividing by curvature.
+
+\run{A radial equation.} The quantities
+\[
+ F=\tfrac12\tr((\D X)^2)+U/4,\qquad
+ \delta=g\cdot(\D X)(g\times X)-\eta U/2
+\]
+agree with the previous definitions and extend smoothly across the axis. Put $s=r^2$ and $d=a^2+c^2s$. We have $U=Ed-\eta^2$, $M=-acE$, $C=c^2E$. Differentiate this $U$ along $g$ and compare with $UZU$. Eliminating $\delta$ by $M$ gives
+\begin{equation}\label{eq:radialsaddle}
+ r p_r=f(s,p)=\frac{-U^2+HU+2\eta\delta}{2c^2E}
+            =\frac{d(2W-U)+2ac\eta}{2c^2}.
+\end{equation}
+Initially these formulas apply on individual connected pieces of levels.
+
+In the definite case a short closed axial interval has a uniform tube with $p_r<0$ off the axis and $p$ between two negative multiples of $r^2$. Small negative levels there are connected radial graphs over angle and height. Thus the pressure functions are single valued. They are smooth up to zero by restricting to a diameter in transverse Morse coordinates where $p$ is minus the squared radius, and using evenness as in Section~\ref{sec:bands}. With $W(0)=-t_0^2/4+at_0/2$ the second form of \eqref{eq:radialsaddle} gives
+\[
+                  f_p(0,0)=1-(1-2a/t_0)^2<1 .
+\]
+For the difference $v$ of pressures on any two rays we have $rv'=b(r)v$ with $b<1$. Nonzero data at $r_0$ imply $|v(r)|\ge |v(r_0)|r/r_0$ inward, contradicting $v=O(r^2)$. Radial pressure would make $Xk=0$. This excludes the definite case, including pure rotation.
+
+In the indefinite case $a\ne0$ so the screw reduces the problem to a transverse disk. In transverse Morse coordinates $p=uv$. In a small coordinate square each nonzero level has one connected arc in each quadrant it meets. Thus the readings are single valued in each such sector. They have limits along the diagonals by the smooth Cartesian formulas for $F,\delta,\eta,t$. These diagonals sample every sufficiently small pressure of the corresponding sign. At the axis $\tfrac12\tr((\D X)^2)=f_0$, so $W=f_0+at_0/2=a^2/2$, $H=\delta=0$. Lemma~\ref{lem:edgeODE} gives one common analytic law in all four sectors. The regular arms are included by continuity. This rules out separate flat changes of the law on opposite sides.
+\subsection{Existence and uniqueness at the saddle}
+Take arbitrary $a\ne0,t_0$ and solve \eqref{eq:pressureflow} with these limiting values. Use $\alpha=\theta+cz/a$ and $b(\alpha)=(f_0+D_0\cos 2\alpha)/2$ as in the main text. The Hessian has eigenvalues $f_0\pm D_0$ since its trace is $2f_0$ and determinant $-c^2$. Rotate the transverse axes to take the larger eigenvalue along $\theta=0$ at $z=0$. Since $K\alpha=0$, invariance transports the quadratic coefficient $b$ to every height. From \eqref{eq:pressureflow} we recover $C=c^2E$ and $M=-acE$ by their linear scalar equations and initial values. Substitution in \eqref{eq:radialsaddle} gives $f=2p+O((|s|+|p|)^2)$. Solve the regular scalar equation
+\[
+ \frac{\dd y}{\dd\lambda}
+       =\frac{f(\lambda s,\lambda y)-2\lambda y}{2\lambda^2},
+ \qquad y(0)=s b(\alpha),\qquad p=y(1).
+\]
+The quotient is analytic at zero with size $O((|s|+|y|)^2)$, so small data reach one. The solution is analytic in $s,sb$, both Cartesian analytic. For example $s\cos 2\alpha=(x^2-y^2)\cos(2cz/a)-2xy\sin(2cz/a)$. Rescaling gives $p(\lambda s,\alpha)=\lambda y(\lambda)$ and proves \eqref{eq:radialsaddle}. Conversely $y(\lambda)=p(\lambda s,\alpha)/\lambda$ for a smooth candidate tends to $sb(\alpha)$ by the prescribed Hessian. Its derivative on $\lambda>0$ equals the bounded right side, so it satisfies the integral equation from zero. This proves uniqueness even for smooth candidates.
+
+\run{The norm equation.} Put $v=a\theta+cz$ and $B=(sU-f^2)/d$. Direct differentiation using \eqref{eq:pressureflow} gives
+\[
+       2sB_s+fB_p-2f_pB=-2s(C-c^2E)/c^2=0 .
+\]
+Differentiate $2s p_s=f$ at fixed $s$ in $v$, then subtract the preceding transport equation. For $R=(p_v^2-B(s,p))/s^2$ this gives
+\[
+                  R_s=\frac{f_p(s,p)-2}{s}R .
+\]
+The coefficient is bounded since $p=O(s)$. Here $p_v=s(\partial_\alpha b)/a+O(s^2)$, with the factor $1/a$ from $v=a\alpha$. The limiting value of $R$ is zero since $U=s(c^2+4f_0 b)+O(s^2)$ and $(\partial_\alpha b)^2=c^2+4f_0 b-4b^2$. Uniqueness for this linear equation including the endpoint gives $p_v^2=B$. With $p_\theta=a p_v$ and $p_z=c p_v$ this proves $|\grad p|^2=(f^2+dB)/s=U$.
+
+\run{The signed equation.} Use $\chi=e^{-3p/2}$, $A=K/d$, $\grad\psi=\chi g$, $I=-\eta\chi$, and set
+\[
+                       X=A\times\grad\psi+IA .
+\]
+To see the inversion take the cross product of \eqref{eq:screwid} with $X$ and its scalar product with $X$. These give $X\times K=\chi g$ and $K\cdot X=I$. The two perpendicular terms in the formula for $X$ recover exactly these data. Thus $Xp=0$ and
+\[
+              |X|^2=(\chi^2 U+I^2)/d=1 .
+\]
+Also $\divx A=0$, $\curl A=-2acK/d^2$. Both $\grad I$ and $\grad\psi$ are perpendicular to $K$, so $\divx X=0$. It remains to check the direction of the acceleration.
+
+The formula for $X$ is analytic even on the axis since $d\ge a^2>0$. There $X=e_z$. All its ingredients transform under the same screw, hence $[K,X]=0$. Screw invariance gives
+\[
+ (\curl X)\times K=-\grad(K\cdot X)=\chi(t-\eta)g=(tX+X\times g)\times K.
+\]
+Indeed differentiation of $K\cdot X$ uses both $[K,X]=0$ and skewness of $\D K$. This identity checks only two components. To recover the parallel component use $X\times K=\grad\psi$. Its divergence is $K\cdot\curl X-X\cdot\curl K$. Substituting $\curl K=2c e_z$ and $X$ from the preceding formula yields
+\[
+ K\cdot\curl X=\Delta\psi-\grad\log d\cdot\grad\psi-2acI/d .
+\]
+We have $p_{vv}=B_p/2$ wherever $p_v\ne0$ and hence throughout by analyticity and the nonconstant quadratic angular term. Thus
+\[
+ \Delta p=2f_s+(ff_p+dB_p/2)/s
+          =2f_s+U_p/2=2W-\eta t-U/2 .
+\]
+In the first equality the radial Laplacian contributes $2f_s+ff_p/s$ and the angular and axial derivatives together contribute $d p_{vv}/s$. Also $K\cdot(X\times g)=-\chi U$ and $\Delta\psi=\chi(\Delta p-3U/2)$. Subtract $K\cdot(tX+X\times g)$ and divide by $\chi$. The result is $2W-U-2c^2 f/d+2ac\eta/d=0$ by \eqref{eq:radialsaddle}. Therefore $\curl X=tX+X\times g$ and $\D_X X=g$ also on the axis by continuity. In particular $X\cdot\curl X=t$ with the prescribed sign. The recovered velocity also satisfies \eqref{eq:screwid} since it has unit length. The invertible transverse Hessian isolates the straight axis. A cylindrical band description would have transverse Hessian scalar on an included axis, rank at most one at an off-axis critical point, or zero at a flat edge. The saddle has opposite signs. A straight background has constant pressure. This puts the saddle mark in $\overline{\mathcal A}$ and completes Theorem~\ref{thm:nospread}.

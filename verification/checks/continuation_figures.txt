@@ -1,0 +1,3 @@
+70  max exterior absolute gap 1.08e-13, interior 0.888068 degrees
+72  i=1, max coordinate error 7.05e-09, final plotted offset 6.055833
+72  i=2, max coordinate error 9.03e-09, final plotted offset 5.779266

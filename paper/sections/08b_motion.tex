@@ -1,0 +1,109 @@
+\section{Designing for a prescribed motion}\label{sec:prescribed}
+\crumb{One direction for each orbit}
+Start with the cylinder of Section~\ref{sec:two}. Scratch a short helix on it and copy the scratch by axial translation. Copy it also by rotation and the whole cylindrical patch must repeat the same inclination. Take away the rotation. We are now free to try a different direction at each azimuth. We can even tip the arrows out of the cylinder. Equilibrium must tell us how to coordinate these choices.
+
+\subsection{One point on each orbit}
+Prescribe a comparison $K$ and its rate $c=c_K$. Use one of the five motions in \fg{motions} in any position and orientation. A change of speed multiplies both $K$ and $c$ by the same nonzero constant. We work first near a mark with $K\ne0$.
+
+Meet the orbits by a smooth patch $Z(u,v)$ transverse to $K$. We can always start with a plane normal to $K$ at the mark. A point on the patch labels an orbit. Write $g_t$ for the comparison and $Q_t$ for its rotation as in Section~\ref{sec:carry}. For a unit arrow $U_0(u,v)$ and a number $P(u,v)$ the only possible fill is
+\begin{equation}\label{eq:fillone}
+ \X=g_t(Z),\qquad N(\X)=Q_t U_0,\qquad p(\X)=P+ct .
+\end{equation}
+The matrix $M=[Z_u,Z_v,K(Z)]$ has the three indicated columns. It is invertible by transversality, so the three labels really do locate a particle on a smaller patch. On the starting patch set
+\[
+ B=[(U_0)_u,(U_0)_v,\omega\times U_0]M^{-1}.
+\]
+The chain rule gives $B=\D N$ there. We have reduced the construction to two independent variables.
+
+\begin{theorem}[A section through the orbits]\label{thm:fillone}
+With $K$ nonzero at the mark, every local equilibrium carried by $K$ at rate $c$ is given by \eqref{eq:fillone} with
+\begin{equation}\label{eq:sectionone}
+ M\T\{B U_0+(\tr B)U_0\}=(P_u,P_v,c)\T,\qquad |U_0|=1 .
+\end{equation}
+Every smooth solution gives such an equilibrium. To obtain exactly one similarity retain the solutions of count one in Theorem~\ref{thm:diskcount}, or remove the higher counts of Part~\ref{part:several}.
+\end{theorem}
+\begin{proof}
+The right column in \eqref{eq:sectionone} is $M\T\grad p$. This proves the assertion on the patch. Along any orbit both $\grad p$ and $\divx P_N$ transform by $e^{-\gamma t}Q_t$, proving it throughout. Conversely restriction of a carried solution supplies exactly the displayed data.
+\end{proof}
+
+\run{Testing a second motion on this section.} A section across the orbits need not be a positive cut across the \emph{fibers}. We can still do the entire count on it. For a trial generator $Z_1$ with rotation vector $\omega_1$ and rate $c_1$, denote the pair of residuals in \eqref{eq:diskcarrying} by $\mathcal R_{\X}(Z_1,c_1)$, now using $N$ and its derivatives on the section. Obtain these derivatives from $B$ and the pressure column in \eqref{eq:sectionone}.
+
+Carry the trial velocity at $g_t\X$ back to $\X$ by the inverse derivative of $g_t$. A translation of the starting section can change the speed of a trial rotation, for example. The returned field is
+\[
+       \widehat Z_t(\X)=e^{-\gamma t}Q_t\T Z_1(g_t\X).
+\]
+Its rotation vector is $Q_t\T\omega_1$. Differentiating gives $\partial_t \widehat Z_t=[K,\widehat Z_t]$, where $[K,\widehat Z_t]=(\D \widehat Z_t)K-(\D K)\widehat Z_t$. The scalar rate $c_1$ is unchanged. The direction residual for $(\widehat Z_t,c_1)$ is the old residual at $g_t\X$ rotated back by $Q_t\T$, and the pressure residual is unchanged there. This follows by differentiating \eqref{eq:fillone} in space.
+
+Consequently form the linear operator $\mathcal L(Z_1,c_1)=([K,Z_1],0)$ on the eight constants. Test
+\begin{equation}\label{eq:sectioncount}
+         \mathcal R_{\X}\big(\mathcal L^j(Z_1,c_1)\big)=0,
+             \qquad j=0,\ldots,7 ,
+\end{equation}
+at every point of the section, using the original pair for $j=0$. Indeed $(\widehat Z_t,c_1)=\exp(t\mathcal L)(Z_1,c_1)$. Differentiating in $t$ proves necessity. Conversely the characteristic polynomial of this eight by eight matrix expresses every higher power in terms of the first eight. The exponential series gives zero residual on each short orbit, and these orbits fill the neighborhood. As in Section~\ref{sec:put}, shrink about the mark for a local count. This is the section test of \cite[100, p.~24]{Comp}. On a positive section just the first pair of rows suffices by the energy argument.
+
+\subsection{A surface made by the motion}
+A second way to work is to lay a short thread across the orbits and sweep it by the motion. The orbits now lie \emph{in} the resulting surface. If the fibers cross this surface sufficiently steeply, we can use it as the initial surface for the three-dimensional problem. It takes only a curve of data to make the entire surface repeat.
+
+\run{A screw.} Set $K=r e_\theta+h e_z$ with constant $h>0$. In \fg{sweepone} trace the gold radius $Z(r)=(r,0,0)$ through an angle $t$. The swept surface and a unit normal are
+\[
+       (r\cos t,r\sin t,ht),\qquad
+       n=\frac{r e_z-h e_\theta}{\sqrt{r^2+h^2}} .
+\]
+Choose an arrow along the radius making less than $45^\circ$ with $n$ and a number there. Rotate each arrow by $t$ and add $ct$ to each number. For each $r$ the prescription fixes the arrow all along one helix.
+
+\readmark{fig:sweepone}\plate{sweepone}{Two uses of the same screw. At left, a section meets each orbit once. At right, the gold segment sweeps out the initial surface. The teal curves are comparison orbits. The dark arrows at right are prescribed directors, here normal to the surface.}
+
+\run{What enforces the screw.} Solve the disk problem on the swept surface. Flattening a smooth patch by local coordinates replaces the normal matrix by a positive multiple of the matrix for its unit normal. Symmetry is preserved. The proof of Theorem~\ref{thm:disk} therefore applies. Now compare the solution with the pair in the proof of Theorem~\ref{thm:diskcount}. The initial data agree on the common part of the swept surface, for every small $t$. Local uniqueness gives the screw throughout. The same argument works for each of the five motions.
+
+To guarantee that \emph{only} the screw survives take the arrows $n$ themselves and the pressure $ct$, allowing even $c=0$. In the right drawing of \fg{sweepone} the fibers cross the shaded surface at right angles. The helices drawn on the surface are the paths used to copy the arrows. None is a fiber. A screw always combines rotation and translation. Why should the material fail to admit either of them separately?
+
+On the swept surface the bending is the tangential gradient of $ct$ by \eqref{eq:components}. The two coordinate tangents $e_r,K$ are perpendicular, with lengths $1,\sqrt{r^2+h^2}$. Thus
+\[
+ b=\frac{cK}{r^2+h^2}.
+\]
+This vector turns with the screw. To decide the count it suffices to look at $N$ on the surface. For a trial comparison $L$ write $L_r,L_\theta,L_z$ for its physical components and $\Omega_L w=\omega_L\times w$. The derivative along $L$ is
+\[
+ \D_L N=L_r\,\partial_r n+
+ \frac{L\cdot K}{r^2+h^2}\,\partial_t n+(L\cdot n)b.
+\]
+Taking the radial component of $\D_L N=\Omega_L n$ gives, after multiplication by $(r^2+h^2)^{3/2}$,
+\begin{equation}\label{eq:screwtest}
+ h(rL_\theta+hL_z)=(r^2+h^2)(r\,\omega_L\cdot e_\theta+h\,\omega_L\cdot e_z).
+\end{equation}
+The radial component loses the bending term since $K$ has no radial component. There has been no restriction on the location, axis, or scale rate of $L$. At fixed $t$, $L_\theta=v_\theta+r\omega_{L,z}-ht\,\omega_{L,r}$ and $L_z=v_z+\gamma_L ht-r\omega_{L,\theta}$, with $v$ here the translation in $L$. Compare powers of $r$. The cubic term forces $\omega_{L,\theta}=0$ throughout the angle interval, hence the transverse rotation vanishes. The linear term gives $v_\theta=0$ there, hence no transverse translation. The constant term gives $v_z+\gamma_L ht=h\omega_{L,z}$. Vary $t$ on any open interval. Since $h\ne0$, $\gamma_L=0$ and $v_z=h\omega_{L,z}$. The rate is then forced by the pressure row. The sole generator line is $\R K$.
+
+\subsection{A mark at rest under the comparison}
+If $K$ vanishes at the mark we cannot use the preceding section through the orbits. Take that particle as origin. For $\gamma\ne0$ the contracting half of the comparison brings every nearby point to the origin in the limit. The line at the origin is fixed by each rotation. The angle to that line stays constant along an orbit and tends to zero. Thus the layout is uniform and its count is five.
+
+For a pure rotation take its axis vertical. At the mark the line must be axial. On a positive disk perpendicular to the axis put $u=(x,y)$ and $s=|u|^2$. The complete prescription is
+\begin{equation}\label{eq:oneaxis}
+ N_h=F(s)u+G(s)Ju,\qquad N_z=\sqrt{1-s(F^2+G^2)},\qquad p_0=P(s).
+\end{equation}
+Here $J$ is the planar quarter turn of \eqref{eq:verticaltest}. The three scalar functions are arbitrary and smooth up to zero. The rate vanishes. Indeed on a diameter the horizontal components are odd and pressure is even. Divide the odd functions by the diameter coordinate and use smoothness in its square as in Proposition~\ref{prop:diameter}. Rotation gives \eqref{eq:oneaxis}. Conversely the positive disk theorem and uniqueness give the rotation. Apply Theorem~\ref{thm:diskcount} to exclude enlargements. The middle drawing of \fg{threecolors} already shows how a rotation fixing the central particle can be the only generator.
+
+\subsection{A measurement along one fiber}
+Suppose again that $K\ne0$. Give a fiber one sense and let $\ell$ be arc length. In the logotropic flow of Section~\ref{sec:euler} the velocity is $U=e^pN$. Measure its scalar product with the comparison velocity and use a weighted length $u$,
+\[
+       I=K\cdot U,\qquad \dd u=e^p\,\dd\ell .
+\]
+We have a particularly simple law,
+\begin{equation}\label{eq:affineI}
+                 I(u)=I(0)+(\gamma+c)u .
+\end{equation}
+Indeed $\D_N(e^pN)=e^p\grad p$ by \eqref{eq:components}, while $N\cdot\D_N K=\gamma$. Consequently if $c=-\gamma$ a fiber meeting a comparison orbit at right angles stays perpendicular to the comparison everywhere along its length. At any other rate it can do so at most once on the oriented segment.
+
+What else can we impose at a particle? For the twist $\tau$ put $T=e^{2p}\tau$. By \eqref{eq:weighted} and the scaling of an inverse length,
+\[
+                \D_N T=0,\qquad \D_K T=(2c-\gamma)T .
+\]
+If $K=\lambda N$ at the mark, with $\lambda\ne0$, we must have
+\begin{equation}\label{eq:alignone}
+      b=\frac{\omega\times N}{\lambda},\qquad
+      \sigma=\frac c\lambda,\qquad (2c-\gamma)\tau=0 .
+\end{equation}
+The first two follow by differentiation along the common tangent. The last is the only restriction on the following data.
+
+\begin{theorem}[Choice at one particle]\label{thm:oneparticle}
+Fix $K$ nonzero at the mark, its rate $c$, a unit direction, the pressure value, and the twist there. Subject only to the last condition in \eqref{eq:alignone} when aligned, infinitely many analytic local equilibria realize the data with exactly the generator line $\R K$.
+\end{theorem}
+The proof in \appFull{J} uses analytic data to establish existence within the smooth class. At a point of the screw of \fg{sweepone} we can even prescribe the direction of the screw itself. Yet the normal arrows used in that drawing were crucial to the construction by a swept surface. How far can we tip them?

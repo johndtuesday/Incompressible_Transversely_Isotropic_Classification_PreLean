@@ -1,0 +1,94 @@
+\paperappendix{Two similarities. Exceptional directions on a spiral sheet}\label{app:G}
+\crumb{Appendix G. Two similarities. Exceptional directions on a spiral sheet}
+On the sheet of Section~\ref{sec:twosheets} we know two components of tangential traction. At tangency the traction loses the direction within the sheet. At a crossing of $45^\circ$ it loses the distinction between the two inclinations in \eqref{eq:tworoot}. We seek all continuations through either loss. We call solutions the same locally if they agree after restriction to a smaller neighborhood of the marked sheet. All rates and initial values below are real. The pressure then needs only the integration in \eqref{eq:sheetpair}.
+
+\subsection{A recursion with a finite test}
+The regular singular system below is of Briot--Bouquet type. See Rong~\cite{Rong}, \S2, for the holomorphic theory. We include the argument to exhaust smooth solutions as well. Subscripts on functions denote partial derivatives and $[t^l]$ extracts a Taylor coefficient.
+
+\begin{lemma}\label{lem:pairrec}
+Let $tZ'=H(t,Z)$ have analytic right side near $(0,Z_0)$, for a scalar or a finite vector $Z$. Require $H(0,Z_0)=0$ and put $A=H_Z(0,Z_0)$. Successively solve
+\begin{equation}\label{eq:pairrec}
+ (lI-A)Z_l=[t^l]H\left(t,\sum_{i<l} Z_i t^i\right),\qquad l=1,2,\ldots .
+\end{equation}
+At a singular row require the right side to lie in the range and allow the entire kernel in choosing a solution. Each passing sequence gives exactly one smooth local solution and this solution is analytic. Only the positive integer eigenvalues can require a compatibility test.
+\end{lemma}
+\begin{proof}
+Taylor comparison proves necessity. Let $J$ exceed zero and all real parts of the eigenvalues, with $J$ an integer. Write $Z=p_J+t^J U$ with $p_J$ the polynomial through degree $J$. Analytic division gives
+\[
+    tU'=(A-JI)U+tB(t,U),\qquad
+    U(t)=t\int_0^1 r^{JI-A}B(rt,U(rt))\,\dd r .
+\]
+Here the matrix power is the exponential of $(JI-A)\log r$. Differentiate $r^{JI-A}U(rt)$ to get the integral. The lower endpoint contributes zero for bounded $U$ by the eigenvalue choice. In Jordan form the weights are integrable powers times powers of $\log r$. Hence the integral map is a contraction on a fixed small closed ball of continuous functions for a sufficiently short interval. The same argument on a complex disk gives a solution holomorphic in its interior. It solves the equation by differentiation and is real on the real interval by uniqueness. Every smooth candidate gives a bounded correction tending to zero. Thus passage through zero cannot leave an undetected smooth choice.
+\end{proof}
+
+\subsection{Tangency on a sheet}
+Near either exceptional value of $s$ in \eqref{eq:sheetpair} write $(v,w)=\sqrt{1-s^2}(\cos y,\sin y)$. This angle $y$ lies in the tangent plane of the sheet. Take the dot product and the planar determinant of $(v,w)$ with the two traction equations. With the prime still denoting the $\eta$ derivative this gives
+\begin{equation}\label{eq:spiraltest}
+ \begin{aligned}
+ D(1-2s^2)s'&=C=v(M-1+2s^2)+ks(1-s^2+v^2),\\
+ Ds(1-s^2)y'&=-w(M+ksv+s^2).
+ \end{aligned}
+\end{equation}
+The two projections are invertible because $v^2+w^2>0$. No factor vanishing at either exceptional inclination has yet been canceled.
+
+At $s=0$ require $Mw=0$. For $M=0$ cancel $s$ in the second row. The resulting regular equation holds on the closure of $s\ne0$. On the interior of $s=0$ the first row gives $v=0$, and the canceled equation gives $y'=0$ as required. Thus every tangent direction works for this rate.
+
+For $M\ne0$ initially $w=0$, $v=\pm1$. At $M=1$, bounded $y'$ gives $w=O(s)$ and the first equation gives $|s'|\le C_1|s|$ for a constant $C_1$. Only the constant triple is possible. Otherwise $s'_0=v_0(M-1)/D\ne0$. Use $s$ as variable in
+\[
+ s\frac{\dd y}{\dd s}=
+       -\frac{w(M+ksv+s^2)(1-2s^2)}{(1-s^2)C}.
+\]
+The right side vanishes identically for the initial angle $y_0$, and its $y$ derivative at the mark is $M/(1-M)$. By Lemma~\ref{lem:pairrec} we get the planar branch, and an additional choice precisely when $M=j/(j+1)$ for a positive integer $j$. Indeed all lower coefficients vanish and row $j$ has zero right side. Prescribe the coefficient of $s^j$ in $w$ freely since $w_y=v_0\ne0$ there. Recover $\eta$ by integrating the reciprocal of $s'$. This proves that the order used in \eqref{eq:pairedrise} has a geometric meaning even for a turning sheet.
+
+\subsection{A crossing at forty-five degrees}
+At $s_0^2=1/2$ require $C_0=0$, where subscript zero means evaluation at the mark. Put $x=s-s_0$. Now \eqref{eq:spiraltest} reads
+\[
+  xx'=F=-\frac{C}{2D(s+s_0)},\qquad
+  y'=G=-\frac{w(M+ksv+s^2)}{Ds(1-s^2)} .
+\]
+Both right sides are analytic in $(x,y)$. At the mark
+\[
+  C_0=Mv_0+ks_0(1/2+v_0^2),\qquad
+  (C_y)_0=-w_0(M+2ks_0v_0).
+\]
+
+\run{The direction has no vertical component.} If $w_0=0$, uniqueness along the given $s$ forces $w=0$. Then $M=-2ks_0v_0$. Either stay at the initial triple or use
+\[
+         s'=\frac vD\left(\frac{M+2ksv}{1-2s^2}-1\right).
+\]
+The fraction extends analytically with value zero since $sv$ is stationary as a function of $s$ here. The crossing speed $-v_0/D$ excludes a differentiable join to a constant interval.
+
+\run{A varying angle on the exceptional latitude.} If $w_0\ne0$ and $(F_y)_0=0$, the two tests on $C$ give $k=M=0$. Either keep $s=s_0$ and integrate the angle equation, or take $s'=-v$ with the same equation. The latter rule holds on the closure of $x\ne0$. At any boundary of an interval of staying, the two first derivatives disagree unless $v=0$. There the departing rule gives $v'=s_0$, hence $s''=-s_0$, whereas staying gives $s''=0$. Thus the two rules cannot be joined. This argument also covers accumulating zeros, since where the complement of the zero set is dense its rule extends by continuity.
+
+\run{Using the angle as coordinate.} Suppose $(F_y)_0\ne0$, $G_0\ne0$. Set $t=y-y_0$ and $h(x,t)=(F/G)(x,y_0+t)$. The slope $\lambda=\dd x/\dd t$ at zero satisfies
+\[
+             \lambda^2-h_x(0,0)\lambda-h_t(0,0)=0 .
+\]
+It cannot vanish. For each distinct real root, including a repeated one, use $x=t Z$ in $x\,\dd x/\dd t=h$. Apply Lemma~\ref{lem:pairrec} to $t Z'=h(tZ,t)/(tZ)-Z$ with $Z_0=\lambda$. The quotient extends analytically near this pair of data. Integrate $\dd\eta/\dd t=1/G$. If no root passes there is no smooth profile with the prescribed data.
+
+\run{A stationary angle.} Finally take $(F_y)_0\ne0$, $G_0=0$. The two zero equations give
+\[
+       v_0=ks_0,\qquad |k|<1,\qquad M=-D/2,\qquad
+       a=(F_x)_0=-k/(2Ds_0).
+\]
+The last identity follows using $v_s=-sv/(1-s^2)$ at fixed angle. Staying at the triple works. Differentiation gives $x'_0=0$ or $a$. For $k\ne0$ a zero slope forces $|x|\le C_2|y-y_0|$ nearby, by absorbing $xx'$ and the terms of order $x^2$ against $a x$. Thus $|y'|\le C_3|y-y_0|$ and the triple is constant. For slope $a\ne0$ write $y=y_0+x Z$. Use
+\[
+ x\frac{\dd Z}{\dd x}=
+   \frac{G(x,y_0+xZ)}{F(x,y_0+xZ)/x}-Z,\qquad Z_0=0 .
+\]
+The denominator starts at $a$ and the exponent is $-1$. The lemma and $\dd\eta/\dd x=x/F$ give exactly one crossing.
+
+\subsection{A turn without crossing}
+For the remaining case $k=0$, $M=-1/2$, $v_0=0$, retain $v$ instead of $y$. Then
+\[
+ xx'=A v,\qquad s v'=x(2s_0+x)-v^2-x'v,
+ \qquad A=\frac{3/2-2s^2}{2(s+s_0)} .
+\]
+Here $A(0)=1/(8s_0)$. Eliminate $v$ to get, with $A_x=\dd A/\dd x$,
+\[
+ xx''+E(x)(x')^2=x B(x),\quad
+ E=1-x A_x/A+x^2/(As)+x/s,\quad B=A(2s_0+x)/s .
+\]
+We have $E(0)=1$, $B(0)\ne0$. A departure flat at the mark, meaning that every derivative vanishes there, would give $(x')^2/x\to B(0)$ on the nonzero set. Every sufficiently close nonzero component is therefore strictly monotone and cannot have two zero endpoints. A nontrivial side must contain an interval abutting the mark. There $|(\sqrt{|x|})'|$ tends to $\sqrt{|B(0)|}/2$ with fixed derivative sign, contradicting flatness. Comparing the first nonzero orders now gives $x\sim B(0)(\eta-\eta_0)^2/6$.
+
+On each monotone side $Y=(x')^2$ satisfies $x Y_x+2E Y=2xB$. There is one bounded solution. The lemma supplies an analytic one and a nonzero homogeneous difference grows as $|x|^{-2}$ times an analytic unit. Since $Y\sim 2B(0)x/3$, put $x=\operatorname{sign}(B(0))\,z^2$ and integrate $z'=\sqrt{Y/(4z^2)}$ from zero with the continued positive root. Reversing its sign gives the same $x$. Recover $v=xx'/A$ and the signed unit root for $w$. The equations reverse off zero and extend through it by continuity. This leaves exactly the constant solution and the one quadratic turn. All sheet profiles obtained here are analytic. To keep exactly two similarities, apply the exclusions of Theorem~\ref{thm:two} to the recovered profile.

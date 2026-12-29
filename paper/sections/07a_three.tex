@@ -1,0 +1,125 @@
+\clearpage
+\section{Layouts with three independent similarities}\label{sec:three}
+\crumb{Three comparisons and straight fibers}
+Pick a plane and mark a straight fiber in it. We can build a specimen by drawing parallels in this plane, then turning the whole pattern as we pass from plane to plane. Now pick an axis and mark a direction at one particle off it. We can try to fill the specimen by turning, translating, and enlarging this single mark. The second prescription will fail for some directions. Together the two constructions, with the restrictions below, give the following result.
+
+\begin{theorem}[Three similarities]\label{thm:three}
+A smooth local layout has universal equilibrium at identity and exactly three independent infinitesimal similarities if and only if it is one of the following, in a suitable right-handed Cartesian frame.
+\begin{enumerate}
+\item In parallel planes $x=\mathrm{constant}$ draw parallel straight lines with unit direction
+\begin{equation}\label{eq:threestack}
+ N=(0,-\sin\theta,\cos\theta),\qquad
+ \theta=\theta_0+q(x-x_0)
+ \quad\text{or}\quad
+ \theta=\theta_0+c\log\frac{|x-x_*|}{|x_0-x_*|}.
+\end{equation}
+Choose a reference plane $x=x_0$ and its angle $\theta_0$ modulo $\pi$. In the first formula specify a nonzero turning rate $q$. In the second specify a plane $x=x_*$ and a nonzero $c$. In the latter case stay on the side of $x_*$ containing $x_0$. The potential is constant.
+\item About a straight axis use cylindrical unit vectors at distance $r>0$. Choose a constant angle $\beta$ modulo $\pi$ and draw
+\begin{equation}\label{eq:threeaxis}
+ N=\cos\beta\,e_r+\sin\beta\,e_\theta
+ \quad\text{or}\quad
+ N=\cos\beta\,e_\theta+\sin\beta\,e_z\quad(\cos\beta\ne0).
+\end{equation}
+The two lists in \eqref{eq:threeaxis} share the circles. The potentials are given below.
+\end{enumerate}
+The plane construction has two independent translations and the axis construction has one.
+\end{theorem}
+
+\run{Choosing the turn.} In \fg{turnstacks} choose the same change of angle between successive marked planes. In the first stack we advance the same distance each time. In the second the distance to a chosen plane must increase in a fixed ratio. The fibers themselves are straight in both drawings. The screw or rotating dilation carries one plane of fibers to another.
+
+\readmark{fig:turnstacks}\lowplate[.99]{turnstacks}{Five samples of each continuous stack. In each view follow the gold direction from left to right. The bottom marks give the actual plane positions. Each step turns the lines by $25^\circ$ about the positive $x$ axis.}
+
+\clearpage
+\crumb{Three comparisons about an axis}
+\subsection{What one direction determines}
+Choose a positive sense of the axis and use the corresponding positive angle $\theta$ about it. At a marked radius $r_0$ let $(a,b_0,d)$ be the radial, circumferential, and axial components of the chosen unit arrow. Rotation about the axis, translation along it, and dilation from a point on it carry this arrow into every nearby position. Each operation preserves the three components in the moving cylindrical basis. Thus
+\[
+              N=a e_r+b_0 e_\theta+d e_z,\qquad a^2+b_0^2+d^2=1.
+\]
+A fiber with $a d\ne0$ changes radius and height. Why is this choice absent from Theorem~\ref{thm:three}?
+
+The spreading is $a/r$. The bending is $(-b_0^2 e_r+a b_0 e_\theta)/r$. Adding the force due to spreading gives
+\begin{equation}\label{eq:threeforce}
+ \divx P_N=\frac{(a^2-b_0^2)e_r+2a b_0 e_\theta+a d e_z}{r}.
+\end{equation}
+Pressure would have to satisfy $p_z=ad/r$ and $p_r=(a^2-b_0^2)/r$. Equality of their mixed derivatives forces $ad=0$. Equivalently the work on the two vertical sides of a meridian rectangle must cancel. For $ad=0$ a local potential is
+\[
+          p=(a^2-b_0^2)\log(r/r_0)+2a b_0(\theta-\theta_0).
+\]
+Here $\theta_0$ is the marked angle. The rotation may therefore change the potential. For the original gold spiral $a=b_0=1/\sqrt2$, and the change is exactly the angle of rotation.
+
+\run{Drawing the fibers.} If $d=0$ the height stays fixed. For $a\ne0$ draw
+$\theta-\theta_0=(b_0/a)\log(r/r_0)$. This includes the radii. At $a=0$ draw circles. If $a=0$ and $b_0\ne0$, draw on each cylinder a helix of rise $2\pi r d/b_0$ per turn, including zero rise. The remaining axial choice is uniform. Compare the outer turns in \fg{threeaxis}. Doubling the radius doubles the rise. This differs from both pitch prescriptions of \fg{leads} for a helix of nonzero rise.
+
+One marked helix of signed rise $H_0$ fixes the slope $d/b_0=H_0/(2\pi r_0)$ on every unrolled cylinder. The incompressible speed stays one. By \eqref{eq:dictionary} the logotropic speed changes by the factor $2^{-b_0^2}$ on doubling the radius.
+
+\readmark{fig:threeaxis}\lowplate[1]{threeaxis}{Three choices about a vertical axis. Left, the $45^\circ$ spiral of the opening experiment viewed from above. Middle, circles where the two constructions meet. Right, helices of common inclination. Dots mark the starts of corresponding turns.}
+
+\clearpage
+\crumb{Why three comparisons include a translation}
+\subsection{Finding the translations}\label{sec:translationcount}
+We must recover the planes or axis from arbitrary generators and exclude a fourth one.
+
+\begin{proof}[Proof of Theorem~\ref{thm:three}]
+Use the vector space of Section~\ref{sec:carry} on a common ball about the mark. Let $T$ be the space of vectors $v$ giving pure translations, that is, $\D_vN=0$ throughout. Write $j=\dim T$. We first locate these directions using only the way comparisons combine. The counts refer to whole velocity fields, including any that vanish at the marked particle.
+
+\run{Combining two comparisons.} Write $K=v+A\X$, $L=w+B\X$, where $A=\gamma\unit+[\omega]_\times$ and $B=\delta\unit+[\nu]_\times$. Here $[\omega]_\times u=\omega\times u$. Use the bracket of Section~\ref{sec:circuit}, with $L$ first. The following field is also a generator.
+\begin{equation}\label{eq:comparebracket}
+        [L,K]=\D_L K-\D_K L=A L-B K=Aw-Bv+[\omega\times\nu]_\times\X .
+\end{equation}
+Indeed differentiate $\D_K N=\omega\times N$ along $L$ and subtract the differentiated equation for $L$ along $K$. The second derivatives cancel by symmetry. The right hand side becomes $(\omega\times\nu)\times N$, as required.
+
+For example, suppose a translation along $e_x$ and rotation about the $z$ axis both work. In this order their bracket gives translation along $e_y$. A second translation may thus be present even if we only asked for one. More generally, taking $L$ to be any translation in \eqref{eq:comparebracket} shows that $A$ preserves $T$, hence so does $[\omega]_\times$. When $T$ is a line, every rotation vector is parallel to it. When $T$ is a plane, skew symmetry preserves its normal line as well, so every rotation vector is normal to the plane.
+
+\run{Ruling out zero translations.} Suppose $m=3$ and $j=0$. The assignment $K\mapsto(\gamma,\omega)$ is injective. The rotation vectors therefore span at least two dimensions. By \eqref{eq:comparebracket} they form a space closed under cross product. Two independent vectors give a third perpendicular to both. Thus every rotation vector occurs, and occurs just once. Every dilation rate is zero since the brackets have zero rate and their rotation vectors span the space.
+
+The rotation vectors alone do not ensure that the motions are pure rotations, much less that they fix a common point. A screw would still have a translation along its axis. Write the translation part as $B_0\omega$ for a fixed matrix $B_0$. Uniqueness applied to \eqref{eq:comparebracket} gives
+\[
+ B_0(\omega\times\nu)=\omega\times(B_0\nu)-\nu\times(B_0\omega)
+       =\big((\operatorname{tr}B_0)\unit-B_0^{\mathsf T}\big)(\omega\times\nu).
+\]
+To see the last equality, recall the transformation of an oriented area element by an invertible matrix $G$,
+\[
+       (G\omega)\times(G\nu)=(\det G)G^{-\mathsf T}(\omega\times\nu).
+\]
+Dot both sides with $Gw$ for any vector $w$ to obtain the same triple product. Now put $G=\unit+\epsilon B_0$ and differentiate at $\epsilon=0$. The two factors on the right contribute $\operatorname{tr}B_0$ and $-B_0^{\mathsf T}$, respectively.
+
+The cross products span space. Taking traces in $B_0+B_0^{\mathsf T}=(\operatorname{tr}B_0)\unit$ gives $\operatorname{tr}B_0=0$. Thus $B_0$ is skew. For some fixed vector $C$ we have $B_0\omega=C\times\omega$, and
+\[
+                    K(\X)=C\times\omega+\omega\times\X
+                         =\omega\times(\X-C).
+\]
+This identifies the common center using the three generators alone.
+
+At $\X\ne C$ take $\omega=\X-C$. This generator fixes $\X$, so $\omega\times N(\X)=0$. The lines are point rays, which also admit a dilation. At $C$ all rotations would fix the particle and no unit direction could be preserved. This excludes $j=0$. Three translations give a uniform drawing and are excluded as well.
+
+\clearpage
+\crumb{Exhaustion at three similarities}
+\subsection{Recovering the planes and the axis}
+\run{Two translations.} Take $T$ parallel to the $yz$ plane. Then $N=N(x)$ and the remaining generator has rotation vector $\omega_x e_x$. Its equation is
+\[
+                (v_x+\gamma x)N'(x)=\omega_x e_x\times N(x).
+\]
+If $\omega_x=0$ the affine coefficient must be nontrivial. The equation forces $N$ constant, even across a possible isolated zero of that coefficient. Hence $\omega_x\ne0$. The axial component $A_0=N\cdot e_x$ is constant by the same argument applied to that component. The perpendicular component has constant length and is nonzero, since otherwise the layout is uniform. Thus $v_x+\gamma x$ cannot vanish on the patch.
+
+Could the fibers cross the planes obliquely? Equilibrium gives $\grad p=(A_0N)'$. Since the $x$ component vanishes, the transverse pressure derivatives are independent of $x$. If $A_0\ne0$, $N'$ is consequently constant. An affine unit vector is constant, a contradiction. Thus the fibers lie in the planes. A smooth local angle gives exactly the calculation \eqref{eq:anglecount}, hence \eqref{eq:threestack}. Conversely both profiles have zero force and exactly three generators by that calculation. Their translation space is precisely the plane since $\theta'$ never vanishes.
+
+\run{One translation.} Start with any basis of the three generators, possibly all mixtures of rotation, dilation, and translation. First cancel their linear parts. That is, solve $\sum_i h_i(\gamma_i,\omega_i)=0$ for the coefficients $h_i$ in a given basis. The kernel here is one-dimensional. Its nonzero members give nonzero translations. Take $e_z$ along this line. All rotation vectors are now axial. The pairs $(\gamma_i,\omega_{i,z})$ span the plane by rank and nullity.
+
+Look down the axis. Write $J$ for the positive quarter turn in this view and $\xi=(x,y)$. Each generator outside the kernel has transverse velocity
+\[
+ A_i(\xi-C_i),\qquad A_i=\gamma_i I_2+\omega_{i,z}J,\qquad
+ C_i=-A_i^{-1}(v_{i,x},v_{i,y})^{\mathsf T}.
+\]
+Indeed $\det A_i=\gamma_i^2+\omega_{i,z}^2>0$. Axial drift is invisible in this view. The matrices commute, even for different ratios of turning to enlargement. For generators $K_i,K_j$ the bracket $[K_j,K_i]$ is a translation with transverse part $A_i A_j(C_i-C_j)$. It must vanish. All these centers coincide, regardless of the chosen basis.
+
+Put the origin above this center. Form the pairs $(1,0),(0,1)$ by linear combination and subtract axial translations to cancel their constant terms. This gives dilation and pure rotation. We can center the dilation at any point on the axis by another axial subtraction. An axial mark would force uniformity. Elsewhere the three comparisons give precisely the constant components of \eqref{eq:threeforce}.
+
+Conversely \eqref{eq:threeforce} and its potential verify equilibrium for both rows of \eqref{eq:threeaxis}. The three indicated generators work. For any constant vector $v$,
+\[
+        \D_vN=\frac{v\cdot e_\theta}{r}(a e_\theta-b_0 e_r).
+\]
+Since $a^2+b_0^2>0$ and $\theta$ ranges over an interval, the only translations are axial. Every further generator would have axial rotation vector and hence the same pair $(\gamma,\omega_z)$ as some combination already found. Their difference would be a translation. This proves exactness and completes the exhaustion.
+\end{proof}
+
+\run{Recovering the choices.} The translation space distinguishes planes from an axis. In fixed axes the planar rate $\theta'$ gives $q$, or its reciprocal $(x-x_*)/c$ gives $x_*,c$. In the other case any comparison with nonzero linear part locates the axis by the transverse calculation above. Reversing the lift changes no lines.

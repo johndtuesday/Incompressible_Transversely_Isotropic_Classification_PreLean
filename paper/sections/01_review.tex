@@ -1,0 +1,250 @@
+\clearpage\section{Literature review}\label{sec:literature}\crumb{Literature review}
+How did we come to know which placements to try? How much of the symmetry of a placement must the reinforcement inherit? We follow these questions from isotropic to reinforced solids. The case in which the body stays in place leads to a third question. What can the mechanics of fluids tell us about the arrangement of the fibers?
+
+\subsection{Ericksen's problem and the classical placements}
+\run{What can be controlled in an experiment.} In Rivlin's flexure of a block~\cite{Rivlin}, one can specify the geometry of the bend before knowing the end loading needed to hold it. Change the material and measure the moment required for the same bend. In this way an exact solution gives an experiment on the constitutive law. Carroll~\cite{Carroll} and Saccomandi~\cite{Sac} discuss controllable deformations and the range of conclusions that can be drawn independently of a particular response function.
+
+Ericksen~\cite{Ericksen} turned the freedom to vary the energy into differential conditions on the placement. Return to the closed path in the widened sector. The elastic force per unit volume must do zero work around every such path for every energy. The work per unit area around a shrinking plane circuit measures the component of the \emph{curl} normal to it. Thus a force which a pressure can balance must have zero curl. On a small ball this condition also suffices. In incompressible isotropy the two strain invariants we use are the sum of the squared principal stretches and the sum of their reciprocals. The first derivatives of the energy enter the stress, the second its divergence, and the third the circulation test.
+
+Parry~\cite[\S3]{Parry} used the freedom to prescribe derivatives of the energy at a given strain. Can we use the same tests at every particle? A cubic Taylor polynomial reproduces the required derivatives at any chosen particle. Expand the polynomial in powers of the two invariants. Each product of powers, or \emph{monomial}, is a fixed energy law that can be used everywhere. There are nine nonconstant monomials through degree three in two variables. In the isotropic problem six carefully chosen combinations suffice~\cite[Theorem~9.4]{Evans}.
+
+\run{Constant stretches and compatibility.} Four of the classical families take a stack of parallel planes into cylinders, cylinders into planes, cylinders into cylinders, or spheres into spheres. Bending the block and widening the hole are examples of the first and third operations. In the cases of varying strain, we can tell the layers apart by the principal stretches. A fifth possibility is a homogeneous, or \emph{affine}, placement. The deformation gradient is then the same at every particle. Why is a sixth family needed? One can maintain the same three principal stretches throughout a body while their directions turn. The angular rescaling discussed by Fosdick~\cite{Fosdick} and the logarithmic cylinder of Singh and Pipkin~\cite{Singh} illustrate this distinction. The right drawing of \fg{sector} is an example with logarithmic shear.
+
+The axes at neighboring particles must be consistent with one placement. Klingbeil and Shield~\cite{Klingbeil} addressed a plane problem, and Marris and Shiau~\cite{Shiau} studied the case of equal principal values. The work of Kafadar~\cite{Kafadar} and Marris~\cite{Marris} develops the compatibility question in three dimensions. The difficulty is acute for three constant distinct stretches. Each particle has three distinguished axes, yet their stretches give no indication of its position.
+
+Bai~\cite{Bai} gives a local classification for orientation-preserving $C^3$ placements. We use the smooth case of Theorem~10.1 and Table~11 in our isotropic study~\cite{Evans}. As in the monoclinic problem~\cite{Mono}, we need both the list of placements, including smooth extensions through coordinate singularities, and the isotropic equilibrium equations each placement satisfies.
+
+\run{What is part of the material specification.} A separate position argument in the stored energy allows specimens made of different materials at different sites. It introduces spatial derivatives even if all the strain arguments are constant~\cite{Inhom,Program}. A prescribed natural metric can change which distances represent the relaxed material~\cite{Anel}. We use Euclidean reference and current bodies and one common scalar response function. Two specimens at the same strain relative to their lines have the same response. For comparison, Yavari and Motaghian~\cite{Ideal} study compressible isotropic Cauchy elastic solids with inextensible fibers. Such a constraint introduces a reaction and excludes any placement that changes fiber length.
+
+\subsection{Universal deformations of transversely isotropic solids}\label{sec:litTI}
+\run{What one line measures.} Ericksen and Rivlin~\cite{ER} considered finite deformation with homogeneous anisotropy. Adkins~\cite{Adkins} studied materials whose preferred axes follow curvilinear coordinates. The representation problem is to determine what information about strain can enter a scalar energy without distinguishing directions equivalent under the material symmetry. See Smith and Rivlin~\cite{Smith} and Spencer~\cite{Spencer}. The choice of arguments determines the scope of universality.
+
+Let $C=\mathbf F^{\mathsf T}\mathbf F$ be the right Cauchy--Green tensor, with superscript $\mathsf T$ denoting transpose. For a unit material direction $N$ the two additional invariants, conventionally numbered four and five, satisfy
+\[
+ I_4=N\cdot C N,\qquad I_5=N\cdot C^2N,\qquad
+ I_5-I_4^2=|CN-I_4N|^2 .
+\]
+The third invariant, the determinant of $C$, is one by incompressibility. The fourth is the squared fiber stretch. To read $I_5-I_4^2$ choose two perpendicular unit steps normal to the fiber. Take the dot products of their images with the image of the fiber step, square, and add. Thus a fiber stretch measurement can miss a change in shear. For instance, a shear can tilt a transverse step towards the fiber while leaving the fiber itself unstretched. Feng and coauthors~\cite{Feng,Feng5} examine the consequences of invariant choice for fitting and for computed tissue response. We retain both arguments of the energy, writing $s=I_4$ and $j=I_5$ in Part~\ref{part:I}.
+
+\run{From equilibrium conditions to layouts.} Yavari and Goriely~\cite[\S4 and Table~1]{YG} sought the universal deformations and their associated preferred directions for incompressible transversely isotropic solids. We can fix either the placement or the layout and seek all its partners, since universality is with respect to the energy law. In \fg{sector} we first tried two placements of the same marked specimen and then asked how to reinforce the specimen for the wider hole.
+
+Yavari and Goriely found nine isotropic conditions and twenty-five more involving the line. Each comes from a coefficient of a derivative of the energy in the pressure test. The same count arises from the four linear, ten quadratic, and twenty cubic monomials in the four invariants. Our reduction from these thirty-four laws to twenty uses the restrictions equilibrium places on the directions in which the invariants can vary. Using the six isotropic families reduces the number to sixteen (Theorems~\ref{thm:20} and~\ref{thm:16}). We do not know the minimum.
+
+How does one solve the conditions? Guided by the symmetry reduction for prescribed changes of the natural geometry of the body~\cite{Anel}, Yavari and Goriely require that certain rigid motions preserving $C$ also carry the material lines into one another. For instance, in the widened sector a rotation about the axis carries the strain at one particle into that at another. Does equilibrium require that it also carry the preferred line? The authors leave open the possibility of further solutions and conjecture completeness~\cite[\S7]{YG}. They return to the assumption and the conjecture in~\cite[\S4 and concluding remarks]{Program}.
+
+In their treatment of Family~5, the authors additionally require the preferred direction to be independent of the placement parameters~\cite[discussion following (4.62) and footnote~3]{YG}. This stronger requirement, which seeks layouts admissible throughout a family, is not part of their general definition of universality.
+
+\run{Stretching a marked block.} For a homogeneous placement every translation preserves $C$. In Section~4.1 of~\cite{YG} the same invariance is imposed on the preferred direction. The resulting lines are parallel throughout the block. This is a sufficient condition in the incompressible problem. The necessity assertion in Proposition~3.1 of that paper concerns \emph{compressible} solids.
+
+To test necessity here, mark the block in Cartesian material coordinates $(X_1,X_2,Z)$ with
+\[
+                  N=(\cos\beta(Z),\sin\beta(Z),0).
+\]
+On each horizontal plane draw parallel lines at angle $\beta(Z)$ to the first axis. Choose any smooth nonconstant profile before specifying the stretch ratios. A vertical translation generally changes the marking. Now stretch along the three axes by distinct positive factors with product one.
+
+The elastic stress depends only on current height. Reflection in a horizontal plane preserves the local strain and line, so the shear tractions on a horizontal cut vanish. On a small rectangular element the tractions on opposite vertical faces cancel. Only the change of vertical normal stress with height remains. Taking this normal stress as the pressure gives equilibrium for every law. The same marking works as the stretch ratios vary with the axes held fixed.
+
+Up to an exchange of axes, Yavari and Goriely already give this arrangement for \emph{bending} a block~\cite[Remark~4.2]{YG}. Its association with a homogeneous stretch lies outside their translation restriction. In fact, for three distinct stretches we prove that the uniform directions and these plane profiles, allowing any principal axis as the normal, exhaust the possibilities. With two equal stretches even a curved planar drawing repeated through the thickness can work.
+
+\run{Leaving the block in place.} Set all three stretches equal to one. The identity belongs to the homogeneous family, so its entry under the translation assumption still gives only uniform directions. A rigid rotation or translation of the specimen makes no difference. What does equilibrium alone require? The layered drawing already works, since its fibers are straight and their bundles maintain their area. But the change in freedom is much greater than the choice of an angle at each height.
+
+Recall the unit tension experiment of Section~\ref{sec:introdesign}. At a point let $(N\cdot\grad)N$ denote the rate of change of the unit tangent per unit length along the fiber, its curvature vector. The product rule gives
+\[
+              \grad p=\divx(N\ot N)=(N\cdot\grad)N+N\,\divx N .
+\]
+The curvature vector is perpendicular to $N$. The coefficient $\divx N$ of the longitudinal term is the fractional rate of change of normal area per unit length. Thus variation of $p$ across the fibers measures bending and variation along them measures spreading. In Cartesian coordinates with a common length unit take the disk $x^2+y^2<\pi^2$ in $z=0$. Mark \emph{every} arrow vertically upwards and prescribe the values $p_0$ of $p$ there. At entry the two horizontal components of the curvature vector are exactly the two derivatives of $p_0$. The vertical component vanishes.
+
+With $p_0$ constant we obtain parallel vertical lines. Keep every arrow and set instead
+\[
+         p_0(x,y)=a(\cos x+\cos y),\qquad
+         \left.\partial_z N\right|_{z=0}=-a(\sin x,\sin y,0),\qquad a>0 .
+\]
+Only the first formula is prescribed. The second follows from equilibrium. The central fiber has zero curvature at entry. The fiber through $(\pi/2,0,0)$ starts to bend towards decreasing $x$ at rate $a$. Figure~\ref{fig:markcuts} follows these fibers for $a=0.24$.
+
+\run{Testing the symmetry of the layout.} Suppose a one-parameter group of rigid motions carries the lines into one another. The instantaneous rate of change of an arrow under a rigid motion is the same vector for every arrow pointing vertically upwards. At the center all spatial derivatives of $N$ vanish, so this rate is zero. The rotation, if any, must therefore be about a vertical direction. Every point of the disk now has the same vertical velocity. This velocity must vanish, since leaving the plane changes the arrow to first order wherever the displayed curvature is nonzero.
+
+Only a motion in the plane of the disk remains. It must preserve the center, the unique point of zero entry curvature on a sufficiently small disk. A continuous rotation about the center would make $p_0$ radial, since the force determines the potential up to a constant and the value at the center fixes that constant. At $(2t,t)$ the gradient fails to point along the radius for small nonzero $t$, since $\sin(2t)\ne2\sin t$. Thus no nontrivial one-parameter group of rigid motions preserves the layout. Quarter turns about the vertical do preserve the data and hence the solution by uniqueness.
+
+Each drawing in Table~1 of~\cite{YG} retains continuous translations or rotations. Even where several formulas for the placement coincide, none of those drawings gives this example. Thus the symmetry restriction excludes admissible pairs. Theorem~\ref{thm:disk} allows an arbitrary smooth $p_0$ and, independently, two smooth components of the entry direction subject to the angle bound of Section~\ref{sec:introdesign}. It gives a unique smooth local equilibrium and recovers every one on a suitable disk. At the identity the two angles specifying a uniform direction give way to three functions of two variables. Figure~\ref{fig:threecolors} returns to these vertical arrows with three different potentials. Only one of the resulting layouts lacks all continuous similarities.
+
+\run{Where equilibrium does enforce symmetry.} For bending, straightening, and the deformation of cylindrical layers with varying principal stretches, the normal direction and the parallel lines on each flattened layer already occur in~\cite[\S\S4.2--4.4]{YG}. We derive both alternatives from equilibrium. For spherical inflation Golgoon and Yavari~\cite{GY} use radial reinforcement, in agreement with~\cite[\S4.5]{YG}. Why does the tangent option disappear? Even on a small spherical patch, transporting a tangent parallel to itself around a circuit generally returns it turned.
+
+The turned sector in \fg{sector} illustrates the last classical family. Each successive doubling of radius adds the same angle of turn. We call this \emph{logarithmic shear}. For nonzero shear, the corrected list in~\cite[Eq.~(4.83)]{Program} gives the axial line and the lines in a cross section meeting each radius at a fixed angle. We prove this list complete. If the shear vanishes, the sector may still change its opening angle. The restriction on helical inclination in that calculation then drops out. We find that the inclination may vary with radius. When the radial and axial stretches coincide in a nonaffine member, certain drawings in a plane through the axis can also be rotated about it. Section~\ref{sec:fam5} gives their equations and explains how the alternatives can meet.
+
+\run{Changing the constitutive class.} In Cauchy elasticity a stress need not come from an energy. Motaghian and Yavari~\cite[Proposition~4.2]{MY} state equality of the universal pairs for their two incompressible transversely isotropic classes. Their discussion following (4.105) uses properties of the earlier families. Since we admit further layouts, we verify the conclusion directly for the full list in Section~\ref{sec:cauchycheck}. The additional stress allowed in their class admits a balancing pressure for every pair on the enlarged list.
+
+\run{Designing the reference drawing.} Brooks and Martins~\cite{Brooks} describe narrow fiber tows in a layer by their unit tangents. Curvature limits steering. Divergence enters the opening of gaps and the formation of overlaps. In space a fiber has a whole plane of neighbors. The area of a small bundle can remain fixed while one diameter grows and a perpendicular one shortens. This is why we distinguish spreading and shear in Section~\ref{sec:measurements}.
+
+Connolly and coauthors~\cite{Connolly} vary winding angles to control extension, inflation, and twist of pressurized soft actuators. Aharoni and coauthors~\cite{Aharoni} design the director of a thin nematic elastomer sheet for a target shape upon activation. These examples suggest specifying something measurable on the \emph{finished} specimen and working back to a reference drawing. We did this with the rise of a helix in the widened tube. Universality tells us that each permitted drawing can support the placement with appropriate tractions. It leaves the required load, stability, and manufacturing tolerances to be determined for the chosen material.
+
+\subsection{Mathematical provenance and connections to fluid mechanics}\label{sec:litmath}
+There are two ways to read the experiment on the unmoved block. Regard $N\ot N-p\mathbf I$ as a stress, with $\mathbf I$ the identity tensor. Or regard $N\ot N$ as the momentum transported by a fluid along the fibers. The first reading leads to a classical problem of plasticity. For the second we have to supply a speed and a density that also conserve mass. We compare the speeds on the same helices.
+
+The distinctions matter. An active liquid crystal shares the force due to the lines. A cosmological model shares a pressure law. In contrast, the change of variables to steady compressible Euler flow below is reversible. We choose a local orientation of the fibers and use dimensionless variables. The solid stays at rest.
+
+\subsubsection{A plane of equal stretch and the slip lines of plasticity}
+Stretch a block equally in two horizontal directions and adjust the height to preserve volume. In a horizontal section draw a field of unit tangents $u$ and repeat it at every height. The placement simply rescales this drawing. In the plane the stress directions are $u$ and its perpendicular by reflection symmetry. Both principal stresses of the elastic part are constant because the stretches relative to the line are constant. The vertical stress is also constant. The question is again whether $\divx(u\ot u)$ is a gradient, now in just two variables. Taking the common horizontal stretch equal to one gives the same experiment in the unmoved body.
+
+Write $p$ for the planar potential. The tensor $S=u\ot u-p\mathbf I$ in this plane has principal stresses $1-p$ and $-p$. Their difference is one whatever the pressure. Hence the maximum shear stress is $1/2$ and the mean normal stress is $1/2-p$. This is the equilibrium problem for a plane perfectly plastic material at fixed principal stress difference~\cite[Ch.~VI]{Hill}. Conversely, in units in which the difference is one, any such equilibrated stress gives the fiber direction as its larger principal line and $p$ as the negative of its smaller principal value.
+
+Write $\psi$ for the angle of $u$ to a fixed axis and $v$ for its positive quarter turn. The directions of maximum shear bisect the two principal lines. In our convention $p-\psi$ is constant along $u+v$ and $p+\psi$ along $u-v$. These are the Hencky relations in slip-line theory. The slip lines carry these two numbers. The \emph{fibers} cross them at $45^\circ$. This correspondence uses only equilibrium and the stress difference. It supplies no law of plastic flow.
+
+Curves carrying one of these quantities unchanged are called \emph{characteristics}. Prescribing two intersecting slip lines, one from each family, and finding the rest of the net is a classical characteristic problem. For a series construction from the radii of curvature of the two arcs see Novozhilova and Urazhdin~\cite[Theorem~1]{Slip}. Measuring position along an arc by its tangent angle becomes problematic where the arc stops turning. Theorem~\ref{thm:profiles} uses arclength along both initial arcs. Two smooth turning profiles and successive integrations then give both the net and the fibers, even when either or both turning rates vanish.
+
+What if the plane of equal stretches turns from particle to particle? This can happen in the cylinder with logarithmic shear. Even a line at fixed angle to the axes of the plane can turn with them. In the moving-frame method one differentiates the axes as well as the components along them~\cite{Frame}. A compatibility question follows. Can the fiber inclination and its rate of change in a specified direction vary independently on the same surface? In \appFull{A} we differentiate the force equations repeatedly to obtain algebraic restrictions on these two quantities. Generating restrictions by differentiation has a long history in polynomial differential systems~\cite{Novikov}. The calculation here uses a determinant with integer coefficients. A nonzero value after reduction modulo a prime proves that the determinant cannot vanish identically. The proof must still cover the points where it does vanish.
+
+\subsubsection{What can be measured on a field of material lines}
+The force in the unmoved solid measures bending and spreading. What does it leave unmeasured? Consider the unit vector, or director, describing the local alignment in a nematic liquid crystal. In Frank's theory~\cite{Frank} distortions of the local preferred direction enter an elastic energy. The decomposition discussed by Selinger~\cite{Selinger} and Virga~\cite{Virga} separates bend, splay, twist, and a symmetric trace-free distortion in the perpendicular plane. Splay is our spreading. The last distortion is what we call shear of the bundle. The sign of the bend vector depends on whether one takes the rate of turning along an arrow or its negative. We use the rate of turning. Shear can turn a diameter of an infinitesimal normal disk. Average the rotation rates of two perpendicular diameters to cancel this effect. The result is half the signed twist of Section~\ref{sec:measurements}.
+
+Prescribed distortions cannot be assigned independently. They must be derivatives of one direction field in a flat body. Niv and Efrati~\cite{Niv} address this question in two dimensions. For three-dimensional reconstruction and compatibility see da Silva and Efrati~\cite{DaSilva} and Pollard and Alexander~\cite{Pollard}. In our problem even compatible readings must pass the force test. In particular, the stored energy involves the direction and the local strain. There is no Frank energy of spatial derivatives in our constitutive class.
+
+In an active nematic, internal processes generate stresses even in the absence of an imposed motion. At constant activity the resulting force is, up to sign and a constant factor, precisely the sum of bending and spreading in Section~\ref{sec:litTI}. Green, Toner, and Vitelli~\cite[Eq.~(5)]{Green} use nonvanishing curl of this force to diagnose flow at arbitrarily small activity in their setting. A pressure cannot cancel such a force. In the solid this gives the entire local test. In a nematic fluid the director dynamics, boundary conditions, and stability must also be considered.
+
+\subsubsection{Constant speed, pressure surfaces, and magnetic confinement}
+Can the unit arrows themselves be fluid velocities? At constant density conservation of mass requires zero spreading, so $\divx N=0$. A fluid of density one, velocity $N$, and pressure $\widehat P=-p$ then satisfies the steady incompressible Euler equations~\cite{Hunter},
+\[
+       \divx N=0,\qquad (N\cdot\grad)N=-\grad\widehat P .
+\]
+Conversely every such flow of speed one gives a layout. Reversing the flow leaves the same material lines. Since $N$ has unit length, the acceleration is perpendicular to $N$. Thus the pressure is constant along each streamline. Where the pressure gradient is nonzero, the streamline lies on a smooth pressure surface and has acceleration normal to it. There is no turning within the surface itself. Such a curve is called a \emph{geodesic} of the surface. Its curvature in space is the magnitude of the pressure gradient.
+
+\run{One bundle to follow.} Work in dimensionless coordinates away from a vertical axis. Write $r$ for distance to the axis and $e_r,e_\theta,e_z$ for the unit vectors pointing radially outwards, around the axis, and upwards. Draw helices of the same signed rise $2\pi h$ per turn on all the cylinders. With $h$ constant, set
+\begin{equation}\label{eq:reviewhelix}
+    d=r^2+h^2,\qquad N=\frac{r e_\theta+h e_z}{\sqrt d},
+    \qquad p=-\tfrac12\log d .
+\end{equation}
+There is no radial velocity and no dependence of the components on angle or height. Hence $\divx N=0$. Only the circumferential velocity contributes to centripetal acceleration. Its square divided by $r$ is $r/d$, so the acceleration is $-(r/d)e_r=\grad p$. On unrolling a pressure cylinder the streamline becomes straight. Compare the constant-rise drawing in \fg{leads}.
+
+Gavrilov~\cite{Gavrilov} used constancy of pressure along streamlines to construct a smooth steady Euler flow with compact support. Constantin, La, and Vicol~\cite{CLV} developed a construction using the Grad--Shafranov equation of axisymmetric equilibria. To see the mechanism, let a steady incompressible velocity $V$ be tangent to the levels of its pressure $P$. Replace it by $a(P)V$ for a smooth function $a$. Since $V\cdot\grad P=0$, the new velocity remains divergence free and its acceleration is multiplied by $a(P)^2$. A new pressure with derivative $a(P)^2$ with respect to $P$ balances it. One can switch the flow off across selected levels.
+
+Rovenski and Sharafutdinov~\cite[Propositions~2--5]{RS} study these \emph{Gavrilov flows}, also called localizable flows, through their pressure surfaces. They obtain, in particular, the geodesic property just used. Speed is constant along each streamline. To make the speed one everywhere by this rescaling, the original speed must be a single nonzero function of pressure. The parallel velocity $(a(y),0,0)$ has constant pressure for any positive smooth speed $a(y)$. No function of that pressure removes its variation. This explains the additional restriction in our problem.
+
+There is an exact magnetostatic reading as well. In units with magnetic permeability one, a magnetic field $B$ and plasma pressure $P_m$ in static balance satisfy
+\[
+   \divx B=0,\qquad (B\cdot\grad)B=\grad(P_m+|B|^2/2).
+\]
+Put $B=N$ and $P_m=p-1/2$. The field strength is constant even across magnetic lines. Palumbo~\cite{Palumbo} studied the isodynamic restriction in magnetic confinement, in which field strength is constant along each line.
+
+A recent preprint of Peralta-Salas and Slobodeanu~\cite[Theorem~1.1 and \S3]{PS} proves axial symmetry for analytic localizable Euler flows under global hypotheses. The velocity is tangent to the boundary of a smooth bounded domain. The Bernoulli function, the sum of pressure and kinetic energy per unit mass at density one, is constant on each boundary component with nonvanishing gradient there. Their proof constructs an infinitesimal isometry using flatness and first integrals, then uses the domain to restrict the motion. In our unit-speed case Bernoulli and pressure differ by a constant. A ball cut out around one particle will generally have streamlines crossing its boundary.
+
+For the local problem we can ask a question on a single streamline. As we travel along it, does its curvature change? In the helical bundle curvature changes between cylinders but stays constant on each helix. In this case we can even let the rise vary with radius and integrate the radial pressure gradient anew. Where curvature varies along a streamline there is far less freedom. Theorem~\ref{thm:nospread} gives the local alternatives, including the neighborhood of a straight fiber surrounded by curved ones.
+
+\subsubsection{How a logarithmic pressure enters a stationary solid}
+When a bundle spreads, unit speed at constant density would send more mass out of one end than entered the other. Allow both speed and density to vary. Write $U$ for the velocity along $N$, $\rho>0$ for density, and $P$ for fluid pressure. In the absence of body forces the mass and momentum equations are~\cite{Baro}
+\[
+       \divx(\rho U)=0,\qquad
+       \divx(\rho U\ot U)=-\grad P .
+\]
+The tensor $\rho U\ot U$ measures transport of momentum by the flow. To reproduce the unit fiber tension we require $\rho U\ot U=N\ot N$, or $\rho|U|^2=1$. The mass flux is then $N/|U|$. Since $N\cdot\grad p=\divx N$, taking $\log |U|=p$ makes that flux divergence free. Thus we set
+\[
+      U=e^p N,\qquad \rho=e^{-2p},\qquad P=-p=\tfrac12\log\rho .
+\]
+The momentum equation now gives the entire material force balance. Conservation of mass follows from its component along $N$, since
+\[
+      \divx(e^{-p}N)=e^{-p}(\divx N-N\cdot\grad p)=0 .
+\]
+Adding a constant to the solid potential rescales velocity and density.
+
+A logarithmic pressure law is called \emph{logotropic}. The squared sound speed $c_s^2$ for a pressure law $P(\rho)$ is $P'(\rho)$, here $1/(2\rho)$. The Mach number $|U|/c_s$ is therefore $\sqrt2$ everywhere. Conversely this Mach number for this law gives $\rho|U|^2=1$. Taking $N=U/|U|$ and $p=-P$ recovers the layout and its potential. This explains the angle in the disk prescription. At angle $\alpha$ to the disk normal, the speed across the disk divided by the sound speed is $\sqrt2\cos\alpha$. It exceeds one precisely for $\alpha<45^\circ$. The disk is an interior cut through the solid, and the speed belongs to the associated fluid.
+
+Why precisely this logarithm? A fixed nonzero Mach number $M$ together with $\rho|U|^2=1$ requires $P'(\rho)=1/(M^2\rho)$. Now the mass equation and the longitudinal momentum equation give, respectively,
+\[
+       N\cdot\grad\log\rho=-2\divx N,\qquad
+       N\cdot\grad P=-\divx N .
+\]
+Wherever there is spreading we obtain $M^2=2$. A constant-density drawing alone cannot determine the derivative of the pressure law.
+
+\run{The same helices at two speeds.} Return to the helices of \eqref{eq:reviewhelix}, with $d=r^2+h^2$. The incompressible fluid travels at speed one on every cylinder. The logotropic fluid has density $d$ and speed $1/\sqrt d$. Its mass flux is $r e_\theta+h e_z$. The pressure in both descriptions is $\tfrac12\log d$. Yet the two fluids have different accelerations. The second has centripetal acceleration of magnitude $r/d^2$, which its density multiplies back to $r/d$. Except where $d=1$, transit times distinguish the flows.
+
+\run{From molecular clouds to a dark fluid.} Logarithmic pressure laws have a history quite independent of elasticity. McLaughlin and Pudritz~\cite{Cloud} discuss earlier logarithmic models of turbulent pressure, including the work of Lizano and Shu, and analyze a logotrope for self-gravitating molecular cloud cores. Chavanis and Sire~\cite{Log} study logotropic distributions and their evolution under a generalized Smoluchowski equation. In that diffusion problem one can recognize the law by the term $\grad P=A\grad\rho/\rho$ for a positive constant $A$. Gravity, diffusion, and inertia have different roles in these problems.
+
+Chavanis~\cite{Dark} proposed a cosmological fluid with $P=A\log(\rho/\rho_*)$, where $\rho$ is rest-mass density and $\rho_*$ a reference density. Write $\mathcal E$ for total energy per unit volume and $c_{\rm light}$ for the speed of light. The isentropic relation $\dd(\mathcal E/\rho)=-P\,\dd(1/\rho)$ gives, with the conventional rest-energy term,
+\[
+        \mathcal E=\rho c_{\rm light}^2
+                         -A\{\log(\rho/\rho_*)+1\}.
+\]
+In a uniformly expanding universe the first term dilutes inversely with volume. The second changes logarithmically. The model assigns them the roles of dark matter and dark energy, respectively. Ferreira and Avelino~\cite{Limit} used the growth of structure to place a strong bound on the model and to exclude its original Planck-density choice under their assumptions.
+
+The distinction between mass density and energy density is essential. A relativistic sound speed involves differentiation with respect to total energy density. Our Mach number uses the Newtonian derivative with respect to mass density. Even the additive constant in pressure, immaterial to the local solid force, enters the cosmological energy balance. What we share is the logarithmic constitutive law. The material problem supplies neither an expanding space nor a gravitational field.
+
+\subsubsection{Vorticity, contact geometry, and a second interpretation of the flux}
+Return to the steady Newtonian flow. Its vorticity is $\curl U$. Write $\times$ for the oriented vector product. When pressure depends only on density define the specific enthalpy $w$ by $\dd w=\dd P/\rho$. For $P=\tfrac12\log\rho$ take $w=-1/(2\rho)$. The kinetic term $|U|^2/2$ cancels it everywhere. The familiar steady momentum identity
+\[
+         U\times\curl U=\grad\big(|U|^2/2+w\big)
+\]
+then makes the vorticity $\curl U$ parallel to $U$. We write $\curl U=\tau U$, the Beltrami equation. Taking the component along $N$ in $\curl(e^pN)=e^p(\grad p\times N+\curl N)$ gives the coefficient $\tau=N\cdot\curl N$, the signed twist.
+
+In the usual incompressible Beltrami problem one also imposes $\divx U=0$. Enciso and Peralta-Salas~\cite{Bel} show how severely this restricts a prescribed nonconstant proportionality factor. In our case it is the mass flux $V=\rho U$ that has zero divergence. The corresponding first integral, a scalar constant along a streamline, is $\tau/\rho$. Indeed $\curl U=(\tau/\rho)V$, and taking divergence gives $V\cdot\grad(\tau/\rho)=0$. Thus the twist divided by density takes the same value at every crossing of a given fiber. Later this will let us prescribe one number per curve on a section.
+
+Return to the helices in \eqref{eq:reviewhelix}. The velocity $U$ and the flux $V$ point along the same curves,
+\[
+         U=\frac{r e_\theta+h e_z}{d},\qquad
+         V=r e_\theta+h e_z,\qquad
+         \curl U=\frac{2h}{d}\,U .
+\]
+The transported scalar is $2h/d^2$. It is constant along each helix, yet can vary from cylinder to cylinder.
+
+\run{What fixes the speed along a line.} Where the twist is nonzero, the curves tangent to vorticity, or vortex lines, coincide with the fibers. Among the tangents there, the condition $U\cdot V=1$ fixes the length and sense of the flux $V$. A one-form assigns a number linearly to a tangent vector at each point. Put $\alpha(b)=U\cdot b$ for a step $b$. It defines a contact form in three dimensions when $U\cdot\curl U\ne0$. Its \emph{Reeb field} is the unique vector field $R$ satisfying $\alpha(R)=1$ and $R\times\curl U=0$. Here $R$ is precisely $V$, since $U\cdot V=1$. The signed volume density associated with this form is $U\cdot\curl U=\tau/\rho$. The flux preserves ordinary volume because its divergence vanishes. It preserves this weighted volume as well because the weight is constant along each path. For the relation of Reeb and Beltrami fields see Etnyre and Ghrist~\cite{Reeb}.
+
+The same normalization has a metric interpretation. Multiply ordinary lengths locally by $e^p$. Then $V$ has unit length in that metric and its metric dot product with $b$ is $\alpha(b)$. Its paths are geodesics. Indeed the curvature vector required of a stationary path for the weighted length $\int e^p\,\dd\ell$, with $\ell$ ordinary arclength, is the projection of $\grad p$ perpendicular to the tangent. This is precisely the curvature vector found by resolving the unit tension force perpendicular to the line. Compare the change of metric in the force-free problem of Chern and Gross~\cite{Chern}. This length interpretation still applies at zero twist, where the Reeb construction fails.
+
+\subsubsection{A Cauchy problem shared with electrical imaging}
+When the twist vanishes, the planes normal to the fibers fit into surfaces by the Frobenius theorem~\cite[Ch.~19]{Lee}. Equilibrium does more. It makes $U=e^pN$ curl free. On a small ball $U=\grad\phi$ for a scalar $\phi$ labeling the surfaces. Conservation of mass becomes
+\[
+           \divx\left(\frac{\grad\phi}{|\grad\phi|^2}\right)=0 .
+\]
+One encounters this equation in a rather different inverse problem. Let a specimen have positive electrical conductivity $\kappa$, voltage $\phi$, and internal power density $H=\kappa|\grad\phi|^2$. Eliminate the conductivity from $\divx(\kappa\grad\phi)=0$ using the measured $H$. The resulting equation is the weighted $0$-Laplacian studied by Bal~\cite{Bal}. Setting $H=1$ gives precisely our equation, with conductivity equal to the fluid density. The qualifier zero refers to the exponent in the family of fluxes $|\grad\phi|^{q-2}\grad\phi$ at $q=0$.
+
+For a check, let $h=0$ in the helical example. On a patch away from the axis choose a single branch of the polar angle $\theta$. The circles have $U=e_\theta/r=\grad\theta$. With voltage $\phi=\theta$ and conductivity $\kappa=r^2$, the flux in the conductivity equation is $r e_\theta$ and the power density is one. On a full annulus the angle is multiple-valued. The local qualification matters.
+
+Although the conductivity equation with known $\kappa$ is elliptic, the equation after elimination is hyperbolic. Differentiating the new flux with respect to the gradient gives, up to a positive factor, $\mathbf I-2N\ot N$. It has opposite signs along and across the fiber. Its quadratic form vanishes on unit normals making $45^\circ$ with the fiber. Bal relates the portion of a boundary admitting a local Cauchy reconstruction to this cone. Our section lies inside the body. One can prescribe the value of $\phi$ and its normal derivative there with the same angle restriction. In geometric terms one can also start on a level surface of $\phi$ and give its shape and the normal distance per unit change of $\phi$. The latter prescription leads to the normal surfaces of Theorem~\ref{thm:front}.
+
+With twist, a single voltage no longer suffices. For the potential $p$ and two direction coordinates the coefficient matrices of the first derivatives can all be made symmetric. Inside the angle bound the matrix multiplying the derivative normal to the disk is positive definite. Such a system is called \emph{symmetric hyperbolic}. This is the setting of the energy method of Friedrichs~\cite{Friedrichs} and the smooth local theory discussed in~\cite[\S\S5.1--5.2]{Taylor}. In Theorem~\ref{thm:diskcount} a similarity can move the disk itself. We differentiate the transformed solution with respect to the motion parameter. Its variation solves a linear system. Zero variation on the disk then implies zero variation throughout a neighborhood by the same energy estimate. For analytic data a different argument is available. The Cauchy--Kowalevskaya theorem~\cite{PDE} requires analyticity and invertibility of the normal matrix. Invertibility alone does not justify prescribing arbitrary smooth data.
+
+\subsubsection{Straight lines, developable surfaces, and conformal maps between cuts}
+What if we suppress bending? Straight fibers need not be parallel. Harrison~\cite{Harrison} studies fibrations of all of Euclidean three-space by oriented lines, including those with parallel fibers. In our local problem the lines may meet outside the specimen. It is the pressure that restricts which portions of such drawings can occur.
+
+For straight fibers only spreading contributes to the force. Where the pressure gradient is nonzero the surfaces of constant pressure are perpendicular to the fibers. Successive levels are parallel surfaces. The fractional rate of change of normal area gives twice their mean curvature up to sign. Its constancy on each nearby level determines both principal curvatures by the parallel-surface formula~\cite{Carmo}. This is the Euclidean isoparametric problem~\cite{Cecil}. The regular curved possibilities give rays from an axis or from a point. Where the pressure is constant this argument supplies no surfaces at all.
+
+In the constant pressure case cut across the straight fibers with a plane. Let $b$ denote their two slopes, the distances advanced in the plane per unit distance gained normally. At height $z$ above the plane an entry site $q$ has become $q+z b(q)$. Each fiber carries the same inclination to both cuts. Zero spreading therefore requires the area ratio on these parallel cuts to be one. With $D b$ the two-by-two derivative of the slopes, this says
+\[
+       1=\det(\mathbf I+z D b)=1+z\,\divx b+z^2\det D b .
+\]
+Both coefficients vanish. On a disk the divergence condition makes $b$ the gradient of a scalar turned through a right angle. The matrix of second derivatives of that scalar has zero determinant. Its graph is a developable surface, with zero Gaussian curvature.
+
+This is the homogeneous Monge--Amp\`ere equation in two dimensions. The classical result of Hartman and Nirenberg~\cite{HN}, discussed by Jerrard~\cite[Introduction and Theorem~6.1]{Jerrard}, already gives the straight segments of constant gradient through points where the function is not locally affine. Related estimates on the directions of such segments occur in the theory of flat isometric immersions~\cite{Hornung,EH}. Here the segment is a row of \emph{entry sites}. The fibers through that row are parallel. We use these rows to prescribe data on one diameter. Even smooth data there can fail to give a smooth drawing on the disk (Section~\ref{sec:rowjoins}).
+
+\run{The size of the cut.} Zero shear preserves angles between infinitesimal transverse separations. This is the condition for a conformal foliation by curves. Baird and Wood~\cite{BW} treat the geodesic case. Baird and Eastwood~\cite[\S10]{BE} relate the general condition to shear-free light rays. In their construction the directions on a spatial slice specify the initial directions of the rays. A bent material fiber need not itself be a light ray.
+
+Adding equilibrium leaves only parallel lines, rays from a point, coaxial circles, and coaxial helices of common rise per turn (Theorem~\ref{thm:round}). For each, choose two nearby planes perpendicular to one central fiber at successive points. Follow the neighboring fibers from one plane to the other. All distances on a sufficiently small \emph{finite} disk change by the same factor. For the helices of \eqref{eq:reviewhelix} a common rotation and axial translation take one cut into the next, so the factor is one. For the rays the factor is the ratio of the distances of the planes from the source.
+
+\subsubsection{Symmetry reduction and the sonic surface}
+We can turn the question of Section~\ref{sec:litTI} around. What freedom remains if we deliberately impose symmetry? The helices in \eqref{eq:reviewhelix} admit both axial translation and rotation about the axis. Either motion copies one marked point along a curve. Together they copy it over a cylinder. Knowing one tangent at each radius is then enough to specify all the lines.
+
+The set of copies of a point is its \emph{orbit}. Where orbits fit together regularly, symmetry reduces the number of independent variables by the dimension of the orbits~\cite{Olver}. Ahmadi and Hassani~\cite[Theorems~3.1--3.2 and Proposition~3.3]{AH} classify two- and three-dimensional orbit patterns of connected groups of conformal motions of Euclidean three-space. Among the surfaces are planes, cylinders, and spheres. A sphere is two-dimensional even though rotations about its center have three independent infinitesimal generators. At any given point one of the rotations fixes the point.
+
+A rotation fixing a point must also preserve the material line there. On a sphere all rotations about the diameter through the point fix it. Only the radial line survives every such rotation. This is a restriction on a \emph{layout} that cannot be read off from the dimensions alone. In Part~\ref{part:several} we must also check equilibrium and ask whether we have inadvertently introduced further symmetries.
+
+\run{Two velocities.} Ettinger and Titi~\cite{ET} study incompressible Euler evolution with helical symmetry and a further restriction suppressing vorticity stretching. Self-similar collapse, as in Chae and Shvydkoy~\cite{Chae}, couples changes in space and time. Our similarities act in space alone. We call the motion used to compare two pieces of material a \emph{comparison}. Its velocity, the generator of the symmetry, points along an orbit. The Euler velocity points along a fiber. With axial translation as the comparison, one velocity is vertical and the other winds around the axis. A rotation generator has zero divergence and nonzero curl. A dilation generator has zero curl and nonzero divergence. Neither is required to represent a fluid flow.
+
+\run{Two angles of $45^\circ$.} For data on a disk we measured inclination to the disk normal. When we require a symmetry, a natural initial surface is swept out by moving a short arc with the comparison. The comparison velocity must be tangent to this surface. Let $\theta$ be the smaller angle between the fiber and the line of that velocity at a point where it is nonzero. Even with the best choice of arc the largest possible speed normal to the surface is the speed \emph{across} the orbit. Its ratio to sound speed is
+\[
+                  \frac{|U|\sin\theta}{c_s}=\sqrt2\sin\theta .
+\]
+Thus a swept surface can meet the strict disk condition precisely when $\theta>45^\circ$. The inequality has reversed because we now measure from a tangent.
+
+For the helices of \eqref{eq:reviewhelix} with $h\ne0$ take axial translation. The transverse Mach number is $\sqrt2\,r/\sqrt{r^2+h^2}$. It passes through one on the cylinder $r=|h|$. The full flow is everywhere supersonic. This cylinder is sonic for the chosen reduction even though the drawing also admits rotation. Wang and Xin~\cite{WX} study a change of type in transonic potential flow through a de Laval nozzle. Here the acoustic part of the equations across the orbits changes from hyperbolic to elliptic as the transverse speed drops below sound speed. Twist information still travels along the projected fibers.
+
+\subsubsection{Data after symmetry reduction}
+Above $45^\circ$ we can prescribe the direction and potential on an arc and use symmetry to fill the surface, allowing a constant rate of change of potential along the motion. What can replace that arc when $0<\theta<45^\circ$? Look along the translation in the helical example. The cylinders appear as circles and the fibers run around them. Near a point off the axis take a small disk in this view. One can ask how much flux crosses its rim and prescribe one further quantity on each curve crossing the disk.
+
+Coupling transport along curves to an elliptic boundary problem has a precedent in the Grad--Rubin method for force-free magnetic fields~\cite{GR,WS}. If a magnetic field $B$ satisfies $\curl B=\alpha B$ and $\divx B=0$, taking the divergence gives $B\cdot\grad\alpha=0$. One prescribes the normal magnetic field on the boundary and $\alpha$ where field lines enter. A trial field carries $\alpha$ along its lines. Solving a curl and divergence problem then updates the field. For a rigorous iteration for generalized Beltrami fields see Enciso, Poyato, and Soler~\cite{EPS}.
+
+In our problem the divergence and curl act on different planar fields linked by the pressure law. The integral of the normal flux around the rim is fixed by the divergence. We can give the varying part of that flux, together with a scalar value at the center. We prescribe the transported quantity related to twist where each projected fiber comes closest to the center. This avoids tracing a nearly tangent fiber back to its entry on the rim. The point of closest approach moves as the field changes. Theorem~\ref{thm:rimone} makes this prescription precise for a sufficiently small disk with data near a reference state.
+
+The classical estimates for the Dirichlet problem~\cite{GT,Schauder} control derivatives in the reconstruction from divergence, curl, and normal component. The gain of one derivative compensates for a derivative lost in comparing paths in two trial fields. This is the role of elliptic theory in \appFull{L}.
+
+\run{Continuation beyond a singular surface.} Even with enough symmetry to leave just one variable, the coefficient of a derivative can vanish. Consider an equation $t\,y'=F(t,y)$ near $t=0$. On substituting a power series the coefficient of order $n$ in $y$ enters the left side multiplied by $n$. If the derivative of $F$ with respect to $y$ has eigenvalue $n$, that step can impose a compatibility condition or leave a coefficient free. See Rong~\cite[\S2]{Rong} for the Briot--Bouquet problem and \appFull{G} for its use on surfaces swept out over spirals.
+
+At higher degeneracy even the entire Taylor series can miss a choice. For example, $t^2 y'=y$ permits $y=C e^{-1/t}$ on $t>0$ joined smoothly to zero on $t\le0$ for every constant $C$. Borel's theorem~\cite{Borel} supplies a smooth function with prescribed derivatives at one point. To make it a solution one still has to remove an error vanishing to every order. Appendix~\ref{app:I} does this on the two sides of a cone separately.
+
+At the sonic cylinder the question becomes geometric. Keep the helix on the cylinder and require vertical translation symmetry. Can we change the fibers just inside, leave the exterior untouched, and lose rotation symmetry? The answer depends on how the potential changes under translation. This is one of the last design questions we shall encounter. We begin by following one particle, one fiber, and the force across a cut in the sector of \fg{sector}.

@@ -1,0 +1,59 @@
+\clearpage
+\section{Rotation and dilation}\label{sec:twocones}
+\crumb{Choosing the bending at an equatorial mark}
+\subsection{One direction on each cone}
+Retain the dilation and take an independent rotation. Take $R,H$ about the same origin, where dilation forces uniformity. Write $\varrho$ for spherical radius, $u$ for colatitude, and $\theta$ for azimuth. Off the axis $e_\varrho,e_u,e_\theta$ point towards increasing $\varrho,u,\theta$. The components depend only on the cone angle $u$.
+
+\[
+ N=f e_\varrho+g e_u+w e_\theta,\qquad f^2+g^2+w^2=1,\qquad
+ p=M\log(\varrho/\varrho_*)+q\theta+\Phi(u).
+\]
+Take $\varrho_*>0$ as length unit. The profile $\Phi$ depends on $u$ and $M=c_H,q=c_R$ by \eqref{eq:drift}. A full circuit requires $q=0$ for single-valued pressure.
+
+Set $c=\cot u$, $Q=q\csc u$. Primes in this section denote $u$ derivatives. The normal component is $g$. The two traction components and the pressure satisfy
+\begin{equation}\label{eq:conepair}
+\begin{aligned}
+   (fg)'&=M+1-3f^2-cfg, & (gw)'&=Q-3fw-2cgw,\\
+    \Phi'&=3fg+(g^2)'+c(g^2-w^2).
+\end{aligned}
+\end{equation}
+Indeed $\varrho\divx N=2f+g'+cg$. In these axes $\varrho\D_N N$ has components $gf'-g^2-w^2$, $gg'+fg-cw^2$, and $gw'+fw+cgw$. Add the spreading force and compare with $(M,\Phi',Q)$. This proves necessity and sufficiency.
+
+\run{Setting a curvature.} At $g\ne0$, $g^2\ne1/2$, prescribe a direction and its change with $u$ in the moving basis, subject only to unit length. The first two equations determine $M,q$. The same determinant as for \eqref{eq:sheetpair} gives a unique profile. Equivalently prescribe the bending vector at the mark. Indeed after the known turning of the basis is subtracted from $\varrho\D_NN$, the remainder is $g(f',g',w')$. The bending can be chosen arbitrarily perpendicular to $N$. The exclusions of Theorem~\ref{thm:two} still apply.
+
+Start at $u=\pi/2$ with $N=e_u$ pointing downwards. Choose the bending there to be $M e_\varrho/\varrho$. Then $q=0$ and $w$ stays zero by uniqueness. Put $f=\sin\beta$, $g=\cos\beta$. In a meridian plane the entire construction of \fg{paircones} reduces to
+\begin{equation}\label{eq:coneart}
+ \cos(2\beta)\beta'=M+1-3\sin^2\beta-c\sin\beta\cos\beta,\qquad
+              \frac{\dd\log\varrho}{\dd u}=\tan\beta
+\end{equation}
+with $\beta(\pi/2)=0$. For $M=-1$ draw circular arcs. For $M=0$ draw verticals, which gain three further comparisons. For $M=-3/2$ the fiber bends more sharply towards the axis than the circle.
+
+\readmark{fig:paircones}\lowplate[.98]{paircones}{Meridian sections at the same scale about the axis through $O$. Each gold fiber crosses the equator at $\varrho=1$ with the same tangent. Dashed lines locate the cones $u=\pi/2\pm0.4$.}
+
+\clearpage
+\crumb{What prescribing a direction on a cone can miss}
+\subsection{An axis, a tangent fiber, and a crossing at forty-five degrees}
+The general fibers satisfy $\dot\varrho=f$, $\varrho\dot u=g$, $\varrho\sin u\,\dot\theta=w$. At $g=0$ the entire fiber through the mark stays on the cone. Its development is particularly simple. At a fixed $u_0$ away from the poles unroll the cone using radius $\varrho$ and angle $\theta\sin u_0$. The components $f,w$ are constant along this fiber, so it makes a constant angle with a generator of the cone. It develops to a logarithmic spiral, a ray, or a circle. The fiber alone need not determine how the surrounding fibers leave this cone.
+
+\run{At a pole.} Take the positive axis towards the mark and choose the outward lift. Then $q=0$. For each $M$ there is exactly one solution with $w=0$. In addition, for
+\begin{equation}\label{eq:swirlpair}
+      M=2-\frac{6}{j+3},\qquad j=1,3,5,\ldots ,
+\end{equation}
+we may specify any nonzero coefficient $B$ in $w=B u^j+O(u^{j+2})$. Thus we can prescribe how the circumferential direction first enters as we move off the axis. For $j=1$ the signed twist on the axis is $2B/\varrho$. For higher orders the twist there is zero. \appFull{H} proves these assertions and gives the initial data at all other exceptional marks.
+
+\run{Two independent choices invisible to every derivative.} One example warrants particular attention. Choose a cone $u=u_0$ and data
+\begin{equation}\label{eq:flatcone}
+ \cot u_0=\sqrt{10},\quad
+ (f_0,g_0,w_0)=\left(\frac1{\sqrt{20}},\frac1{\sqrt2},\frac3{\sqrt{20}}\right),
+ \qquad M=-\frac15,\quad q=\frac{17}{5\sqrt{11}} .
+\end{equation}
+The fiber crosses this cone at $45^\circ$. Measure the difference between squared normal and squared tangential components by $d=2g^2-1$. Choose the branch on which $d'(u_0)=0$. Put $t=u-u_0$. The equations then force
+\[
+              d=-\frac{12\sqrt{10}}{25}t^3+O(t^4).
+\]
+The fiber is closer to the normal on the smaller cones and closer to tangency on the larger ones. Even prescribing \emph{every} derivative of the direction on the chosen cone leaves two independent real parameters. Relative to one reference profile we can change the crossing angle on either side independently. The difference goes to zero faster than every power of $|t|$. We can leave one entire side unchanged. On the other side we can choose the inclination in a small interval on a sufficiently close second cone. \appFull{I} identifies the two numbers as amplitudes of this angular difference in the variable $d$, and proves both existence and uniqueness.
+
+All these choices have exactly two comparisons. Uniform lines and point rays are excluded by the rates. At the mark the cylindrical components are $(\sqrt{11/20},3/\sqrt{20},0)$. If they were constant, \eqref{eq:threeforce} would give $M=1/10$.
+
+\subsection{From two comparisons to one}
+With two comparisons we have been able to reduce the design to one variable. In the plane and cylinder rows even an arbitrary smooth angle can enter. In the other rows ordinary equations determine the angles, with additional choices at exceptional directions. The undivided equations and the continuation rules cover every smooth solution. Together with the count in Section~\ref{sec:two} this completes Theorem~\ref{thm:two}. If only one comparison remains, copying a direction along its orbit generally leaves two coordinates to be supplied. There is another difficulty. Even when we can prescribe a drawing that repeats along one chosen motion, a second comparison may have entered without being requested. The next example shows how the last comparison can be lost.

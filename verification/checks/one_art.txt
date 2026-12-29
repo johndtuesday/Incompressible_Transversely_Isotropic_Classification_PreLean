@@ -1,0 +1,6 @@
+Disk 0 max sampled difference 5.117e-07 maximum horizontal length 0.1714
+Disk 1 max sampled difference 7.088e-07 maximum horizontal length 0.1707
+Disk 2 max sampled difference 8.84e-07 maximum horizontal length 0.2472
+Core 1.6436308799190327 0.065 0.6666666666666666 force 1.1635974099320277e-14
+Core 1.6436308799190327 0.04545829473556172 0.6324555320336117 force 5.076311914756738e-16
+Cylinder exterior 1.08e-13, interior 0.888 degrees

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three similarities · Transverse isotropy</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1a354c;background:#f8f8f4;font:16px/1.47 system-ui,sans-serif}
+main{margin:auto;max-width:1140px;padding:clamp(14px,3vw,42px)}header{border-top:3px solid #006f70;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+h1,h2{font-weight:normal;font-family:Georgia,serif}h1{font-size:clamp(28px,3.4vw,43px);margin:6px 0 15px;line-height:1.08}small{color:#006f70;font-weight:650;letter-spacing:.11em;text-transform:uppercase}
+p{margin:.3em 0 .8em;max-width:90ch}button{font:inherit;cursor:pointer;border:1px solid #b5c8c9;color:inherit;background:white;border-radius:5px;padding:8px 13px}
+button[aria-pressed=true]{background:#006f70;color:white;border-color:#006f70}button:focus-visible,input:focus-visible{outline:3px solid #b06914;outline-offset:3px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.deck{display:grid;grid-template-columns:1.43fr 1fr;background:#fff;border:1px solid #c9d5d4}
+aside{padding:21px;background:#eff4f3}h2{margin:0 0 7px;font-size:25px}.summary{font-size:17px;color:#006568;font-weight:650;margin:0 0 16px}
+figure{margin:0;display:flex;flex-direction:column;justify-content:center;padding:16px}svg{display:block;width:100%;height:auto}figcaption{color:#395263;font-size:14px;margin:5px 6px}
+.control{display:block;margin:11px 0}output{float:right;font-weight:650;font-variant-numeric:tabular-nums}input{width:100%;accent-color:#006f70}#law{font:18px/1.5 Georgia,serif;color:#1a354c;padding-top:11px;border-top:1px solid #bdcecf;overflow-wrap:anywhere}
+#detail{font-size:15px;min-height:5.5em}footer{font-size:14px;margin-top:14px;color:#475f70}strong{color:#945809}
+@media(max-width:750px){.deck{grid-template-columns:1fr}nav button{flex-grow:1;font-size:14px}figure{padding:9px}aside{padding:15px}#detail{min-height:0}small{letter-spacing:.04em} header{gap:4px}}
+</style>
+<main>
+<header><div><small>Transverse isotropy &nbsp; · &nbsp; Part VI &nbsp; · &nbsp; §37</small><h1>Three independent similarities</h1></div><button id="reset">Reset</button></header>
+<p>Choose how the material repeats. In the first two drawings, each plane contains parallel lines. In the last two, one direction at unit radius determines the entire layout about the axis.</p>
+<nav aria-label="Family">
+<button data-m="0" aria-pressed="true">Equal steps</button>
+<button data-m="1" aria-pressed="false">Equal ratios</button>
+<button data-m="2" aria-pressed="false">Rays and spirals</button>
+<button data-m="3" aria-pressed="false">Circles and helices</button>
+</nav>
+<div class="deck">
+<figure><svg id="art" viewBox="0 0 560 394" role="img" aria-label="Sampled fibers"></svg><figcaption id="caption"></figcaption></figure>
+<aside><h2 id="heading"></h2><p class="summary" id="count" aria-live="polite"></p>
+<label class="control"><output id="out1"></output><span id="lab1"></span>
+<input id="par" type="range" min="-50" max="50" step="1" value="25"></label>
+<label id="second" class="control"><output id="out2"></output><span id="lab2"></span>
+<input id="aux" type="range" min="-90" max="90" step="1" value="-35"></label>
+<p id="law"></p><p id="detail"></p>
+<button id="limit">Set zero turn</button>
+</aside></div>
+<footer>All lengths use a common unit. The arrows chosen for calculation represent unoriented lines. The body stays fixed. A drawing can show several turns even when the balancing potential is defined only on a local sector.</footer>
+</main>
+<script>
+"use strict";
+const $=s=>document.getElementById(s), pi=Math.PI,rad=pi/180,teal='#006f70',gold='#a36308',gray='#879caa',ink='#1a354c';
+const values=[[25,-35],[25,-35],[45,0],[12,0]];
+let family=0,svg='';
+const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i));
+function path(P,col,w,dash=''){svg+='<path fill="none" stroke="'+col+'" stroke-width="'+w+'" '+(dash?'stroke-dasharray="'+dash+'" ':'')+'d="M'+P.map(p=>p.map(x=>x.toFixed(3)).join(' ')).join(' L')+'"/>'}
+function dot(x,y,c){svg+='<circle cx="'+x+'" cy="'+y+'" r="4.7" fill="'+c+'" stroke="white" stroke-width="1.3"/>'}
+function label(x,y,t){svg+='<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+ink+'" font-family="Georgia,serif" font-size="17">'+t+'</text>'}
+function text(id,v){$(id).textContent=v}
+const fmt=n=>(Math.abs(n)<.0005?0:n).toFixed(3);
+function stack(turn,first,log){
+ const dx=log?Math.log(1.5):2,rate=turn*rad/dx,x=i=>log?2*(1.5**i):2+2*i;
+ // Parallel projection (x,y,z) -> (x + .44y, z + .32y).
+ for(let i=0;i<5;i++){
+  const cx=52+(x(i)-2)*55,a=(first+i*turn)*rad,co=Math.cos(a),si=Math.sin(a);
+  const P=(y,z)=>[cx+55*.44*y,115-55*(z+.32*y)];
+  const rect=[[-.87,-1.55],[.87,-1.55],[.87,1.55],[-.87,1.55],[-.87,-1.55]];
+  path(rect.map(p=>P(...p)),gray,1.2);
+  for(let j=-3;j<=3;j++){
+   const y0=j*.38*co,z0=j*.38*si;
+   let lo=-10,hi=10;
+   for(const [x0,v,h] of [[y0,-si,.87],[z0,co,1.55]]){
+    if(Math.abs(v)<1.e-9){if(Math.abs(x0)>h)hi=-12;continue}
+    const a=(-h-x0)/v,b=(h-x0)/v;lo=Math.max(lo,Math.min(a,b));hi=Math.min(hi,Math.max(a,b))
+   }
+   if(hi>lo)path([lo,hi].map(t=>P(y0-t*si,z0+t*co)),j?teal:gold,j?1.7:3.3)
+  }
+  dot(cx,115,gold);path([[cx,225],[cx,239]],ink,1);label(cx,258,+x(i).toFixed(3));
+ }
+ path([[22,232],[527,232]],gray,1.2);label(543,238,'x');
+ label(280,294,'The same planes viewed along the x axis');
+ for(let i=0;i<5;i++){
+  let a=(first+i*turn)*rad,c=52+(x(i)-2)*55;
+  path([[c,307],[c,359]],gray,1,'3 3');
+  path([-24,24].map(t=>[c-t*Math.sin(a),333-t*Math.cos(a)]),gold,3.1);
+  label(c,385,(first+i*turn)+'°')
+ }
+ text('law',log?'θ(x) = θ₀ + c log(x / 2)     ·     c = '+fmt(rate):'θ(x) = θ₀ + q (x − 2)     ·     q = '+fmt(rate));
+ text('detail',turn?(log?'Multiply distance from the plane x = 0 by 1.5 and turn the pattern. Here c is in radians.':'Advance two length units and turn the pattern by the chosen angle. Here q is in radians per unit length.')+' The potential is constant.':'The two translations in the planes now belong to a uniform layout. All three translations, axial rotation and dilation work.');
+ text('caption','Five samples of a continuous stack. Follow the gold line in each patch. The lower views show its actual angle to the vertical, without foreshortening.');
+}
+function axial(a,helix){
+ const t=a*rad,c=Math.cos(t),s=Math.sin(t);
+ if(!helix){
+  const pt=(r,b)=>[280+83*r*Math.cos(b),196-83*r*Math.sin(b)];
+  if(Math.abs(a)===90){
+   for(let r of [.38,.67,1,1.32,1.65,2])path(seq(151,i=>pt(r,i*pi/75)),r===1?gold:teal,r===1?3.4:1.9)
+  }else{
+   const slope=s/c,half=Math.min(1.1,4.9/Math.max(.001,Math.abs(slope)));
+   const n=Math.min(12,Math.max(2,Math.round(32/(1+Math.abs(slope)))));
+   for(let j=n-1;j>=0;j--)path(seq(401,i=>{const l=-half+(half+Math.min(.68,half))*i/400;return pt(Math.exp(l),2*pi*j/n+slope*l)}),j?teal:gold,j?1.85:3.5)
+  }
+  path([pt(0,0),pt(2.3,0)],gray,1.3,'4 4');
+  path([-34,34].map(l=>[363+l*c,196-l*s]),ink,2.7);dot(363,196,gold);dot(280,196,ink);
+  text('caption','View down the axis. The gold fiber crosses the positive horizontal radius at r = 1. The short dark segment is its tangent. The axis itself is excluded.');
+  text('law',Math.abs(a)===90?'Each fiber is a circle.':'Angular change per log radius = '+fmt(s/c)+' rad');
+  text('detail','For each radian of rotation the potential changes by '+fmt(2*c*s)+'. For a doubling of radius at fixed angle it changes by '+fmt((c*c-s*s)*Math.log(2))+'. '+(a===0?'All the fibers are radii.':Math.abs(a)===90?'The same circles occur at zero rise in the last drawing.':'All fibers lie in planes perpendicular to the axis.'));
+ }else{
+  const h=Math.tan(t),rise=2*pi*h,scale=Math.min(110,340/(2*Math.abs(rise)+1.46)),ce=.94,se=Math.sqrt(1-ce*ce);
+  const pt=(r,b,z)=>[280+scale*r*Math.cos(b),197-scale*(ce*(z-rise)+se*r*Math.sin(b))];
+  path([[280,8],[280,386]],gray,1,'5 4');
+  for(const r of [2,1.5,1]){
+   let C=r===1?gold:teal;
+   for(const z of [0,r*rise])path(seq(121,i=>pt(r,pi*i/60,z)),gray,1,'3 4');
+   path(seq(241,i=>pt(r,-.48+pi*i/120,r*rise*i/240)),C,r===1?3.3:2);
+   dot(...pt(r,-.48,0),C)
+  }
+  text('caption','One turn on each of three cylinders. Gold marks unit radius. The outer radius is twice as large. Dotted rings locate start and finish. The view rescales to keep all three curves visible.');
+  text('law','Rise on r = 1 is '+fmt(rise)+'. On r = 2 it is '+fmt(2*rise)+'.');
+  text('detail',a?'All turns have the same slope on unrolling. Doubling the radius changes the potential by '+fmt(-c*c*Math.log(2))+'. The signed rise changes with radius, so these helices have shear.':'The rise vanishes on every cylinder. These are also the circles in the preceding drawing.');
+ }
+}
+function draw(){
+ const a=+$('par').value,b=+$('aux').value;
+ values[family]=[a,b];svg='';text('out1',a+'°');text('out2',b+'°');
+ text('count',family<2?(a===0?'5 similarities · uniform':'3 similarities · 2 translations'):'3 similarities · 1 translation');
+ if(family<2)stack(a,b,family===1);else axial(a,family===3);
+ $('art').innerHTML=svg;
+}
+function select(k){
+ family=k;document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.m===k)));
+ text('heading',['Turn by distance','Turn by scale','A horizontal direction','A direction in the cylinder'][k]);
+ text('lab1',['Turn per step','Turn per step','Angle to the radius','Angle to the circle'][k]);text('lab2','Initial angle');
+ $('second').style.display=k<2?'block':'none';
+ const m=[40,40,90,45][k];$('par').min=-m;$('par').max=m;$('par').value=values[k][0];$('aux').value=values[k][1];
+ text('limit',k<2?'Set zero turn':k===2?'Draw circles':'Set zero rise');draw();
+}
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>select(+b.dataset.m));
+$('limit').onclick=()=>{$('par').value=family===2?90:0;draw()};
+$('reset').onclick=()=>{values.splice(0,4,[25,-35],[25,-35],[45,0],[12,0]);select(0)};
+$('par').oninput=$('aux').oninput=draw;select(0);
+</script></html>

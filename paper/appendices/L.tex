@@ -1,0 +1,105 @@
+\paperappendix{One similarity. From flux on the rim to fibers in the disk}\label{app:L}
+\crumb{Appendix L. One similarity. From flux on the rim to fibers in the disk}
+For the rim experiment in Section~\ref{sec:oneangle}, imagine changing the flux on one small portion of the rim. The projected fibers shift. So do the points at which their twist data are to be read. Theorem~\ref{thm:rimone} requires these two changes to be determined together. We give the proof here, including the issue at tangency and the recovery of smoothness on the \emph{same} disk. See also \cite[100, pp.~18--23 and 101, p.~3]{Comp}.
+
+\subsection{The scaled equations and the moving measuring points}
+Use the scaled coordinates of Section~\ref{sec:oneangle} and set
+\[
+   d_0=\det C,\qquad A_0=\gamma+c,\qquad b_0=2\gamma-c,\qquad
+   \delta_0=2c-\gamma .
+\]
+In this appendix all planar derivatives are in $q$. The formulas $u=C^{-\mathsf T}a$, $w=(I-B\cdot u)/h$ recover $j,V_q,\Pi$ as smooth functions of $(\epsilon q,a,I)$ near the reference. Since $C\T J C=d_0 J$, \eqref{eq:oneflux} becomes
+\begin{equation}\label{eq:rimsystem}
+ \begin{aligned}
+ \curl a&=\epsilon d_0 jT,& \divx\Pi&=\epsilon b_0 j,\\
+ \grad I&=\epsilon(A_0a-d_0 T J\Pi),&
+ V_q\cdot\grad T&=\epsilon\delta_0 T .
+ \end{aligned}
+\end{equation}
+At scale zero the reference values of $a,I$ are constant. In the first three equations the prescribed twist occurs only through $\epsilon T$. In the fourth the velocity remains nonzero. These two facts permit the coupling below.
+
+Rotate the $q$ axes so the reference velocity points right. For the moment prescribe a trial velocity $V_q$ sufficiently close to this constant in $C^{2,\alpha}$ on the closed unit disk $D$. Its first component has a positive lower bound. On a trajectory $\dot q=V_q(q)$, with the dot denoting differentiation in the trajectory parameter,
+\[
+       \frac{\dd}{\dd t}\frac{|q|^2}{2}=q\cdot V_q,\qquad
+       \frac{\dd}{\dd t}(q\cdot V_q)=|V_q|^2+q\cdot(\D V_q)V_q\ge m>0 .
+\]
+A connected crossing of the interior has uniformly bounded duration and reaches the circle in both directions. Strict convexity gives a unique minimum. At a tangency on the rim the minimum is at that very point. Conversely for each $-1\le\ell\le1$ the equation
+\[
+                q_f=\ell\,J V_q(q_f)/|V_q(q_f)|
+\]
+contracts the closed disk because the first derivative of the velocity is small. It gives exactly one measuring point, also at the two ends and at zero.
+
+Let $\sigma(q)$ be the signed time \emph{from} $q$ to its measuring point and $\ell(q)$ its label. Along the forward flow $\sigma$ decreases at unit rate. Thus the last equation of \eqref{eq:rimsystem} with the prescribed values has the unique solution
+\begin{equation}\label{eq:footflow}
+             \mathcal T(V_q)(q)=e^{-\epsilon\delta_0\sigma(q)} f(\ell(q)).
+\end{equation}
+Here the time locates the minimum even for a point on the rim. We never solve for the time to reach the rim.
+
+\run{The cost of moving the measurement.} On a fixed small velocity ball the map \eqref{eq:footflow} is bounded in $C^{2,\alpha}$ and Lipschitz into $C^{1,\alpha}$ in the $C^{2,\alpha}$ norm of the velocity. The constants use the stated bound on $f$. For the first assertion differentiate the trajectory equation on its bounded time interval and the scalar equation defining the minimum. The implicit denominator is at least $m$. At the rim extend the field a short distance for this differentiation. In radial coordinates one can use a linear combination of values at three reflected inner radii, matching derivatives of orders zero through two. The actual segment to the minimum stays in $D$.
+
+For the difference estimate interpolate linearly between two velocities. With $V$ the interpolated velocity and $H$ their difference, the parameter derivative $Z$ of a trajectory started at a fixed point satisfies
+\[
+                  \dot Z=(\D V)(q(t))Z+H(q(t)),\qquad Z(0)=0 .
+\]
+The integral equation, differentiated once in the starting point, bounds $Z$ and its first derivatives by a constant times $\|H\|_{2,\alpha}$. Taking differences at two starting points uses the H\"older bound on $\D^2V$ and gives the same estimate for the first derivative seminorm. The implicit equation and \eqref{eq:footflow} retain this bound. Integrate in the interpolation parameter. This accounts for one derivative lost in comparing two sets of trajectories.
+
+\subsection{Two inverses and the coupled solution}
+Use the classical Dirichlet estimates for the Laplacian on a smooth disk~\cite[Theorem~1.1]{Schauder}. We use the bounded solution operator from a $C^{j,\alpha}$ source and $C^{j+2,\alpha}$ boundary values to $C^{j+2,\alpha}$ for $j=0,1$. For the extra derivative one may differentiate tangentially by rotations of the disk and recover the last normal derivative from the equation, with the ordinary interior estimates away from the circle.
+
+\run{A proposed gradient.} For a planar field $W$ in $C^{1,\alpha}$ solve $\Delta\psi=\curl W$ with zero boundary value. The field $W-J\grad\psi$ has zero curl. Integrate it to obtain a scalar $\mathcal P W$ vanishing at the center. This bounded linear operation gains one derivative and returns the actual potential with its center value removed whenever $W$ is a gradient.
+
+\run{A vector field from three readings.} The map
+\[
+        a\longmapsto(\divx a,\curl a,(a\cdot n)^0)
+\]
+is invertible from $C^{j+1,\alpha}$ onto two $C^{j,\alpha}$ functions in the disk and one mean-free $C^{j+1,\alpha}$ function on its circle. Indeed for the two interior readings solve the two zero-boundary Poisson equations with those right sides. Add the gradient of the first solution and the rotated gradient of the second. The remaining discrepancy in normal component, after restoring the mean by the divergence theorem, has mean zero. Take a periodic primitive of its negative in the circle angle and extend this primitive harmonically to $H$. Add $J\grad H$, since $n\cdot J\grad H=-\partial_\phi H$ on the unit circle. These operations are bounded. A field in the kernel is a harmonic gradient of zero normal component, hence zero by integration by parts.
+
+\run{Temporarily independent twist.} Write $\vartheta$ for an input in $C^{1,\alpha}$. For $(a,I)$ in $C^{2,\alpha}$ set the following residual equal to zero.
+\begin{equation}\label{eq:rimresidual}
+ \begin{pmatrix}
+ I-I_c-\mathcal P(\epsilon A_0a-d_0\vartheta J\Pi)\\
+ \divx\Pi-\epsilon b_0j\\
+ \curl a-d_0j\vartheta\\
+ (\Pi\cdot n)^0-\Pi_*\cdot n-g
+ \end{pmatrix}.
+\end{equation}
+The four rows have orders of regularity $2,1,1,2$ with exponent $\alpha$. The last has mean zero. At $\epsilon=0$, $I_c=I_*$, and $\vartheta=g=0$ the reference solves the problem. The derivative in the unknowns returns the variation of $I$ in the first row. Remove its known contributions in the other rows. Since $\Pi_a=-\unit$ at the reference, what remains is the second inverse above with two signs changed.
+
+The Banach space implicit function theorem gives a unique nearby solution operator $\mathcal S(\epsilon,I_c,g,\vartheta)$, smooth with bounded first derivative on a smaller neighborhood. Start with a closed ball about the reference on which the velocity estimates hold. Iterate
+\[
+        (a,I)\longmapsto\mathcal S\big(\epsilon,I_c,g,
+                      \epsilon\mathcal T(V_q(a,I))\big).
+\]
+For the indicated small parameters the ball maps into itself. Its Lipschitz constant is bounded by a fixed multiple of $\epsilon$ since the loss in transport is just the derivative that the inverse supplies. This proves existence and uniqueness in the ball.
+
+\run{Removing the auxiliary equation.} At the fixed point the proposed gradient $W=\epsilon(A_0a-d_0T J\Pi)$ satisfies
+\[
+ \curl W=\epsilon^2d_0(A_0-b_0-\delta_0)jT=0 .
+\]
+Indeed $\curl(TJ\Pi)=\divx(T\Pi)$ and $\Pi=jV_q$. The correction in $\mathcal P$ therefore vanishes. This gives all four equations of \eqref{eq:rimsystem}. Conversely every nearby solution has exactly this transport and solves the auxiliary system, so must be the fixed point. The reverse calculation in Section~\ref{sec:oneangle} recovers spatial equilibrium.
+
+\subsection{Smoothness and coverage}
+A disk shrinking at each differentiation order would prove too little. Suppose $a,I$ are $C^{k,\alpha}$ on the current closed disk, $k\ge2$. Flow differentiation at the minimum gives $T$ of the same regularity for smooth data. The true gradient equation now gives $I$ one more derivative. Fix this $I$ and the two interior right sides. Consider
+\[
+         a\longmapsto\big(\divx\Pi(q,a,I),\curl a,(\Pi\cdot n)^0\big).
+\]
+Its derivative in $a$ is invertible from $C^{1,\beta}$ to the three spaces above for $j=0$ and exponent $\beta<\alpha$. This follows by bounded perturbation since $\Pi_a$ remains close to $-\unit$ in $C^{1,\beta}$. In the induction lower the exponents towards half the original exponent. The disk estimates are uniform on this compact range, so the original low-order smallness suffices.
+
+To gain derivatives pull the equations back by the flow of a smooth vector field tangent to the rim. Use the composed components of $a$ as new unknowns. The chain rule introduces smooth Jacobian factors. Compose the given data and the normal with the flow. For the boundary equation subtract the fixed circle mean after composition on both sides. This is equivalent since equality modulo a constant is unchanged by reparametrization. The resulting residual is $C^k$ in the parameter in these lower spaces. The composed interior sources have $k$ derivatives, while the boundary data and $I$ have the extra derivative needed there. The strict drop in exponent ensures continuity of translated highest derivatives in the lower H\"older norm. Uniqueness and the implicit function theorem now make the composed solution $C^k$ in the parameter with values in $C^{1,\beta}$.
+
+In the interior use translations with cutoff and take arbitrary directions. At the boundary use rotation. This supplies $k$ angular derivatives in $C^{1,\beta}$ in a collar. The two interior equations solve for the two radial derivatives since the normal matrix there is a perturbation of the invertible divergence and curl matrix. Differentiate the solved equations, increasing the number of radial derivatives one at a time. This gives $C^{k+1,\beta}$ up to the same boundary. Induction proves smoothness.
+
+Finally restrict a given smooth layout to the shrinking ellipses and use its central value for the reference. The scaled fields approach constants in $C^{2,\alpha}$. The mean-free flux perturbation tends to zero, and the measuring points as functions of $\ell$ have bounded $C^{2,\alpha}$ norms by the contraction equation. Thus the measured trace has the required bound. Uniqueness on each sufficiently small disk recovers the original layout.
+
+\subsection{Reconstructing the two diameters}
+For \fg{rimdesign} the planar flux is divergence free. Put $\Pi=(\psi_{q_2},-\psi_{q_1})\T$ and $C=\diag(c_1,c_2)$ as in the example. Integration of \eqref{eq:rimthird} along the rim and the identity $u=-D C\Pi$ give
+\[
+ \psi(1,\phi)=\tfrac34\sin\phi+\tfrac{\delta}{3}\sin3\phi,\qquad
+ D=\frac{2}{1+\sqrt{1-4|C\Pi|^2}} .
+\]
+The smaller root of $D=1+D^2|C\Pi|^2$ gives $|u|<1$. Hence $\curl a=0$ is
+\[
+       \partial_{q_1}(D c_2^2\psi_{q_1})
+        +\partial_{q_2}(D c_1^2\psi_{q_2})=0 .
+\]
+The plot uses a polynomial with the given boundary values plus $(1-|q|^2)$ times a polynomial even in $q_1$ and odd in $q_2$. The reflections follow by uniqueness for small amplitude. We solve at interior samples and check independently on a polar grid. Increasing the largest total degree from $17$ to $23$ changes the sampled unit directions by less than $5.1\,10^{-10}$. With $\epsilon=1$ the largest sampled Cartesian force residual and absolute twist are below $2\,10^{-10}$. These numbers check the drawing. Proposition~\ref{prop:rimsaddle} establishes the count by perturbation at zero amplitude.

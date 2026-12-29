@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two angle profiles · Untwisted layouts</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f9f8f4;color:#19384d;font:16px/1.45 system-ui,sans-serif}main{max-width:1120px;padding:clamp(16px,3vw,42px);margin:auto}
+h1,h2,p{margin:0}h1{font:normal clamp(28px,4vw,44px)/1.18 Georgia,serif;letter-spacing:-.025em;margin:.24em 0}header>p{max-width:86ch;color:#405566}.tag{color:#006f70;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+section{display:grid;grid-template-columns:1fr minmax(312px,36%);margin-top:22px;background:white;border:1px solid #c8d2d2}
+aside{background:#f0f4f3;padding:21px 24px;border-left:1px solid #d2dcdc}
+figure{margin:0;display:flex;flex-direction:column;justify-content:center;padding:16px 4%}
+svg{width:100%;max-height:61vh;display:block;overflow:visible}
+h2{font:normal 22px Georgia,serif;margin:0 0 10px}label{display:flex;align-items:center;gap:8px;font-size:14px}output{margin-left:auto;font-weight:600;font-variant-numeric:tabular-nums}
+input{accent-color:#006f70;cursor:pointer}input[type=range]{width:100%;margin:7px 0 16px}
+button{padding:7px 11px;font:600 13px system-ui,sans-serif;color:#164353;background:white;border:1px solid #aec2c8;border-radius:4px;cursor:pointer}button:hover,button[aria-pressed=true]{background:#135662;color:white}
+.pair{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}.math{font:italic 19px Georgia,serif;padding:13px 0;border-top:1px solid #c6d2d2}#stats{border-top:1px solid #c6d2d2;font-size:14px;padding-top:12px}#stats div{display:flex;align-items:center;margin:6px 0}.muted{font-size:13px;color:#4e666f}
+figcaption{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;font-size:13px;margin:14px 0 3px}
+i{display:inline-block;width:22px;border-top:3px solid;vertical-align:middle;margin-right:5px}
+footer{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:18px;color:#405566;font-size:14px}
+@media(max-width:780px){section,footer{grid-template-columns:1fr}aside{border:0;border-top:1px solid #c6d2d2}svg{max-height:43vh}figure{padding:10px}figcaption{gap:9px}main{padding:16px}}
+</style>
+<main>
+<header><div class="tag">Part V &nbsp; / &nbsp; Figure 52</div>
+<h1>Two angle profiles</h1>
+<p>Each fiber bisects the angle between two perpendicular grid curves. Change how those curves turn. Every drawing has zero twist, and the gold fiber keeps its direction at the dot.</p></header>
+<section>
+<figure>
+<svg id="drawing" viewBox="0 0 590 530" role="img" aria-label="Fibers and a perpendicular characteristic grid, with a gold fiber through the fixed center"></svg>
+<figcaption><span><i style="color:#006f70"></i>Fibers</span><span><i style="color:#aa680c"></i>Marked fiber</span><span id="key"><i style="color:#435991"></i>Guide</span></figcaption>
+</figure>
+<aside>
+<h2>Shape controls</h2>
+<div class="pair"><button id="left">Left panel</button><button id="right">Right panel</button><button id="flat">Parallel</button></div>
+<p class="math">α₁(u) = k u &nbsp;&nbsp; α₂(v) = m v + n v²</p>
+<label for="k">Other turning rate &nbsp; k <output id="ko"></output></label>
+<input id="k" type="range" min="-42" max="42" step="1" value="-37">
+<label for="m">Guide turning rate &nbsp; m <output id="mo"></output></label>
+<input id="m" type="range" min="-52" max="52" step="1" value="52">
+<label for="n">Guide variation &nbsp; n <output id="no"></output></label>
+<input id="n" type="range" min="-24" max="24" step="1" value="24">
+<label><input id="lines" type="checkbox" checked>Characteristic grid and guide</label>
+<div style="height:16px"></div>
+<div id="stats" aria-live="polite"><h2>At the mark</h2>
+<div>Signed curvature <output id="bend"></output></div>
+<div>Spreading <output id="spread"></output></div>
+<p class="muted">Both rates are per unit length. Positive curvature turns the rising gold fiber to the left.</p></div>
+</aside>
+</section>
+<footer><p><b>One experiment.</b> Hold the guide fixed and compare the two panels. Then set <em>k</em> equal to <em>m</em> for zero spreading at the mark, or opposite to <em>m</em> for zero curvature there. Neither condition alone constrains the whole patch.</p>
+<p><b>Construction.</b> Angles are in radians. The square of labels runs from −0.78 to 0.78 in each direction. The drawing uses successive numerical integrations of Theorem 34.3 and level curves of χ. The readings at the mark are (k + m)/√2 and (m − k)/√2.</p></footer>
+</main>
+<script>
+"use strict";
+const by=id=>document.getElementById(id);
+const sets={left:[0,52,24],right:[-37,52,24],flat:[0,0,0]};
+function integrate(k,m,n,M=70){
+ const L=2*M+1,h=.78/M,Z=L*L,mid=M*L+M,arr=()=>new Float64Array(Z);
+ // u indexes rows, v indexes columns. Integrals start on the two central axes.
+ function run(F,dir){
+  const step=dir?1:L,other=dir?L:1,W=arr();
+  for(let t=0;t<L;t++){
+   const start=M*step+t*other;
+   for(let s of [-step,step]){
+    const d=s>0?h:-h;
+    for(let j=1;j<=M;j++){
+     let z=start+j*s;
+     W[z]=j%2===0 ? W[z-2*s]+d*(F[z]+4*F[z-s]+F[z-2*s])/3 :
+       W[z-s]+d*(5*F[z-s]+8*F[z]-F[z+s])/12;
+    }
+   }
+  }
+  return W;
+ }
+ const S=arr(),C=arr(),E=arr(),p=arr(),A=arr().fill(1),B=arr().fill(1);
+ for(let i=0;i<Z;i++){
+  let u=(Math.floor(i/L)-M)*h,v=(i%L-M)*h,a=k*u,b=m*v+n*v*v;
+  C[i]=Math.cos(a+b);S[i]=Math.sin(a+b);p[i]=m+2*n*v;E[i]=Math.exp(a-b);
+ }
+ let error=Infinity;
+ for(let r=0;r<32 && error>2e-12;r++){
+  let U=run(B,1),V=run(A,0);error=0;
+  for(let i=0;i<Z;i++){
+   const a=1-k*U[i],b=1+p[i]*V[i];
+   error=Math.max(error,Math.abs(A[i]-a),Math.abs(B[i]-b));
+   A[i]=a;B[i]=b;
+  }
+ }
+ const mul=(F,G,s=1)=>F.map((v,i)=>s*v*G[i]);
+ let mismatch=0;
+ function path(F,G){
+  const U=run(F,0),V=run(G,1),W=arr();
+  for(let i=0;i<Z;i++){
+   W[i]=U[i]+V[M*L+i%L];
+   mismatch=Math.max(mismatch,Math.abs(W[i]-V[i]-U[i-i%L+M]));
+  }
+  return W;
+ }
+ const X=path(mul(A,C),mul(B,S,-1)),Y=path(mul(A,S),mul(B,C)),H=path(mul(A,E,-1),mul(B,E));
+ let min=1;
+ for(let i=0;i<Z;i++)min=Math.min(min,A[i],B[i]);
+ return {X,Y,H,L,M,mid,mismatch,error,min};
+}
+function scene(q,show){
+ const {X,Y,H,M,L,mid}=q;
+ if(!(q.min>0 && q.error<1e-9 && q.mismatch<1e-5))return '<text x="50" y="150">Numerical tolerance exceeded. Reduce a turning rate.</text>';
+ const point=(x,y)=>(295+197*x).toFixed(2)+','+(265-197*y).toFixed(2);
+ function stroke(d,c,w){
+   return d?'<path fill="none" d="'+d+'" stroke="'+c+'" stroke-linejoin="round" stroke-linecap="round" stroke-width="'+w+'"/>':'';
+ }
+ let pic='';
+ function grid(i,j){let d='';for(let t=0;t<L;t++){const z=i+j*t;d+=(t?'L':'M')+point(X[z],Y[z])}return d}
+ if(show){
+  for(let j=0;j<L;j+=M/5)pic+=stroke(grid(j,L)+grid(j*L,1),'#acbdc5',1.1);
+  pic+=stroke(grid(M*L,1),'#435991',3);
+ }
+ // H_v>0 and H_u<0. Clipped level paths consist of one ordered chain.
+ let curves=new Map();
+ for(let u=0;u<L-1;u++)for(let v=0;v<L-1;v++){
+   const i=u*L+v,lo=H[i+L],hi=H[i+1];
+   for(let r=Math.ceil(lo/.226);r<=Math.floor(hi/.226);r++){
+    if(Math.abs(r)>6||hi===lo)continue;
+    const t=.226*r;
+    function cross(a,b){
+      const s=(t-H[a])/(H[b]-H[a]);
+      return point(X[a]+s*(X[b]-X[a]),Y[a]+s*(Y[b]-Y[a]));
+    }
+    const p=t<=H[i]?cross(i+L,i):cross(i,i+1);
+    const end=t<=H[i+L+1]?cross(i+L,i+L+1):cross(i+L+1,i+1);
+    if(p===end)continue;
+    let d=curves.get(r)||'';
+    curves.set(r,d+(d.endsWith(p)?'':'M'+p)+'L'+end);
+   }
+ }
+ for(const [k,d] of curves)if(k)pic+=stroke(d,'#006f70',2.6);
+ pic+=stroke(curves.get(0),'#aa680c',4.7);
+ return pic+'<circle cx="295" cy="265" r="6.4" stroke="white" stroke-width="2" fill="#19384d"/>';
+}
+function fmt(n,places){return n.toFixed(places).replace('-','−')}
+function update(){
+ const vals=['k','m','n'].map(id=>Number(by(id).value));
+ const [k,m,n]=vals.map(x=>x/100);
+ for(let [i,id] of ['k','m','n'].entries())by(id+'o').textContent=fmt(vals[i]/100,2);
+ for(const name in sets)by(name).setAttribute('aria-pressed',String(sets[name].every((s,i)=>s===vals[i])));
+ by('drawing').innerHTML=scene(integrate(k,m,n),by('lines').checked);
+ by('key').hidden=!by('lines').checked;
+ by('bend').textContent=fmt((k+m)/Math.SQRT2,3);
+ by('spread').textContent=fmt((m-k)/Math.SQRT2,3);
+}
+for(let id of ['k','m','n','lines'])by(id).addEventListener('input',update);
+for(let name in sets)by(name).addEventListener('click',()=>{
+ for(const [i,id] of ['k','m','n'].entries())by(id).value=sets[name][i];update()
+});
+update();
+</script>
+</html>

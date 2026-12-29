@@ -1,0 +1,107 @@
+\section{A surface at forty-five degrees}\label{sec:onelevel}
+\crumb{The fiber and the acoustic surface}
+Start with the constant-rise helices of Theorem~\ref{thm:round}. Retain just the instruction to copy by vertical translation, $K=e_z$. If the rise per radian is $h>0$, $\tan\theta=r/h$. On the cylinder $r=h$ each fiber makes an angle of $45^\circ$ with the vertical. Look from above. The cylinder becomes a circle and the fiber on it runs along that circle. Can we keep the helix and change the material just inside, so that rotation no longer works?
+
+First we need to distinguish a fiber lying in the surface from one crossing it. In \fg{threeways} the three gold arrows all make the \emph{same} angle with the comparison. Only one stays in the surface. The distinction is easiest to see after looking along the comparison.
+
+\subsection{Lengths and directions on the section}
+For a translation we simply project onto a perpendicular plane. For a general motion two nearby orbits have many pairs of representatives. Take a step between them perpendicular to $K$ and divide its length by $L=|K|$. Both lengths gain the same scale factor under the comparison. Thus this ratio and the angle between two such steps are independent of where along the orbit we measure them. This defines the ruler we use on the local disk of orbits. A curve on that disk can be followed in space by steps perpendicular to $K$. We call the resulting curve, with specified starting point, its \emph{horizontal lift}. Horizontal here refers to the comparison.
+
+Near the angle in question take $N\cdot k>0$ and put
+\[
+ N=\cos\theta\,k+\sin\theta\,e,\quad e\perp k,\quad |e|=1,\quad
+ f=k\times e,\qquad X=L e,\quad Y=L f .
+\]
+Thus $X,Y$ project to perpendicular unit directions for our ruler. In the next two sections $X,Y$ denote these vector fields and $Xg,Yg$ mean directional derivatives of a scalar $g$. The projected fiber runs along $X$.
+
+\readmark{fig:threeways}\plate{threeways}{Local tangent geometry for vertical translation. The shaded surfaces carry the $45^\circ$ reading. Teal verticals are comparison orbits. Above, the gold fiber tangents. Below, their projections and the traces of the surfaces. The sketches specify incidence only.}
+
+Measure the departure from $45^\circ$ in radians and its two rates by
+\[
+           s=\theta-\pi/4,\qquad \mu=Xs,\qquad n=Ys .
+\]
+The transverse Mach number of Section~\ref{sec:oneangle} is one at $s=0$. We call this level the \emph{acoustic surface}. The full Mach number is still $\sqrt2$. The component perpendicular to the comparison has reached the sound speed. We consider a regular level, so that $(\mu,n)\ne(0,0)$. Its projection is the \emph{acoustic curve}, with tangent proportional to $-n X+\mu Y$ in projection. The three possibilities in \fg{threeways} now have a precise meaning.
+
+\begin{itemize}[itemsep=2pt,topsep=3pt]
+\item For $\mu=0$ the projected fiber is tangent. If this persists on an arc, the arc itself is a projected fiber.
+\item For $\mu n\ne0$ the projected fiber crosses obliquely.
+\item For $n=0$ the projected fiber crosses normally. The \emph{spatial} tangent still has a nonzero component along the comparison.
+\end{itemize}
+For the helix on $r=h$ the projected fiber runs around the circle and the inclination varies radially. Thus $\mu=0$ all along the circle. A zero measured at just one particle would leave the neighboring crossings undecided.
+
+\subsection{Drawing the fiber in the surface}
+Let $A=f\cdot\D_X e$ be the rate of turning towards $f$. If $K=e_z$, this is simply signed curvature of the projected fiber. In general the horizontal lift $Q(u)$ of the projected fiber and its direction satisfy
+\begin{equation}\label{eq:guideone}
+        Q'=Le,\qquad e'=-\gamma k+A f .
+\end{equation}
+Indeed $\D_X k$ has component $\gamma$ along $e$ by differentiating $K/L$. The actual fiber is $g_{t(u)}Q(u)$ with $t'=\cot\theta$. To verify this, differentiate and remove the common rotation and scale. The tangent left over is $L(e+t'k)$. On the acoustic curve $t'=1$. In particular under unit vertical translation a planar guide at unit speed acquires one unit of height per unit length along the guide.
+
+\begin{theorem}[A fiber in a regular acoustic surface]\label{thm:acousticfiber}
+Fix a moving mark, $K,c$, and the initial frame $k,e,f$. Suppose $\mu=0$ along an arc of the acoustic curve and $n\ne0$ there. All smooth local layouts for this comparison are specified, up to the additive pressure constant, by
+\begin{enumerate}[itemsep=1pt,topsep=3pt]
+\item a real analytic projected guide with the given initial direction, equivalently $A(u)$ in \eqref{eq:guideone},
+\item a smooth profile $s=g(v)$ on the integral curve of the projected field $Y$ through the mark, with $g(0)=0$, $g'(0)\ne0$. Use unit speed in the orbit ruler.
+\end{enumerate}
+Each choice gives a unique local layout. To insist on exactly one comparison apply Theorem~\ref{thm:diskcount}.
+\end{theorem}
+
+To lay out the transverse stations, start at the mark. At every step take the perpendicular to the \emph{local} projected fiber, in the sense of $Y$. Read $v$ as signed distance along this path. We prescribe the inclination at each station. The path itself is found with the solution. Analyticity means local agreement with a convergent power series. Here it is forced along the guide, even though the transverse profile need only be smooth. The proof uses the elliptic side to establish this extra regularity and the hyperbolic side to recover the other half~\cite[136, pp.~7--16 and 137, pp.~4--6]{Comp}. At the mark $n=g'(0)$. Along the entire guide a translation gives $L\tau=A/2-n$ by \eqref{eq:kforce}. Thus the same projected curvature is compatible with different twists.
+
+\run{Why a flat change cannot enter from the other side.} In the proof take $u$ along projected fibers from the transverse stations. On the elliptic side the estimates give a common radius of analyticity in $u$, up to the guide. The evolution between stations is unique in that class. On the other side compare two smooth solutions with identical guide and transverse data there. The evolution fixes all their transverse derivatives at $v=0$ recursively. This uses the entire guide. Equality of those derivatives alone would still allow a flat difference.
+
+For $t=|v|>0$ on the hyperbolic side let $E(t)$ be the difference energy of \cite[136, p.~16]{Comp}. It includes the starting position and frame as well as the readings and their first $u$ derivatives on a shrinking interval containing $u=0$. The differentiated readings control the values at that station. The smallest weight is comparable to $t$ since $g'(0)\ne0$. The estimate $E'\le CE/t$ gives
+\[
+          E(t)\le (t/\delta)^C E(\delta),\qquad 0<\delta<t.
+\]
+Take $E(\delta)=O(\delta^m)$ with $m>C$ and let $\delta$ tend to zero. Thus one-sided agreement of the data suffices on that side. We shall use precisely this freedom to keep the exterior of a cylinder.
+
+\run{Excluding an unwanted rotation.} With $K=e_z$ a second generator tilting the vertical would give a horizontal translation by taking a bracket. Otherwise it projects to a planar similarity. In either case the projected comparison must preserve the acoustic curve. It cannot vanish at the mark unless it is zero throughout. Indeed the derivative of a nonconstant planar generator is invertible, and differentiation of the invariance of $s$ at a fixed point would force $\grad_h s=0$. A second independent generator must therefore move the projected guide along itself. The only possible guides are a line, a circle, or a logarithmic spiral.
+
+Thus the designer can ensure exactly one comparison by drawing, for example, a short arc of a parabola. No infinitesimal planar similarity preserves it. To check directly, tangency of $(a+\gamma x-\omega_0 y,b+\omega_0 x+\gamma y)$ to $y=x^2$ gives
+\[
+        b+(\omega_0-2a)x-\gamma x^2+2\omega_0 x^3=0 .
+\]
+All four coefficients of the generator vanish. Every admissible transverse profile now works for the requested count.
+
+\subsection{Keeping the helical sheet and its exterior}
+What if the component requires a circular guide? There is a trap in the opening experiment of this section. With $c=0$ \emph{every} transverse profile for the unit circle, with the positive circumferential orientation, is obtained by varying the inclination of coaxial helices. Indeed $Y$ points radially inward and $v=1-r$. Set $\theta(r)=\pi/4+g(1-r)$, $N=\sin\theta\,e_\phi+\cos\theta\,e_z$, and integrate $p_r=-\sin^2\theta/r$. Theorem~\ref{thm:acousticfiber} gives uniqueness. Rotation survives. Changing how rapidly the rise varies cannot remove it.
+
+Keep the same spatial helix $(\cos u,\sin u,u)$ at unit radius, now allowing the normalized pressure to change under translation. Fix $c\ne0$. The only possible extra planar motion is rotation about the center. For the corresponding cylindrical candidate write $N=F e_r+V e_\phi+Z e_z$, with $Z>0$. The axial and circumferential force equations of Section~\ref{sec:two} give
+\[
+       (r F Z)'=c r,\qquad (r^2 F V)'=c_R r ,
+\]
+where $c_R$ is the rate per radian. Both products vanish at $r=1$ and $V=Z$ there. Their first derivatives give $c_R=c$. Put $b_r=c(r-1/r)/2$, $d_r=1+r^{-2}$. Then
+\begin{equation}\label{eq:onlycylinder}
+ F=b_r/Z,\qquad V=Z/r,\qquad
+ Z^2=\frac{1+\sqrt{1-4d_r b_r^2}}{2d_r}.
+\end{equation}
+The branch is fixed by $Z(1)=1/\sqrt2$. The radial equation supplies the remaining pressure by integration. The pressure has a term $c\phi$ and we work on a patch, without identifying azimuths a full turn apart.
+
+There is now just one transverse profile consistent with rotation. Read it along its own transverse path,
+\[
+ \frac{\dd r}{\dd v}=-\frac{V}{\sqrt{1-Z^2}},\qquad r(0)=1,\qquad
+                  g_0(v)=\arccos Z(r(v))-\pi/4 .
+\]
+Here $g_0'(0)=1/2$. For the dimensions of \fg{insidescrew} use $c=0.45$. Keep $g_0$ for $v\le0$ and prescribe
+\begin{equation}\label{eq:lostspin}
+          g(v)=g_0(v)+0.020\exp[-(0.05/v)^2]\qquad (v>0).
+\end{equation}
+The added function, extended by zero, is flat at zero. Every derivative there vanishes, including its value. Theorem~\ref{thm:acousticfiber} gives the same helix and the same exterior, with identical derivatives of all orders on the cylinder. The interior profile differs from the only possible rotational one on every positive interval. Exactly one translation remains.
+
+\readmark{fig:insidescrew}\plate{insidescrew}{The unchanged exterior and the altered interior. The gold curve is the common helix. The differences at right compare inclinations with \eqref{eq:onlycylinder} at the actual spatial positions. The three readings use projected arclengths $u=-0.14,0,0.14$ from the transverse path.}
+
+To read the right panel of \fg{insidescrew}, first choose the station $v$ on the altered path, then go distance $u$ along its projected fiber. At the radius reached there subtract the inclination of the rotational solution. Thus even at $u=0$ the ordinate need not equal the added term converted to degrees. The two profiles compare equal path lengths. The plot compares equal positions. The exact loss of rotation follows from \eqref{eq:lostspin}. This example also explains why we used an entire disk in Theorem~\ref{thm:diskcount}. Even all derivatives on a helical sheet fail to count the motions in the material straddling it.
+
+\subsection{Crossing the surface obliquely}
+If the acoustic curve cuts the projected fibers obliquely, a different pair of instructions is possible. Draw a smooth acoustic arc, mark one projected fiber direction oblique to it, and prescribe the twist along the arc. Fix $K,c$ and the pressure at the mark. Use the horizontal lift for all these readings. Every such choice has a local smooth realization. Pressure along the lifted arc may replace the twist, subject to its value at the mark. With twist prescribed there are realizations with just the specified comparison.
+
+\run{Pressure or twist.} Parametrize the lifted arc $Q$ by the orbit ruler and write $Q'=\alpha X+\beta Y$. Both coefficients are nonzero here. Let $\Pi=p(Q)$, and at the crossing write $y=\omega\cdot e$, $z=\omega\cdot f$. Since the inclination is constant on the arc, $\alpha\mu+\beta n=0$. By \eqref{eq:kforce},
+\[
+ \Pi'=\alpha(z+\gamma+c+\mu)+\beta(L\tau-y+n)
+      =\alpha(z+\gamma+c)+\beta(L\tau-y).
+\]
+Thus, once the direction on the arc is known, one reading fixes the other. The cancellation also explains why a pressure record along the arc cannot tell us the two inclination slopes separately. At a normal crossing $\alpha$ vanishes. The same tangency equation then fixes $n=0$ and leaves $\mu$ undetermined.
+
+Where does the extra freedom reside? Consider a short strip between the arc and a nearby edge on the elliptic side. One prescribes a turning profile on the outer edge. The solve returns the direction along the acoustic arc. Different extensions of the strip data can describe the same local layout. Fix the twist and prescribe the direction on the whole arc as well. There is then at most one local solution, and there need be none. Any compatible finite list of derivatives of $A$ at the mark along the arc can be attained, but the required strip can shrink as we lengthen the list. Some infinite lists cannot be attained on any strip. The strip construction and its coverage are given in \cite[137, pp.~7--21]{Comp}. The distinction between a free choice and a compatibility test matters even along one smooth arc.
+
+At a normal crossing the projected direction at the mark is already fixed by the acoustic curve. One might expect the ambiguity to disappear. In fact the neighboring fibers decide whether an entire half of the material determines the rest.

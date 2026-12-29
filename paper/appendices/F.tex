@@ -1,0 +1,82 @@
+\FloatBarrier
+\paperappendix{No shear. Why spreading and twist cannot coexist}\label{app:F}\crumb{Appendix F. No shear. Why spreading and twist cannot coexist}
+A circular section can grow and rotate while remaining circular. Why does equilibrium forbid these two rates from being nonzero together? In the proof of Lemma~\ref{lem:strictshear} the remaining possibility to exclude is a bent fiber with both rates nonzero. Suppose on a ball that $S=0$ and $\kappa\sigma\tau\ne0$, where $\kappa=|b|$. The point of using the direction of bending as the second axis is that the derivative of the first axis then contains only two unknown dimensionless quantities. We will use ordinary commutation of Cartesian derivatives in this moving frame. No assumption on the independence of the two quantities is needed.
+
+\subsection{The first derivatives in the moving frame}
+Put $(e_1,e_2,e_3)=(N,b/\kappa,N\times b/\kappa)$ and $Q=(e_1,e_2,e_3)$. Let $\epsilon_i$ denote the coordinate columns of the identity. Write $\partial_i$ in this appendix for the operator $\kappa^{-1}\D_{e_i}$, which also acts componentwise on a list of scalar entries. Define
+\[
+ a=\frac{\sigma}{2\kappa},\quad c=\frac{\tau}{2\kappa},\qquad
+ L=\kappa^{-1}Q\T(\D N)Q=
+ \begin{pmatrix}0&0&0\\1&a&-c\\0&c&a\end{pmatrix},
+ \qquad P=\kappa^{-1}Q\T\grad p=(2a,1,0)\T .
+\]
+Here $L$ includes all three directions. Put $h_i=\partial_i\log\kappa$, $q_i=e_3\cdot\partial_i e_2$, and let $H$ have columns $(h_i,q_i,\partial_i a,\partial_i c)\T$. Since $\partial_iN=QL_i$ with $L_i$ the $i$th column, $\partial_iQ=Q[W_i]_\times$ with $W_i=(q_i,-L_{3i},L_{2i})\T$. The bracket of the scaled derivatives has coefficients
+\[
+ [\partial_i,\partial_j]=\sum_k C_{ij}^k\partial_k,\qquad
+ C_{ij}=W_i\times\epsilon_j-W_j\times\epsilon_i
+                  +h_j\epsilon_i-h_i\epsilon_j .
+\]
+For each pair $12,13,23$ in that order, apply the bracket to $N$ and $p$. This gives
+\begin{align*}
+ 0&=\partial_i L_j-\partial_j L_i+W_i\times L_j-W_j\times L_i-LC_{ij},\\
+ 0&=\partial_i P_j-\partial_j P_i-P\cdot C_{ij}.
+\end{align*}
+The first vector entry cancels. Keep entries two and three and the scalar equation in that order. Set $(r,s,t)=(h_1,h_2,q_1)$. The linear system for the remaining entries of $H$, in row order, has determinant $-8$. Solving gives
+\begin{equation}\label{eq:shearH}
+H=\begin{pmatrix}
+ r&s&2ac\\
+ t&-2ac&s-1\\
+ -a^2-ar+c^2+s-1&-as+(3a+r)/2&-2a^2c+(t-c)/2\\
+ -4ac-cr&-cs+(5c-t)/2&-2ac^2+(3a+r)/2
+\end{pmatrix}.
+\end{equation}
+In particular $t$ here denotes a frame rate.
+
+\subsection{The remaining three rates}
+Let $Y_i=\partial_i(r,s,t)\T$ be the columns of $Y$. On any function of $(a,c,r,s,t)$ the operator $\partial_i$ now means differentiation in the direction $(H_{3i},H_{4i},Y_i\T)\T$. Commute derivatives on $\log\kappa$, on the frame, and on $a,c$. For the frame take the first component of $\partial_iW_j-\partial_jW_i+W_i\times W_j-WC_{ij}$, with $W$ the matrix of the three columns. This gives
+\begin{equation}\label{eq:shearY}
+ \partial_i H_j-\partial_j H_i-HC_{ij}
+       +(0,(W_i\times W_j)_1,0,0)\T=0 .
+\end{equation}
+In the same pair order keep the first eight rows and row twelve of these twelve scalar equations. The determinant for the entries of $Y$ in row order is $-1/4$. Thus these rows specify $Y$ uniquely as a polynomial in the five variables. We need only necessary equations.
+
+For clarity the entries of the solution are given here. The first index selects the quantity $r,s,t$ and the second the scaled direction. A direct check of \eqref{eq:shearY} can use all twelve rows.
+\begin{align*}
+ Y_{11}&=-12a^2-8ar+6c^2-10ct-2r^2-3s+t^2+3,\\
+ Y_{12}&=18ac^2-2act-3as+3a-2rs+2r,\\
+ Y_{13}&=-8a^2c-4acr+2c^3+cs-2c+st,\\[2pt]
+ Y_{21}&=16ac^2-4as+3a-2rs+r,\\
+ Y_{22}&=-4a^2-ar-3ct-2s^2+3s-1,\\
+ Y_{23}&=-4acs+6ac-at+3cr,\\[2pt]
+ Y_{31}&=12ac-8at+10cr-3rt,\\
+ Y_{32}&=8a^2c+2acr-2c^3-cs+2c-2st+2t,\\
+ Y_{33}&=18ac^2-4act-3as+3a-rs .
+\end{align*}
+
+\subsection{The two incompatible alternatives}
+Finally each column residual $R_{ij}=\partial_iY_j-\partial_jY_i-Y C_{ij}$ must vanish. For example the first two brackets have columns $C_{12}=(s-1,-a-r,t-c)\T$ and $C_{13}=(2ac,c-t,-a-r)\T$. Apply the directional differentiation above to the columns of $Y$. Addition gives
+\[
+           (R_{12})_3+(R_{13})_1=12(3a+2r)(t-c).
+\]
+On an open set with $t=c$, differentiating the equality gives $0=\partial_1(t-c)=8c(a+r)$. Substitute $r=-a$. Then
+\[
+ 0=\partial_2(t-c)=2c(3a^2-c^2-s+1),\qquad
+ 0=(R_{12})_1=3(-3a^2-c^2-s+1),
+\]
+contradicting $ac\ne0$.
+
+If $t\ne c$ anywhere, work on a smaller ball there. The function $f=r+3a/2$ vanishes throughout that ball. First use
+\[
+ 0=\partial_2 f=-\tfrac32a\left(s-\tfrac34-12c^2+\tfrac43ct\right)
+\]
+to remove $s$. The following combinations cancel the terms in $c^3,c^2t,ct^2$ in the first row and $ct$ in the second.
+\begin{align*}
+ 0&=8c\,\partial_1 f+6\partial_3 f=9(t-c)-60a^2c,\\
+ 0&=8\partial_1 f+4(R_{12})_1=6-72a^2-264c^2-16t^2,\\
+ 0&=(R_{12})_3/a=144c^3-32c^2t+3c-6t .
+\end{align*}
+In particular $u=t/c=1+20a^2/3>1$ and $132c^2<3$. Yet the last row gives
+\[
+       112c^2>(144-32u)c^2=6u-3>3 .
+\]
+This contradiction rules out every point with $t\ne c$. The identity $t=c$ would now hold on the original ball, which we have already excluded. We may therefore separate spreading bundles from those of constant normal area in Section~\ref{sec:shearcenters}.

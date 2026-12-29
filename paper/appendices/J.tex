@@ -1,0 +1,49 @@
+\paperappendix{One similarity. Excluding a second motion at a mark}\label{app:J}
+\crumb{Appendix J. One similarity. Excluding a second motion at a mark}
+Giving the arrow, pressure, and twist at one particle leaves many choices nearby. In Theorem~\ref{thm:oneparticle} we need to use this freedom while retaining the prescribed comparison. An extra rotation about the marked line would be invisible if we checked only the velocity at that particle. We give the argument of \cite[98, pp.~10--12]{Comp} in the notation of the text.
+
+\subsection{Realizing the readings}
+Write $U=e^pN$, $V=U/|U|^2$, and $T=e^{2p}\tau$. The equations can be written
+\begin{equation}\label{eq:jcurl}
+              \curl U=T V,\qquad \divx V=0 .
+\end{equation}
+Indeed the part of $\curl U$ perpendicular to $N$ disappears by the bending equation and the second equation is the spreading equation. Conversely take $p=\log|U|$ and $N=U/|U|$. For a field carried by $K$, $\D_K U=cU+\omega\times U$. Along any curve $\Gamma$ with parameter $y$ we must therefore have
+\begin{equation}\label{eq:jsweep}
+ \frac{\dd}{\dd y}(K\cdot U)
+   =(\gamma+c) U\cdot\Gamma'+T V\cdot(\Gamma'\times K).
+\end{equation}
+This follows by differentiating the scalar product and using the antisymmetric part of $\D U$.
+
+\run{A transverse direction.} At a mark where $K$ and $N$ are independent, choose an analytic curve tangent to a unit vector $v$ in $E=K^\perp$ there. Turn $v$ until the unit normal $\nu$ to the swept surface satisfies $N\cdot\nu\ne0$ and $(N\cdot\nu)^2\ne1/2$. The squared normal component takes a nontrivial interval of values. Choose analytic $U$ along the curve with the required initial value, imposing \eqref{eq:jsweep} only at the mark with the desired $T$. This fixes one component of the derivative. Extend along the comparison by the factor $e^{ct}$ and rotation $Q_t$.
+
+The normal coefficient of the original three force equations is invertible by these two inequalities. The analytic Cauchy theorem gives an analytic solution. Uniqueness on overlapping patches gives the comparison since the initial surface and its data already have it. Equation \eqref{eq:jsweep} now recovers the specified twist since its coefficient is nonzero.
+
+\run{An aligned direction.} This time the swept surface is tangent to $N$ at the mark. Set $T$ constant at its prescribed value. This is consistent with the comparison precisely because $(2c-\gamma)T=0$. On the curve choose the two components of $U$ normal to the current $K$ analytically and integrate \eqref{eq:jsweep} for $K\cdot U$. Copy as above. The tangential condition on the curl then holds on the whole swept surface.
+
+Use the two curl equations determining the normal derivatives of the tangential components of $U$, together with $\divx V=0$. Since
+\[
+           \D_U V=|U|^{-2}(\unit-2N\ot N)
+\]
+as a derivative with respect to the argument $U$, the last coefficient after eliminating the first two is $|U|^{-2}(1-2(N\cdot\nu)^2)$, nonzero at the mark. Solve analytically. In signed distance coordinates the curl residual $W=\curl U-TV$ has only a normal component $w$ on the parallel surfaces. It has zero divergence since $T$ is constant. Hence $\partial_r(Jw)=0$, with $r$ signed distance and $J$ the positive area factor in surface coordinates. The initial equation \eqref{eq:jsweep} gives $w=0$ at $r=0$. This proves \eqref{eq:jcurl}. Uniqueness once more gives the comparison.
+
+\subsection{Removing a second generator}
+Put $B=\D U$ at the mark. We shall change first and third derivatives there. Regard
+$g=(\unit-2N\ot N)|_E$ as a quadratic form on $E$. Its diagonal in suitable orthonormal axes is $(1,\lambda)$, $-1\le\lambda\le1$.
+
+\run{Available changes.} For $j=1,3$ change $\D^j U$ by a fully symmetric tensor $S$ of order $j+1$ on $E$, extended by zero on $K$, with contraction against $g$ zero. The first slot is the output slot. Keep every lower derivative fixed. At highest order this change respects the carrying equation because it annihilates $K$. It preserves the curl by symmetry and the divergence by the contraction condition. In particular it preserves the twist at order one.
+
+To realize it change the $j$th curve derivative by $S(\,\cdot\,,v,\ldots,v)$. At alignment its component along $K$ is automatically the one required by \eqref{eq:jsweep} with lower derivatives unchanged. The swept data fix all other tangential entries. Differentiating the equations successively to determine entries with one, two, and then three normal slots gives uniqueness at each step by the same invertible coefficient. Thus the change in the full derivative is indeed $S$.
+
+\run{A motion fixing the mark.} Use the two independent first derivative changes to arrange $B\ne0$ and $B$ not commuting with the map $w\mapsto N\times w$. A symmetric matrix commuting with this map is scalar on $N^\perp$ and scalar on the axis. Requiring it to annihilate $K$ leaves at most one parameter.
+
+Subtract a multiple of $K$ from any second generator $Z$ so that its value $z$ at the mark belongs to $E$. Put $M=\D Z=\gamma_Z\unit+\Omega_Z$, where $\Omega_Z$ is skew, and $P=c_Z\unit+\Omega_Z$. Differentiating the carrying equation gives
+\[
+       Bz=PU,\qquad \D^2U(z,\cdot)+BM=PB .
+\]
+If $z=0$, then $c_Z=0$ and $\Omega_Z$ generates rotation about $N$. Taking the matrix inner product of the second equation with $B$ gives $\gamma_Z=0$ by skew symmetry. Noncommutation forces $\Omega_Z=0$. Consequently the norms of $M,P$ are bounded by a fixed multiple of $|z|$ on this finite dimensional linear solution space.
+
+\run{A motion moving the mark.} In the diagonal axes use the fourth derivative tensor of $x y^3-\lambda x^3y$ for $S$. The polynomial is killed by $\partial_x^2+\lambda\partial_y^2$ and its two first derivatives are independent even at $\lambda=0$. Thus contraction with $z$ is injective on $E$. Change $\D^3 U$ by $m S$. A further differentiation requires
+\[
+ \D^3U(z,h,w)=P\D^2U(h,w)-\D^2U(Mh,w)-\D^2U(h,Mw).
+\]
+The norm of the right side as a bilinear map is at most $C|z|$ independently of $m$. The left has norm at least $(C_1|m|-C_2)|z|$ with $C_1>0$. Choose $|m|$ large. Then $z=0$, and the residual generator vanishes. Neither this choice nor the earlier one requires $g$ invertible. In particular the argument includes the oblique angle $45^\circ$. The bound is uniform in the third derivative change because the two lower derivatives were fixed first. Higher analytic curve data are still free. The new data leave the specified particle readings intact while eliminating every independent comparison. This proves Theorem~\ref{thm:oneparticle}.

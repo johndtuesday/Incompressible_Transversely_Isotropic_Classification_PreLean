@@ -1,0 +1,85 @@
+\clearpage
+\crumb{The data on a disk}
+\subsection{Vertical directors on the disk}\label{sec:computed}
+On the disk $x^2+y^2<\pi^2$ in $z=0$ give an arrow and a number at every point. The arrow is the unit director $N_0$ with positive vertical component. The number is the potential $p_0$ for our pressure experiment. Use a common length unit. In the first specimen prescribe
+\begin{equation}\label{eq:normaldata}
+ \boxed{\qquad N_0=e_z,\qquad p_0=0.24(\cos x+\cos y).\qquad}
+\end{equation}
+Look down on the disk in \fg{markcuts}. Each ring with a dot points straight towards us. Color gives $p_0$. The center and the gold mark $M=(\pi/2,0,0)$ have identical arrows but values $0.48$ and $0.24$. To compute through a finite thickness we repeat the formulas of both examples periodically on the entire plane. The disk alone need not determine the distant field.
+
+\run{Two places to look.} On the upper right we see the computed arrows on a parallel cut. In the lower drawing we see the vertical plane through the initial diameter, with $x$ to the right. Reflection in $y=0$ preserves the data. By uniqueness the arrows on this section stay in it, so we see their full inclination. At height $1.6$, directly above $M$, the director is approximately $(-0.263,0,0.965)$. Follow the fiber through $M$ instead. It reaches $(1.292,0,1.6)$ with director $(-0.284,0,0.959)$, shown in gold on the upper cut.
+
+Keep every prescribed arrow and replace $p_0$ by a constant. The entire field is now vertical. The dotted line below is the fiber through $M$ for that choice. Section~\ref{sec:designcuts} will explain why changing just the colors can bend a fiber.
+
+\readmark{fig:markcuts}\lowplate[.92]{markcuts}{Above, the data and a computed cut. Below, unit directors in the plane through the dashed diameter and the gold fiber through $M$.}
+
+\clearpage
+\crumb{Directions on parallel sections}
+\subsection{Directors inclined to the disk}
+Write $N=(u,w)$, where $u=(N\cdot e_x,N\cdot e_y)$ is the horizontal part and $w=N\cdot e_z=\sqrt{1-|u|^2}$ is positive. With $\alpha=0.24$ prescribe on the same disk
+\begin{equation}\label{eq:cells}
+ \boxed{\qquad u_0=\alpha(\sin y,\sin x),\qquad
+          p_0=-\alpha^2\cos x\cos y .\qquad}
+\end{equation}
+On the positive $x$ radius the horizontal part points towards increasing $y$. On the positive $y$ radius it points towards increasing $x$. At the center it vanishes. Since $|u_0|\le\sqrt2\,\alpha$, even the largest inclination to the vertical is less than $20^\circ$.
+
+\run{Reading one column.} Start at the upper left of \fg{cellcuts}. Viewed from above, the centered arrows show $u_0$. The color gives $p_0$. Below, tilt the same disk towards us. Each arrow now starts at its sample and includes the component $w_0$. In both examples the spatial arrows have a common length within each view before projection. Short gray dashes indicate the vertical. In the next two columns both the direction and the pressure have been computed.
+
+\run{Reading across.} Mark $P_0=(\pi/8,0,0)$ in gold. Call the fiber through it $\Gamma$ and its crossing of the plane at height $z$ the particle $P_z$. The gold arrows follow $\Gamma$. The other samples use fixed horizontal positions, with some omitted for clarity. Compare the three fields before following the gold marks. Would we be justified in copying the left column through the thickness?
+
+At $P_0$ the direction is $(0,\alpha\sin(\pi/8),\sqrt{1-\alpha^2\sin^2(\pi/8)})$, approximately $(0,0.092,0.996)$. The tangent lies in the plane $x=\pi/8$. By $P_5$ the direction is $(0.128,0.152,0.980)$ to three decimals. The fiber has already left that plane.
+
+\readmark{fig:cellcuts}\lowplate[1]{cellcuts}{Three windows of radius $\pi$. Only the first column is prescribed. Above, the pressure and horizontal components seen from above. Below, the full unit vectors on each cut in a common oblique view. Each gold arrow is based at a different particle of $\Gamma$.}
+
+\clearpage
+\crumb{A fiber through the three windows}
+\subsection{The fiber and its crossings}
+Put the cuts of \fg{cellcuts} back in space. The three curves in \fg{cellpaths} start on the $x$ diameter at $-\pi/8$, $0$, and $\pi/8$. A half turn about the vertical axis preserves the data. By uniqueness the central fiber stays on that axis and the other two are related by the half turn. The directions of the gold arrows now appear as tangents to one curve.
+
+At the right look down on $\Gamma$ alone. The horizontal coordinates of $P_0,P_5,P_{10}$ are approximately
+\[
+        (0.393,0),\qquad (0.690,0.557),\qquad (1.732,1.650).
+\]
+The entire central fiber projects to $O$. The distance of the gold crossing from that fiber increases from $\pi/8$ to about $2.392$, a factor of $6.09$. This compares two fibers on different cuts of a single body. No particle has moved. All material stretches are one.
+
+\run{A tempting extension.} The three fields look so similar that we might try copying $u_0,w_0,p_0$ into every plane. Denote differentiation in $x,y$ by a subscript $h$. The horizontal equations would hold, since $\divx_h u_0=0$ and $(u_0\cdot\grad_h)u_0=\grad_h p_0$. But the vertical component of the elastic force would be
+\[
+             \divx_h(w_0u_0)=-\frac{\alpha^3}{w_0}
+                   \sin x\sin y\,(\cos x+\cos y),
+\]
+which is generally nonzero. Copying the potential would give zero vertical pressure gradient.
+
+The disk data select a unique local drawing. Suppose instead that we wanted to choose how sharply the gold curve bends or how the area of a small bundle changes along it. What would we put on the disk? We shall seek ways to prescribe such features directly.
+
+\readmark{fig:cellpaths}\lowplate[.94]{cellpaths}{From arrows to fibers. Left, three integral curves of the computed unit field with tangents at the cuts. Right, the projection of $\Gamma$ and the horizontal parts of its three marked directors, magnified by a common factor.}
+
+\clearpage
+\crumb{Numerical checks}
+\subsection{The spatial calculation and its checks}\label{sec:march}
+On a horizontal cut the total traction in our experiment is $wN-pe_z$. With horizontal part $q=wu$ and vertical component $r=w^2-p$, equilibrium becomes
+\begin{equation}\label{eq:advance}
+ \partial_z q=\grad_h p-\divx_h(u\ot u),\qquad
+ \partial_z r=-\divx_h q .
+\end{equation}
+The inequality $w>1/\sqrt2$ selects the plus sign in $w^2=(1+\sqrt{1-4|q|^2})/2$. Recover $u=q/w$ and $p=w^2-r$. A fiber with horizontal position $\mathbf y$ satisfies $\dd\mathbf y/\dd z=u(\mathbf y,z)/w(\mathbf y,z)$. Height is a spatial coordinate throughout.
+
+With $n$ points per period use centered fourth-order differences, classical fourth-order Runge--Kutta integration, and cubic interpolation of slopes in each direction. Use $n$ steps to $z=1.6$ or $5n$ to $z=10$.
+
+\run{A known drawing.} For $u_0=(0,0.36\sin x)$ and $p_0=0$ the extension independent of $z$ works. The direction depends only on $x$ and has no $x$ component. The exact fiber satisfies
+\begin{equation}\label{eq:straightcontrol}
+ x=x_0,\qquad y=y_0+z\,\frac{0.36\sin x_0}{\sqrt{1-0.36^2\sin^2 x_0}} .
+\end{equation}
+For the center and 32 marks on each of six concentric circles, the largest errors through $z=1.6$ were below $5.21\,10^{-5},3.55\,10^{-6},2.18\,10^{-7}$ for $n=32,64,128$. For comparison we also kept these directions and prescribed $p_0=0.16(1-\cos y)$.
+
+\run{Force and flux.} Table~\ref{tab:numeric} gives the root mean square length $R_n$ of $\divx(P_N-p\unit)$, differenced independently to second order over all grid points and interior heights. Halving the mesh spacing reduces it about fourfold. At $n=128$ the maximum residuals were below $0.00314,0.00347,0.00047$ in row order. The unit-length error was below $3\,10^{-16}$. Dotting \eqref{eq:Euclidean} with $N$ gives $\D_Np=\divx N$, hence $\divx(e^{-p}N)=0$. The period mean of $we^{-p}$ drifted by less than $1.3\,10^{-8}$ in relative terms.
+
+\readmark{tab:numeric}\begin{table}[!b]\recordfloat{tab:numeric}\centering\tabletext
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+Initial data & $R_{32}$ & $R_{64}$ & $R_{128}$ & $\Delta_{64,128}$ & Margin\\\midrule
+Vertical, \eqref{eq:normaldata} & $2.62\,10^{-3}$ & $7.07\,10^{-4}$ & $1.81\,10^{-4}$ & $6.82\,10^{-6}$ & $0.233$\\
+$u_0=(0,0.36\sin x)$, varying $p_0$ & $2.39\,10^{-3}$ & $7.95\,10^{-4}$ & $2.24\,10^{-4}$ & $3.95\,10^{-5}$ & $0.161$\\
+Two sine waves, \eqref{eq:cells} & $5.02\,10^{-4}$ & $1.50\,10^{-4}$ & $4.04\,10^{-5}$ & $6.61\,10^{-5}$ & $0.232$\\\bottomrule
+\end{tabular*}
+\caption{Numerical refinement. $\Delta_{64,128}$ is the maximum change at common heights for $17$ by $17$ uniformly spaced starting points on $[-\pi,\pi]^2$, retaining the actual crossings. The margin is the smallest sampled $w-1/\sqrt2$ at $n=128$.}\label{tab:numeric}\end{table}
+
+The separation factors for $\Gamma$ were $6.0907,6.0917,6.0918$. These checks give numerical evidence only. To control spacing and turning we need ways to measure them.

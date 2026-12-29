@@ -1,0 +1,33 @@
+\clearpage
+\crumb{Reading the geometry of a bundle}
+\subsection{A vanishing measurement}\label{sec:sixmeasures}
+Each panel in \fg{sixmeasures} gives one example of the requirement in bold. Cover the neighboring fibers and follow just the gold one. What can we still tell about the entries in Table~\ref{tab:asks}? We can decide whether this fiber bends. For every other measurement we have covered part of the evidence.
+
+In A and B the gold fiber is straight. In A draw parallels in each horizontal plane at angle $0.80+0.91z$ to the $x$ axis, in radians in the chosen units. The direction turns with height, yet a bundle maintains its normal area. In B imagine moving a short distance out along the radius. The gap to the next ray in the same plane grows. The gap to its copy directly above stays fixed. There is both spreading and shear. In C turn each radius through a right angle in its own plane. We have lost straightness and recovered constant normal area.
+
+Now uncover the neighbors in D and E. In the notation of \eqref{eq:lead} the rise per radian is $h=0.42r^2$ in D and $h=0.42$ in E. The gold helix at $r=1$ is the same. At the outer radius $1.32$ the two rises are about $0.732$ and $0.420$. The faster climb in D is just what removes twist. In E a single screw carries the whole bundle.
+
+Can we remove twist without winding around any prescribed axis? In F every fiber starts normal to the plane $z=0$. Use the potential of \eqref{eq:normaldata}. Section~\ref{sec:notwist} explains why the fibers continue to cut a succession of surfaces normally even as they bend.
+
+\readmark{fig:sixmeasures}
+\begin{figure}[!b]\recordfloat{fig:sixmeasures}\centering
+\includegraphics[width=.852\linewidth]{figures/sixmeasures.pdf}
+\caption{Representative layouts only. Compare A and B for zero bending and D and F for zero twist. The dot marks a particle on the gold fiber. Dashed axes locate the cylinders. F shows computed paths above and below the entry plane of \fg{markcuts}.}\label{fig:sixmeasures}\end{figure}
+
+\clearpage
+\crumb{Counting similarities of a bundle}
+\subsection{Counting independent similarities}\label{sec:sixcounts}
+How many independent comparisons preserve the pattern? Each panel gives one representative. A count alone need not determine the shape. In \fg{sixcounts} we count the independent generators of \eqref{eq:count}, including those that leave the mark fixed. The edges only limit the view.
+
+Parallel lines allow three translations, one rotation, and one dilation. Rays from a point allow three rotations and one dilation. In the spiral of \fg{sector} we may translate along the axis, rotate about it, and dilate about a point on it. For the helices below take $h=0.42[1+0.4(r-1)]$. The gold helix of \fg{sixmeasures} reappears. A dilation preserves inclination, so it no longer works here. Sections~\ref{sec:several}--\ref{sec:twolayers} establish the counts.
+
+\run{Removing the last translation.} Keep the potential on $z=0$ fixed. Change only the neighboring arrows. In the last two drawings put
+\begin{equation}\label{eq:gallerydata}
+ p_0=0.22\sin x,\qquad N_0=(d\sin y,d\sin y,\sqrt{1-2d^2\sin^2 y}).
+\end{equation}
+For $d=0$ each vertical slice at fixed $y$ is a translate of the next. For $d=0.16$ even this repetition is lost. Every arrow on $y=z=0$ is still vertical and the gold fiber still begins to bend towards positive $x$ at rate $0.22$. Can we tell from the entries alone that no screw or change of scale has taken the place of translation? We return to these two bundles in Section~\ref{sec:gallerytest}.
+
+\readmark{fig:sixcounts}
+\begin{figure}[!b]\recordfloat{fig:sixcounts}\centering
+\includegraphics[width=.81\linewidth]{figures/sixcounts.pdf}
+\caption{One layout per count. The straight fibers in panel A of \fg{sixmeasures} also have three similarities. The open circle excludes the source. The last two panels trace fibers numerically from the same sites, with the dot at the origin. Here and in panel F of \fg{sixmeasures} we use periodic data and the method of Section~\ref{sec:march} to $z=\pm1.28$.}\label{fig:sixcounts}\end{figure}

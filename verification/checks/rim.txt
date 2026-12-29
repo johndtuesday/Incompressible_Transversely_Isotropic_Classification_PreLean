@@ -1,0 +1,7 @@
+Order 5, scalar residual 1.9e-06, rim error 1.99e-16, angle range 27.51941 to 35.12504 degrees
+Order 8, scalar residual 1.91e-08, rim error 2.18e-16, angle range 27.51941 to 35.12504 degrees
+   maximum change of unit director 7.783e-08
+Order 11, scalar residual 1.78e-10, rim error 2.08e-16, angle range 27.51941 to 35.12504 degrees
+   maximum change of unit director 4.985e-10
+Cartesian force 1.03e-10, twist 1.74e-10
+Center angle 31.015767 degrees, scaled curvatures 0.123725, -0.123303

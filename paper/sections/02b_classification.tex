@@ -1,0 +1,298 @@
+\clearpage\part{Classification at a glance}\label{part:classification-overview}
+\crumb{Classification at a glance}
+Suppose the placement is given and the body is still unmarked. Which lines can we draw? A first restriction costs us no experiment with a fiber. Choose the same energy as we would for an isotropic material. Every admissible placement must pass that test, whatever we eventually draw.
+
+Section~\ref{sec:maps} gives the six possibilities for the placement. For a nonrigid member Section~\ref{sec:nonrigid-atlas} gives the reference layouts and describes their images. For a rigid member we can return all the particles to their original positions. Section~\ref{sec:rigid-atlas} gives the data that then specify every local layout. Table~\ref{tab:atlas} combines the two lists.
+
+\section{The local classification for isotropic materials}\label{sec:maps}\crumb{The six prescribed maps}
+Take $W(X,Y,s,j)=w(X,Y)$. We invoke the incompressible part of Theorem~10.1 and Table~11 of \cite{Evans} in the smooth local setting. Up to fixed Euclidean coordinates in the two bodies, Table~\ref{tab:families} gives exactly the placements universal for all such laws in the absence of body forces. The first six tests of Table~\ref{tab:20} already put a placement on this list.
+
+\par\lead{Coordinates.} Use the frames of Section~\ref{sec:coords}. Write $(X_1,X_2,Z)$ and $(x_1,x_2,z)$ in Cartesian coordinates. The symbols $R,r$ measure distance to an axis in the cylindrical rows and to a point in the spherical row. In the latter $\X=R\omega$ and $Q$ is orthogonal. The label $\F{i}$ means placement family $i$. It is distinct from the gradient $\mathbf{F}$. The constants are local to each row. We suppress additive origins in angle and height. Work with positive radii, nonzero denominators, local angular branches, and $R_*>0$. At a coordinate singularity require smooth Cartesian extension of the map and the line projector.
+
+\readmark{tab:families}\begin{table}[tb]\recordfloat{tab:families}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}p{.23\linewidth}L@{}}\toprule
+Family and geometry & Material-to-current map and volume condition\\\midrule
+$\F0$ Affine & $\x=\mathbf{F}\X+c$ with $\mathbf{F},c$ constant and $\det \mathbf{F}=1$.\\[2pt]
+$\F1$ Plane to cylinder & $r^2=2\alpha X_1+d,\ \theta=\beta X_2,\ z=Z/(\alpha\beta)+\gamma X_2$, $\alpha\beta\ne0$.\\[2pt]
+$\F2$ Cylinder to plane & $x_1=\alpha R^2/2,\ x_2=\beta\Theta,\ z=Z/(\alpha\beta)+\gamma\Theta$, $\alpha\beta\ne0$.\\[2pt]
+$\F3$ Cylinder to cylinder & $r^2=AR^2+C_0,\ \theta=k_0\Theta+\delta Z,\ z=a_0\Theta+b_0Z$, $A(k_0b_0-\delta a_0)=1$.\\[2pt]
+$\F4$ Sphere to sphere & $\x=rQ\omega$, $|\omega|=1$, $\varepsilon=\det Q$, $r^3=\varepsilon R^3+C_0$.\\[2pt]
+$\F5$ Logarithmic cylinder & $r=A_rR,\ \theta=M\Theta+K\log(R/R_*),\ z=EZ$, $A_r>0$, $A_r^2ME=1$.\\\bottomrule
+\end{tabularx}
+\caption{The six local isotropic placements \cite{Evans}. Fix the constants, including their signs, before choosing the preferred line.}\label{tab:families}
+\end{table}
+
+Follow the heavy curves in Figure~\ref{fig:case_atlas} from the reference body to the current body. Each is carried by the placement. At this point none has been declared a preferred fiber.
+\readmark{fig:case_atlas}\plate[.93]{case_atlas}{One specimen for each placement in Table~\ref{tab:families}. Follow the heavy curve, gold dot, and blue corner. The axial views below the last pair show the marked sector at fixed height. Figures~\ref{fig:atlas_F0}--\ref{fig:atlas_F5} use these same maps, patches, and marks. Their captions give the constants.}
+
+\par\lead{Signs.} Either sign of $\alpha$ or $\beta$ is possible. In $\F3$ a negative $A$ requires $C_0>0$. In $\F4$ the sign of the radial derivative compensates for $\det Q$. In this family $C_0=0$ gives only rigid motions. In $\F5$ the signs of $M$ and $E$ agree.
+
+\par\lead{Overlapping formulas.} In $\F3$ with $C_0=a_0=\delta=0$ we obtain $\F5$ with $A_r=\sqrt A$, $M=k_0$, $K=0$, $E=b_0$. In $\F5$ with $K=0$ and $M^2=1$ use the affine row. The choice $M=-1$ reverses angle and height together. A rigid member of any formula belongs to Section~\ref{sec:rigid-atlas}. Henceforth a family number refers to the actual map after these conventions.
+
+\FloatBarrier
+\section{The local classification for nonrigid deformations of transversely isotropic materials}\label{sec:nonrigid-atlas}\crumb{Nonrigid placements and their material layouts}
+\subsection{Uniform lines and three reference layouts}\label{sec:layouts}
+A \emph{uniform} layout has the same material line at every particle. For three frequently occurring nonuniform layouts, ask on what sets the inclination is constant. Figure~\ref{fig:freedom} illustrates the following possibilities.
+
+\par\lead{Plane profile $\mathrm P$.} Let $m$ be a fixed material unit vector and $U,V$ fixed orthonormal vectors perpendicular to $m$. Set
+\begin{equation}\label{Pcase}
+ N=\cos\eta(h)\,U+\sin\eta(h)\,V,\qquad h=m\cdot\X .
+\end{equation}
+All the fibers in a given plane are parallel straight lines. A smooth function of one variable selects the direction on successive planes.
+
+\par\lead{Shell profile $\mathrm R$.} On a cylinder draw straight lines on the unrolled sheet. The corresponding material director is
+\begin{equation}\label{Rcase}
+ N=\cos\eta(R)\,E_\Theta+\sin\eta(R)\,E_Z .
+\end{equation}
+The axial change in height in an angle increase of $2\pi$, or signed rise per positive turn, is $2\pi R\tan\eta(R)$ where finite. Circles and straight lines along the cylinder parallel to its axis are allowed. We can change the inclination from one cylinder to the next.
+
+\par\lead{Polar layout $\mathrm Q$.} In a horizontal section set
+\begin{equation}\label{Qcase}
+ N=\cos\zeta\,E_R+\sin\zeta\,E_\Theta,\qquad \zeta\text{ constant}.
+\end{equation}
+For $\cos\zeta\ne0$ the angle on a fiber is $\Theta_0+\tan\zeta\log(R/R_*)$. Thus radial lines and logarithmic spirals occur. The missing inclination gives circles. There is no variation of $\zeta$ with height. Throughout, adding $\pi$ to a director angle leaves the material layout unchanged.
+
+\readmark{fig:freedom}\plate{freedom}{Three reference layouts. On the left each row represents a different plane. In the middle each row is part of a different unrolled cylinder, with horizontal distance measured along its circumference. On the right the short strokes make one angle with the local radii. The gold curve is one fiber.}
+
+\subsection{The admissible layouts}
+A repeated stretch can leave a whole plane of directions indistinguishable by the material invariants. The term \emph{planar} in the table means a two-dimensional drawing repeated without change in the third direction. We call a line \emph{mixed} if it has nonzero components both in the repeated plane and along its normal. A smooth join is a change between descriptions for which the line projector stays smooth. Two entries below involve a differential equation. In one the plane is fixed. In the other it is the meridian plane through a cylinder axis and the particle. In the table a meridian field is independent of azimuth in its physical components. Its precise equation is given in Section~\ref{sec:f5}.
+
+\begin{theorem}[Nonrigid placements]\label{nonrigid}
+Fix a smooth orientation-preserving incompressible nonrigid placement and a smooth material line layout. A local balancing pressure exists for every law of Part~\ref{part:I} if and only if, in the coordinates of Section~\ref{sec:maps}, the placement and the layout occur together in Table~\ref{tab:fixed}, with the local conditions detailed below.
+\end{theorem}
+Read Table~\ref{tab:fixed} across, from material lines to their images. Rows for a special choice of stretches add options to those already available. The alternatives can overlap. In particular, a uniform direction is always available in an affine deformation. The final column leads to each necessity proof. Section~\ref{sec:pressure} constructs the pressures. The conditions for smooth joins are part of the list.
+
+\readmark{tab:fixed}\begin{table}[tb]\recordfloat{tab:fixed}\centering
+\def\AtlasRigidRows{}
+\AtlasTable
+\caption{Nonrigid placements and the material layouts they support. A circular projection may have any center in the repeated affine plane. The axial line is already in $\mathrm R$. Apply the overlap conventions of Section~\ref{sec:maps} first. The letters $\mathrm P,\mathrm R,\mathrm Q$ refer to \eqref{Pcase}--\eqref{Qcase}.}\label{tab:fixed}\end{table}
+
+\subsection{Family 0. The freedom of an affine strain}\label{sec:f0}
+Use corresponding reference and current principal axes. Each reference axis $E_i$ maps onto the current axis $e_i$. What is left of the restrictions if the deformation gradient is the same at every particle? With a uniform line, all four readings and all four tensors are constant. Every energy works with constant pressure. A nonuniform example is almost as simple. Place parallel lines on each plane perpendicular to a principal axis and change their angle from plane to plane. The stress changes, but on the normal to these planes it has only a normal component. The change of this one component can be balanced by pressure.
+
+\par\lead{Three distinct stretches.} In addition to uniform lines in arbitrary directions, take precisely the profiles $\mathrm P$ perpendicular to any one principal axis. In principal axes $U,V$ of the plane the two current components are $\lambda_U\cos\eta$ and $\lambda_V\sin\eta$. A uniform line need not lie in a principal plane.
+
+\par\lead{Two equal stretches.} Write the repeated stretch as $\lambda$ and the simple stretch as $\lambda^{-2}$. Call the simple direction $E_Z$ and the repeated plane horizontal. Write
+\[
+ N=w+f E_Z,\quad w\perp E_Z,\quad |w|^2+f^2=1,\qquad
+ a=\lambda w_{\rm cur}+\lambda^{-2}f e_z .
+\]
+Here $w_{\rm cur}$ has the components of $w$ in the corresponding current horizontal axes. Where both components are present, draw the horizontal projection along parallel lines or along concentric circles. In the first case the tilt varies only with horizontal distance across the lines. In the second it varies only with radius. The center is free. The simple direction singles out no preferred vertical axis through a particular particle.
+
+In Figures~\ref{fig:atlas_F0}--\ref{fig:atlas_F5} follow one patch from left to right. Find its blue corner and the gold particle again below. The lower views retain the same material grid and five fibers. Each pair uses a common scale and the arrows represent equal multiples of $N$ and $a$. In \fg{atlas_F0} unrolling both shells makes the change of slope a ratio of two stretches.
+
+\readmark{fig:atlas_F0}\plate[.96]{atlas_F0}{Family 0. A shell profile for two equal stretches. The horizontal scale factor is $1.22$ and the vertical one is $1/1.22^2$. Here $R=1.3$ and $\eta=0.63$ radians. The faint grid locates the neighboring layers.}
+
+\par\lead{The horizontal plane.} A purely horizontal line can turn with height while remaining constant in each horizontal plane. The other option repeats a planar drawing at all heights. With fixed horizontal axes, write $u=(\cos\psi,\sin\psi)$ and $v=(-\sin\psi,\cos\psi)$. Let $P$ denote a scalar potential in this plane. The planar condition and its two scalar components, combined by addition and subtraction, are
+\begin{equation}\label{eq:flatprojector}
+ \divx(u\ot u)=\grad P,\qquad
+ (u\pm v)\cdot\grad(P\mp\psi)=0 .
+\end{equation}
+The upper signs go together and the lower signs go together. The two scalar equations together are equivalent to the vector equation. Indeed the components of the force along $u,v$ are $v\cdot\grad\psi$ and $u\cdot\grad\psi$. All derivatives in \eqref{eq:flatprojector} are in the reference plane. A uniform dilation of that plane leaves the equation unchanged when the potential is carried with it.
+
+\par\lead{Smooth matching.} Near $w\ne0$, use $w=\sqrt{1-f^2}\,u$, with $u$ one of the horizontal fields just described and $f$ a smooth function of horizontal position alone. Enforce the parallel or circular rule wherever $f\ne0$. Near $w=0$ prescribe instead a smooth horizontal vector $w$ independent of height, with $|w|<1$, and take $f=\pm\sqrt{1-|w|^2}$ with a fixed sign. Enforce the same rule on $w\ne0$, using a signed amplitude. This permits a purely axial region. No angle for a zero horizontal vector is required.
+
+For example, place two disjoint disks in a horizontal plane. In either disk let $V$ be displacement from its center, let $L$ be its radius, and let $J$ turn horizontal vectors through a positive right angle. Set
+\[
+ w=\frac{JV}{2L}\exp\!\left(-\frac{1}{1-|V|^2/L^2}\right)
+ \quad (|V|<L),\qquad w=0\quad\text{outside both disks}.
+\]
+With the positive choice of $f$, all derivatives match at the rims. Each disk has its own center. Requiring a single common center would lose this layout.
+
+\subsection{Families 1 and 2. Bending and opening}\label{sec:f12}
+In Family 1 a reference plane $X_1=\text{constant}$ becomes a cylinder. The material line can be normal to the planes or tangent to them. In the tangent case use $\mathrm P$ with $U=E_2$, $V=E_Z$. Following one marked particle gives
+\[
+   a=\beta r\cos\eta\,e_\theta+
+       \left(\gamma\cos\eta+\frac{\sin\eta}{\alpha\beta}\right)e_z .
+\]
+Thus a straight fiber generally becomes a helix. A normal fiber becomes a radial line. Follow the lower edge in \fg{atlas_F1}. Even that edge rises as it wraps around the cylinder.
+
+\readmark{fig:atlas_F1}\plate[.94]{atlas_F1}{Family 1. A plane with parallel fibers bends into a cylinder. Here $r^2=2X_1+2.1$, $\theta=X_2+0.15$, and $z=Z+0.18X_2$. On $X_1=0$ the inclination from $E_2$ is $0.51$ radians. Compare the lower edges after unrolling.}
+
+In Family 2 one can start with a radial line or a shell profile $\mathrm R$. A shell opens into a plane. On that plane the tangent choice gives
+\[
+ a=\frac{\beta}{R}\cos\eta\,e_2+
+       \left(\frac{\gamma}{R}\cos\eta+\frac{\sin\eta}{\alpha\beta}\right)e_z .
+\]
+To read \fg{atlas_F2}, follow a horizontal row of the left grid. After opening the shell the height change along that row is a quarter of its change in angle. The fiber slope also increases. The factor $1/R$ in each angular contribution converts a unit material step into an angle increment. In particular a constant material inclination need not give one common current slope on all the planes.
+\readmark{fig:atlas_F2}\plate[.94]{atlas_F2}{Family 2. A helix opens into a straight line. Here $x_1=R^2/2$, $x_2=\Theta$, and $z=Z+0.25\Theta$. On $R=1.3$ take $\eta=0.57$ radians. The whole rectangle maps to a parallelogram.}
+
+\subsection{Family 3. Two cylindrical grids}\label{sec:f3}
+The alternatives are the radial line and $\mathrm R$. To compare the latter with the current drawing, cut and unroll the two cylinders through the particle. In physical circumferential and axial distances the map between their tangent planes is
+\begin{equation}\label{eq:twoGrids}
+ \begin{pmatrix}a_\theta\\a_z\end{pmatrix}=
+ \begin{pmatrix} k_0r/R & \delta r\\ a_0/R & b_0\end{pmatrix}
+ \begin{pmatrix}\cos\eta\\\sin\eta\end{pmatrix}.
+\end{equation}
+The two columns show why following a grid line and measuring an inclination in an orthonormal frame are different operations. An axial material fiber alone can trace a current helix.
+
+Compare the two lower grids of \fg{atlas_F3}. The vertical material step acquires a circumferential component proportional to its cylinder radius.
+
+\readmark{fig:atlas_F3}\plate[.94]{atlas_F3}{Family 3. The radius stays fixed at $1.3$ on the marked shell, $\theta=\Theta+0.52Z$, and $z=Z$. An axial material line is carried into a helix. The arrows on the unrolled sheets have components $(0,1)$ and $(0.52r,1)$.}
+
+\par\lead{The axis.} At a cylindrical axis the angle coordinate is lost. In this family the placement nevertheless extends smoothly in Cartesian coordinates for $C_0=a_0=0$, $A>0$, $k_0=\pm1$, $\delta\ne0$. With $U=(X_1,X_2)$ and $J$ as above, choose the lift with positive axial component. Only the shell choice continues across the axis, in the form
+\begin{equation}\label{eq:axis}
+ N=\left(\phi(|U|^2)JU,\sqrt{1-|U|^2\phi(|U|^2)^2}\right)
+\end{equation}
+with $\phi$ smooth up to zero from the right. In particular an axially directed line at the center allows a whole profile off the axis.
+
+\subsection{Family 4. The spherical radial line}\label{sec:f4}
+The allowed line at a particle is the one pointing towards the center. Only a patch of a shell is needed. For $N=\omega$ its image is
+\[
+                 a=\frac{\varepsilon R^2}{r^2}\,Q\omega .
+\]
+For $\varepsilon=-1$ the outward reference tangent points inward after placement. The line is radial in both cases. In \fg{atlas_F4} compare the spacing of the arcs with their length. The radial stretch and the two equal tangent stretches depend on radius alone. A stress diagonal in these axes with equal tangent entries has a radial force and hence a local pressure.
+
+\readmark{fig:atlas_F4}\plate[.99]{atlas_F4}{Family 4. The marked radius through a patch of a sphere. Here $Q=\unit$, $r^3=R^3+1.25$. Spacing increases along the sphere and decreases along the radius. Below, a true section at azimuth $0.06$ radians.}
+
+Why can we not simply replace the circular cylinders of Family 3 by spheres and draw on them as well? A tangent drawing would have to be parallel on the sphere. Even a small spherical patch forbids it. The obstruction is local and does not depend on covering a whole sphere.
+
+\subsection{Family 5. A polar layout and the exceptional stretches}\label{sec:f5}
+For $\F5$ every polar layout $\mathrm Q$ works, as does the axial line. The horizontal image of \eqref{Qcase} is
+\begin{equation}\label{eq:polarimage}
+ a=A_r\big[\cos\zeta\,e_r+(K\cos\zeta+M\sin\zeta)e_\theta\big].
+\end{equation}
+A radial fiber becomes a logarithmic spiral if $K\ne0$. Conversely a reference spiral with $\tan\zeta=-K/M$ becomes radial. There is no nonaffine extension at $R=0$. For $K\ne0$ even the image of a radial step turns indefinitely as the step shrinks to the origin. For $K=0$ the derivative at the origin would have to multiply every horizontal length by $A_r$ and angles by $M$, forcing $M=\pm1$.
+
+The second placement of the marked sector in Part~\ref{part:I} is a member of this family.
+
+The axial views in \fg{atlas_F5} make the effect of the logarithm visible. Two particles on the same radial fiber undergo different turns, even though each keeps its radius.
+
+\readmark{fig:atlas_F5}\plate[.94]{atlas_F5}{Family 5. A radial material fiber becomes a logarithmic spiral. Here $r=R$, $\theta=1.16\Theta+0.85\log(R/1.3)$, and $z=Z/1.16$. Below, the gold dots correspond. The dark points locate the axis.}
+
+\par\lead{Zero logarithmic shear.} The constant $K$ measures how much the placement turns one layer relative to another per unit change of $\log R$. When $K=0$, add all the shell profiles $\mathrm R$. The two tangent stretches are then $A_r|M|$ circumferentially and $|E|$ axially. When $E^2=A_r^2\ne A_r^2 M^2$ the repeated plane contains the radius and axis. There is a further choice. Draw in a current meridian half-plane and rotate the drawing about the axis. Write
+\[
+ k=\cos\psi(r,z)e_r+\sin\psi(r,z)e_z,\qquad
+ m=-\sin\psi\,e_r+\cos\psi\,e_z .
+\]
+Let $P$ be a potential in the current meridian, with $\grad P=P_r e_r+P_z e_z$. Take all solutions of
+\begin{equation}\label{eq:meridian}
+ (k\pm m)\cdot\grad(P\mp\psi)=\frac{\cos\psi}{r},
+ \qquad N=\frac{\mathbf{F}^{-1}k}{|\mathbf{F}^{-1}k|}.
+\end{equation}
+Indeed, the divergence of $k$ acquires the additional term $\cos\psi/r$ from the turning basis. The force of $k\ot k$ therefore has components $m\cdot\grad\psi+\cos\psi/r$ and $k\cdot\grad\psi$ along $k,m$. Equating these to the components of $\grad P$ gives the two signs in \eqref{eq:meridian}. The reference line is obtained by pulling the current direction back, including the sign of the axial factor $E$.
+
+\par\lead{Data on a curve.} In \eqref{eq:flatprojector} and \eqref{eq:meridian} prescribe smooth values of $\psi,P$ on a short smooth curve. The curve must be transverse to both displayed directions, meaning that its tangent is parallel to neither. A field restricted to the curve is called its \emph{trace} there. In this sense we have two scalar traces, with the usual additive freedom in $P$. The unknowns $P-\psi,P+\psi$ have a diagonal system. In local coordinates along and across the curve, divide each equation by the nonzero transverse coefficient of its own derivative. The transverse matrix becomes the identity and the other matrix is real diagonal. The smooth existence and uniqueness theorem used in the proof of Section~\ref{sec:disk} thus applies with one variable along the curve. In this way even the entries that contain equations have data on a set of lower dimension.
+
+
+\FloatBarrier
+\section{The local classification for rigid deformations of transversely isotropic materials}\label{sec:rigid-atlas}\crumb{Rigid placements and their material layouts}
+\subsection{The material line under a rigid motion}
+Return to the third experiment. The body can be left where it is or moved as a whole. Does that choice change the admissible drawings? Let $\x=Q\X+c$ with $Q$ proper orthogonal. Then $a=QN$, $B=\unit$, and the readings are $(3,3,1,1)$. In \eqref{eq:stress} the first two terms are constant multiples of the identity and $H=2D$. Moreover,
+\[
+ \divx_{\x}\big(Q(N\ot N)Q\T\big)=Q\divx_{\X}(N\ot N),
+ \qquad \grad_{\x}\big(p\circ\chi^{-1}\big)=Q\grad_{\X}p .
+\]
+Thus we may undo the rigid motion. In the rest of this section all derivatives without a configuration label are in the single Euclidean space left after this identification.
+
+There is a useful choice of law here. In the chosen unit of stress let $W=s/2$. The elastic stress after removal of the motion is then exactly $N\ot N$. Denote the pressure in this experiment by $p$. One measurement of its gradient suffices to find the pressure gradient for every law.
+
+\begin{proposition}[Rigid reduction]\label{prop:one}
+A layout is universal for a rigid placement precisely when a scalar $p$ exists with
+\begin{equation}\label{eq:rigid}
+             |N|=1,\qquad \divx(N\ot N)=\grad p .
+\end{equation}
+For a given law the physical pressure is
+\begin{equation}\label{eq:lawpressure}
+ \pi_W(\chi(\X))=2\left.(W_s+2W_j)\right|_{(3,3,1,1)}p(\X)+c_W .
+\end{equation}
+\end{proposition}
+\begin{proof}
+The experiment with $W=s/2$ gives necessity. Substitution of \eqref{eq:lawpressure} into \eqref{eq:balance} gives the converse.
+\end{proof}
+
+The pressure can vary even when no lengths have changed. For example, in a sector draw $N=E_\Theta$. By \eqref{eq:dyad}, $\divx(N\ot N)=-E_R/R$. Thus $p=-\log(R/R_*)$. Draw $N=E_R$ instead. The fibers are straight, but their spreading produces $E_R/R$. The pressure changes sign.
+
+\par\lead{The original spiral.} For the more general drawing \eqref{Qcase} the radial and angular force components are $\cos(2\zeta)/R$ and $\sin(2\zeta)/R$. Hence
+\begin{equation}\label{eq:polarpressure}
+  p=\cos(2\zeta)\log(R/R_*)+\sin(2\zeta)\Theta .
+\end{equation}
+For the gold curve $\zeta=\pi/4$ the force is entirely circumferential. The potential is just the angle. The line fails for the wider hole, works for the turned layers, and works when the sector is left where it was. Extending the last pressure around an entire tube would introduce a separate circulation condition.
+
+\readmark{fig:rigid_three}\plate{rigid_three}{Three drawings on the same unmoved sector. Each gold curve is a fiber. The arrows show the force $\divx(N\ot N)$, with a common scale. In the middle drawing the pressure is constant on a radius and changes along a circle.}
+
+\subsection{The data on a disk}\label{sec:disk}
+Take the disk of Figure~\ref{fig:ballsection} through the marked particle. Imagine marking each crossing with an arrow and a number. The unit arrow $N_0$ points along the fiber as it crosses the disk. The number $p_0$ gives the value of the potential there. These are the traces of $N$ and $p$. Recovering the fields near the disk from these traces is the \emph{Cauchy problem}.
+
+Choose the normal $\nu$ towards one side. Use the cone of arrows making an angle less than $45^\circ$ with $\nu$. A line meeting this cone has precisely one unit lift in it. We call a disk with all its chosen arrows in this cone a \emph{positive disk}. The condition involves the directions as well as the cut.
+
+In \fg{disk} only the arrows strictly between the two limiting rays in a normal section are eligible. The numbers attached to the crossings are free even when all arrows coincide.
+
+\readmark{fig:disk}
+\begin{theorem}[Local disk data]\label{thm:disk}
+On an open disk with unit normal $\nu$ prescribe a smooth unit lift $N_0$ and a smooth scalar $p_0$ satisfying
+\begin{equation}\label{eq:positive}
+                        N_0\cdot\nu>1/\sqrt2 .
+\end{equation}
+Near each point of the disk there is a smooth solution of \eqref{eq:rigid} on both sides of the disk and across it with the given traces. Any two solutions with these traces agree on a possibly smaller neighborhood of that point. Two choices of $p_0$ differing by one additive constant on a connected patch give the same layout. Every smooth admissible local rigid layout arises this way on a suitably chosen disk.
+\end{theorem}
+
+\plate[.92]{disk}{Local data for a rigid placement. Left, each crossing supplies a line and a value of the potential. Right, a section of the cone about $\nu$. The tangent plane of the disk is horizontal. The two dotted oblique rays mark equality in \eqref{eq:positive}. Distance from the disk is a spatial coordinate.}
+
+\begin{proof}
+Using $|N|=1$, resolve \eqref{eq:dyad} along and perpendicular to $N$. The equations become
+\[
+   \D_N p-\divx N=0,\qquad
+   \D_N N-(\unit-N\ot N)\grad p=0 .
+\]
+The tip of $N$ lies on a unit sphere. Use two local coordinates $q=(q_1,q_2)$ for that tip and let $L=\partial N/\partial q$. Its two columns span the plane perpendicular to $N$. Multiply the vector equation by $L\T$. This loses no equation because both terms are tangent to the unit sphere. For the unknowns $(p,q_1,q_2)$ collect the three coefficient matrices of the Cartesian derivatives. Their linear combination with coefficients $\xi_1,\xi_2,\xi_3$ for a vector $\xi$ is
+\[
+ A(\xi)=
+ \begin{pmatrix}
+  N\cdot\xi&-\xi\T L\\
+  -L\T\xi&(N\cdot\xi)L\T L
+ \end{pmatrix}.
+\]
+In particular $A(\nu)$ multiplies the derivative across the disk. The matrices are symmetric. In orthonormal tangent components the associated quadratic form has eigenvalues $c,c\pm\sqrt{1-c^2}$ for $\xi=\nu$, $c=N\cdot\nu$. Thus \eqref{eq:positive} makes the normal matrix positive definite. In the original coordinates its determinant is $\det(L\T L)c(2c^2-1)$. A disk with $0<c<1/\sqrt2$ is noncharacteristic, meaning that this determinant is nonzero, but the matrix is indefinite. Only the positive case lets us directly use the following smooth theorem with arbitrary traces.
+
+\par\lead{Smooth existence.} A first-order system linear in the derivatives, with coefficients depending on the unknowns, is called quasilinear. Symmetric coefficient matrices and a positive definite matrix in the chosen evolution direction make it symmetric hyperbolic. We use the local Cauchy theorem for a quasilinear symmetric hyperbolic system with smooth coefficients and positive definite coefficient of the evolution derivative \cite[\S\S5.1--5.2, Proposition~5.2.A]{Taylor}. In the present application the evolution variable is signed distance to the disk. Shrink the disk so that its data take values in a small convex coordinate ball with a uniform positive lower bound. Cut off the data to their central value outside a smaller disk and extend periodically on a two-dimensional torus. The coefficient matrices may be extended outside this ball by a smooth cutoff to their central matrices, preserving symmetry and positivity on the transition region. Use the theorem first at Sobolev order four, above $2/2+1$. The higher order estimate \cite[(5.2.9)]{Taylor} propagates smoothness on a common smaller interval. By continuity the solution stays in the original coefficient region locally. Reversing the tangential matrices solves in the opposite direction with the same positive normal matrix. The equation determines successive normal derivatives at the disk, so the two smooth solutions agree to every order there.
+
+\par\lead{Localization and uniqueness.} The difference $v$ of two solutions solves a linear system with the principal matrices of the first and bounded lower order coefficients from their smooth difference quotients. Choose a speed $b$ so that $bA(\nu)\pm A(\omega)$ is positive for every unit tangential $\omega$ on a compact smaller neighborhood. Integrate $v\T A(\nu)v$ over disks whose radii decrease at rate $b$ with distance from the data. Integration by parts gives boundary contribution $-v\T(bA(\nu)+A(\omega))v$ for outward conormal $\omega$ on the positive side. Interior terms are bounded by a constant times the energy. Zero initial difference gives zero energy on the shrinking disks. The reversed system gives the same conclusion on the other side. This also removes the choice of extension.
+
+Two potentials for the same line differ by a constant by \eqref{eq:rigid}. Conversely a constant shift has no effect on the equations. For any given solution choose $\nu=N$ at the marked particle and shrink the disk. The line fixes the sign of the chosen lift by \eqref{eq:positive}, which now holds on the disk.
+\end{proof}
+
+The disk therefore carries two scalar functions for the direction and one for the potential, the latter up to a constant. These data tell us how to specify all the solutions. To trace an individual fiber away from the disk we generally still have to find the field. For the three drawings of Figure~\ref{fig:rigid_three} the paths were available from the outset.
+
+\subsection{The complete classification}
+\begin{theorem}[Local classification]\label{thm:atlas}
+For the laws of Part~\ref{part:I}, a smooth local placement and material line layout form a universal pair exactly in the cases of Table~\ref{tab:atlas}. In the rigid row choose a disk and the traces of Theorem~\ref{thm:disk}. Rotating and translating the resulting layout gives the current drawing. In all rows identify opposite lifts and allow a separate pressure for each energy.
+\end{theorem}
+The isotropic placement theorem confines the map to Table~\ref{tab:families}. Theorem~\ref{nonrigid} supplies the nonrigid rows. The rigid row follows from Proposition~\ref{prop:one} and Theorem~\ref{thm:disk} without any nonrigid assertion.
+
+\run{The use of the table.} Consider a cylinder with a marked helix. Before choosing the row for a cylindrical placement, check the actual map. A uniform axial stretch with equal lateral stretches is affine. A twist of successive cross sections uses a different row. A rotation of the entire specimen takes us to the last row. The same outline and the same fiber on the outside can accompany three different design problems.
+
+In each nonrigid row the left drawing belongs to the material. To compare it with a specified direction in the current specimen, carry a tangent by $\mathbf{F}$ and then take its line. If instead the current line is given first, pull a representative back by $\mathbf{F}^{-1}$ and normalize in the reference body. This distinction matters even in the affine example of \fg{atlas_F0}.
+
+\run{A helix made axial.} Reverse the design question suggested by \fg{atlas_F3}. We have already made a specimen with helical fibers. Can we prescribe a torsion that carries them all into axial lines? Let $h\ne0$ be the rise per radian in the reference body. On a cylindrical patch take
+\[
+ N=\frac{R E_\Theta+h E_Z}{\sqrt{R^2+h^2}},\qquad
+             r=R,\quad\theta=\Theta+\delta Z,\quad z=Z .
+\]
+This is the shell choice in Family 3 for every $\delta\ne0$. The two columns of the tangent map now give
+\[
+ a=\frac{R(1+\delta h)e_\theta+h e_z}{\sqrt{R^2+h^2}} .
+\]
+One choice $\delta=-1/h$ straightens the fibers at every radius. The image of a unit step still has length $|h|/\sqrt{R^2+h^2}$, which varies between cylinders. If the original rise varies with radius the same calculation tells us precisely why a single torsion cannot do this.
+
+We can also see the cancellation in the force for $W=s$. The elastic stress is $2a\ot a$. By \eqref{eq:cylforce} a balancing pressure is
+\[
+ \pi_s=-(1+\delta h)^2\log\!\left(\frac{r^2+h^2}{r_*^2+h^2}\right)+c_s .
+\]
+The pressure for this law becomes constant at the straightening torsion. The other laws retain their own pressures.
+
+\newpage
+\readmark{tab:atlas}\begin{table}[!b]\recordfloat{tab:atlas}\centering
+\def\AtlasRigidRows{\midrule
+Rigid & Disk data & Two direction coordinates and a potential modulo constants on a disk satisfying \eqref{eq:positive}. & The solution of \eqref{eq:rigid} carried by a single rigid motion. & \S\ref{sec:disk}\\}
+\AtlasTable
+\caption{The complete local classification. Each nonrigid row has the same meaning as in Table~\ref{tab:fixed}. The rigid row parametrizes all local layouts. The disk normal and the sign of the lift are linked.}\label{tab:atlas}\end{table}
+
+\section{Structure of the classification proof}\label{sec:routes}\crumb{The two proofs}
+Table~\ref{tab:atlas} brings the three experiments of the introduction into one list. Each uses exactly the same reference sector. What changes is the geometric information available from the placement. The wider hole distinguishes the cylinders by their stretches. Turning the layers preserves the stretches from layer to layer while rotating the axes. Leaving the sector in place removes even the distinction between axes.
+
+\par\lead{Nonrigid deformations.} In Families 1--4 the strain readings supply surfaces. The tangential force helps select the lines. In Families 0 and 5 a reading on the material line may supply the missing surfaces. When all readings are constant, we must still decide how a line can turn within a repeated principal plane.
+
+\par\lead{Rigid deformations.} Which properties can we prescribe without solving the disk problem first? Compare the radial and circular fibers in Figure~\ref{fig:rigid_three}. By \eqref{eq:dyad} the two drawings remove different components of the same pressure gradient. This distinction will guide the design questions of Part~\ref{part:line}.
+
+We begin with the nonrigid rows. Why do normals and tangents recur in so many placements?\par

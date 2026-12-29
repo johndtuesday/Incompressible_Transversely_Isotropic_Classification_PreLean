@@ -1,0 +1,3 @@
+normal max changes 5.010e-05 3.531e-06, min sampled margin 0.23542
+one max changes 1.684e-05 1.221e-06, min sampled margin 0.27027
+zero max changes 8.308e-05 5.623e-06, min sampled margin 0.22135

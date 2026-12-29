@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+\foreach \k/\titletext/\oz/\lbl in {0/Rotation/0/1,1/Screw/0.5/2}{
+\begin{scope}[shift={({7.9*\k},0)},x=2.28cm,y=2.28cm]
+\node[font=\small\bfseries,text=faceblue] at (.54,1.035) {\titletext};
+\fill[wash!64] (-.62,-.4) rectangle (1.75,.86);
+\begin{scope}
+\clip (-.62,-.4) rectangle (1.75,.86);
+\foreach \j in {-2,-1,1,2}{
+\draw[firstline,line width=.72pt] (-.62,{-.31+.5*\j}) -- (1.75,{.875+.5*\j});
+}
+\draw[patchgold!88!orange,line width=2.6pt] (-.62,-.31) -- (1.75,.875);
+\end{scope}
+\draw[navy!50,thin] (-.62,-.4) rectangle (1.75,.86);
+\draw[navy!65,densely dotted] (1,-.4)--(1,.86);
+\draw[navy!65,densely dotted] (0,-.4)--(0,.86);
+\draw[navy,->,line width=1.18pt,dash pattern=on 4pt off 2.4pt] (0,0)--(1,\oz);
+\fill[navy] (0,0) circle[radius=1.7pt];
+\filldraw[fill=white,draw=navy,thick] (1,\oz) circle[radius=1.6pt];
+\node[below,text=navy] at (0,-.4) {$0$};
+\node[below,text=navy] at (1,-.4) {$1$};
+\node[below,text=navy] at (1.6,-.4) {$\xi$};
+\node[text=navy,fill=wash,inner sep=1pt,right] at (1.04,{\oz-.135}) {\ifnum\k=1 $z=\tfrac12$\else $z=0$\fi};
+\node[text=navy,fill=wash,inner sep=1pt] at (.27,{.34+.5*\oz}) {$K_{\lbl}$};
+\end{scope}}
+\end{tikzpicture}

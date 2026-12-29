@@ -1,0 +1,34 @@
+\FloatBarrier
+\paperappendix{Family 5. Adding a circumferential component}\label{app:C}\crumb{Appendix C. Family 5. Adding a circumferential component}
+A meridian drawing can fan out from a point, as in \fg{meridian5}. Can we retain the fan and add a fixed nonzero component around the axis? The cross term in the stress supplies a second force balance. Work in a meridian with $k=H_1 e_r+G_1 e_z$, $m=-G_1 e_r+H_1 e_z$, where $H_1=\cos\psi$, $G_1=\sin\psi$. Let $\mathcal X=r\D_k$, $\mathcal Y=r\D_m$, and put $\beta=\mathcal X\psi$, $\gamma=\mathcal Y\psi$. The constant $L$ from the mixed stress and the pure meridian force equation give
+\[
+    \gamma=L-2H_1,\qquad \mathcal X p=L-H_1,\qquad\mathcal Y p=\beta .
+\]
+In the flat $(r,z)$ plane $[k,m]=-(\D_k\psi)k-(\D_m\psi)m$. Differentiating the factors of $r$ as well gives
+\[
+       [\mathcal X,\mathcal Y]=(G_1-\beta)\mathcal X+(H_1-\gamma)\mathcal Y .
+\]
+Applied to $p$ this gives
+\[
+ \mathcal X\beta=G_1\gamma+(G_1-\beta)(L-H_1)+(H_1-\gamma)\beta .
+\]
+In particular the derivative of the scale factor contributes $H_1\beta$. Applied to $\psi$ the same bracket, using $\mathcal X\gamma=2G_1\beta$, supplies the second of the equations
+\begin{align*}
+ \mathcal X\beta&=(2L-3H_1)(G_1-\beta)+H_1\beta,\\
+ \mathcal Y\beta&=\beta^2+G_1\beta-(3H_1-L)(L-2H_1).
+\end{align*}
+Put $u=\beta-3G_1$ and $D_0=L^2-6LH_1+8$. Apply the bracket once more, now to $\beta$. Substitution of the last two rows and $H_1^2+G_1^2=1$ gives
+\[
+ 0=\mathcal X(\mathcal Y\beta)-\mathcal Y(\mathcal X\beta)
+   -(G_1-\beta)\mathcal X\beta-(H_1-\gamma)\mathcal Y\beta
+   =3\gamma(D_0-u^2).
+\]
+If the angle varies we can shrink to an open set where $H_1$ varies regularly and $\gamma\ne0$, since $\gamma=0$ on an open set fixes $H_1$ there. Hence $u^2=D_0$. Also $\mathcal X u=(H_1-2L)u-4LG_1$. Differentiating the square by $\mathcal X$ gives
+\[
+       (H_1-2L)D_0-9L(1-H_1^2)=7LG_1 u .
+\]
+Square once and use the same two constraints. The polynomial
+\[
+   \big((H_1-2L)D_0-9L(1-H_1^2)\big)^2-49L^2(1-H_1^2)D_0
+\]
+would vanish on an interval. Its $H_1^2$ coefficient is $206L^4+450L^2+64>0$. Thus the angle is constant. In \eqref{eq:merForce} the axial force $H_1G_1/r$ then has to be constant, so $H_1G_1=0$. Both endpoints satisfy the pure and mixed equations. Thus the added component leaves only the horizontal polar line or a tangent to a cylinder, as asserted in Section~\ref{sec:fam5}.

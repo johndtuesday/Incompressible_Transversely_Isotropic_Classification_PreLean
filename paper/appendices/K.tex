@@ -1,0 +1,234 @@
+\paperappendix{One similarity. Recovering and continuing fibers}\label{app:K}
+\crumb{Appendix K. One similarity. Recovering and continuing fibers}
+In Section~\ref{sec:neighborone} we recovered a single spatial arc from its inclination and turn. The first question here is whether the reconstructed arcs fit together to give a field in the body. The same calculation explains why holding an oblique inclination fixed throughout a neighborhood forces another comparison in Theorem~\ref{thm:obliqueconstant}. The final two estimates return to the circle and the neighboring fibers of Section~\ref{sec:neighborone}. For the frame calculation we follow \cite[133, pp.~4--8 and 142, pp.~8--9]{Comp}.
+
+\subsection{Three directions in space}
+Use $k,e,f,L,X,Y,s,\mu,n,A$ from Section~\ref{sec:onelevel}. Work where $0<\theta<\pi/2$. In this appendix $x,y,z$ are the components of $\omega$ along $k,e,f$. They are readings on the moving frame. Write $G=\gamma$, $B=f\cdot\D_Ye$. Since $\D K=G\unit+\Omega$ with $\Omega w=\omega\times w$, we have $X\log L=-z$, $Y\log L=y$. Differentiating the orthonormal frame gives
+\[
+\begin{array}{c|ccc}
+ & k & e & f\\\hline
+ \D_X & G e+x f&-G k+A f&-x k-A e\\
+ \D_Y &-x e+G f& x k+B f&-G k-B e .
+\end{array}
+\]
+Along $K$ the derivative of each vector is its rotation by $\Omega$. Thus $K$ commutes with both $X$ and $Y$, and
+\begin{equation}\label{eq:akk}
+                 [X,Y]=-2xK-(A+y)X-(B+z)Y .
+\end{equation}
+In particular, to differentiate the rotation readings, take scalar products in the displayed frame table with $\omega$.
+\begin{equation}\label{eq:kinrot}
+\begin{array}{c|ccc}
+     &x&y&z\\\hline
+ X &Gy+xz&-Gx+Az&-x^2-Ay\\
+ Y &-xy+Gz&x^2+Bz&-Gx-By .
+\end{array}
+\end{equation}
+All of $x,y,z,A,B$ are constant along $K$.
+
+Put $a=\cos\theta$, $b=\sin\theta$, $r=a/b$, $q=1/(ab)$, $b_*=1/r-r$, and $D_0=qc+(1/r-2r)G$. Resolve $L\{\D_NN+(\divx N)N\}$ along the frame. In the first component use $Kp=c$ and solve for $B$. With $R=L\tau$ the resulting equations and the twist are
+\begin{equation}\label{eq:kforce}
+\begin{aligned}
+ B&=2z+D_0+b_*\mu,& n&=ab(A+y)+2a^2x-R,\\
+ U_p=Xp&=z+(G+c+\mu)/r,& V_p=Yp&=-a^2y+2ab x+b^2A .
+\end{aligned}
+\end{equation}
+For instance $L\divx N=a\mu+2aG+b(B-z)$ and the $k$ component of $L\D_N N$ is $-b^2(\mu+G)-abz$. These give the first equation without dividing by the difference of the two squared direction cosines.
+
+\run{Two more derivatives.} Apply \eqref{eq:akk} to $p$ and take the component along $f$ in $\D_X\D_Y e-\D_Y\D_X e=\D_{[X,Y]}e$. These give
+\[
+\begin{aligned}
+ XV_p-YU_p&=-2xc-(A+y)U_p-(B+z)V_p,\\
+ XB-YA&=-G^2-3x^2-(A+y)A-(B+z)B .
+\end{aligned}
+\]
+Collecting the differentiated readings gives $XA=H+qY\mu$ and $YA=J+b_*X\mu$, where dots differentiate in $\theta$ at fixed other arguments and subscripts on $V_p$ here mean partial derivatives.
+\begin{equation}\label{eq:kforcesource}
+\begin{aligned}
+ b^2H={}&Yz+(G+c+\mu)\sec^2\theta\,n
+                 -(V_p)_x Xx-(V_p)_y Xy-\dot V_p\mu\\
+        &-2xc-(A+y)U_p-(B+z)V_p,\\
+ J={}&G^2+x^2+A^2-yA+(B+z)B+\dot D_0\mu+\dot b_*\mu^2 .
+\end{aligned}
+\end{equation}
+
+\subsection{From an inclination crossing back to the body}
+Use the labels of Section~\ref{sec:neighborone} where $\mu\ne0$. Starting on the horizontal lift $Q(v)$ of the crossing, follow $X$ to form a section $F(s,v)$. Let $u$ be the comparison parameter from this section. The full fields are
+\[
+       K=\partial_u,\qquad X=\mu\partial_s,\qquad
+       Y=n\partial_s+d\partial_v+g\partial_u .
+\]
+The two equations for $A$ are precisely \eqref{eq:crossmatrix}, with $\mathcal F=(-H/q,J)\T/d$. For the remaining unknowns use
+\begin{equation}\label{eq:krebuild}
+\begin{aligned}
+ \mu F_s&=Le,&\mu e_s&=-Gk+Af,\\
+ \mu d_s&=-(B+z)d,&\mu g_s&=-2x-(B+z)g,\\
+ \mu R_s&=[-z-2U_p-r(2c-G)]R .
+\end{aligned}
+\end{equation}
+The middle row is \eqref{eq:akk} applied to $v,u$. The last follows by transporting $e^{2p}\tau$ along $N$ and using $K\tau=-G\tau$. There is no division by twist.
+
+\run{Where the integration starts.} Use a subscript zero for readings on $s=0$. Write $\alpha=-\eta/\mu_0$ and $\beta=\sqrt{1-\alpha^2}$, positive near the normal mark. The horizontal lift and the starting direction solve
+\[
+ Q'=L(\alpha e_0+\beta f_0),\qquad
+ e_0'=(-G\alpha+x\beta)k+(\alpha A_0+\beta B_0)f_0 .
+\]
+Here $B_0=2z+2c-G$. Start \eqref{eq:krebuild} with $F=Q$, $e=e_0$, $d=1/\beta$, $g=0$, $R=x+(A_0+y)/2-\eta/\beta$. Thus the three edge functions $\eta,\mu_0,A_0$ give all starting readings.
+
+\run{Why this suffices.} Suppose these equations have been solved. The first row preserves the orthogonality and length of $e$ by differentiation. Copy $F$ and $e$ by the comparison. The coordinate map has nonzero Jacobian at the crossing since $L,\beta$ are positive and $\mu\ne0$. Compute the actual coefficients of $Y=Lf$ and the turn $B$ from this map. They satisfy the middle row of \eqref{eq:krebuild} and
+\[
+      Xn=Y\mu-(A+y)\mu-(B+z)n,\qquad
+      XB=YA-G^2-3x^2-(A+y)A-(B+z)B .
+\]
+So do the trial coefficients. For $n$ differentiate its expression in \eqref{eq:kforce}, inserting $XA=H+qY\mu$ and the equation for $R$. The coefficient of $Y\mu$ is $abq=1$. For $B$ use $YA=J+b_*X\mu$. Both systems now use the same known derivatives of $\mu,A$ and agree at the crossing. Ordinary uniqueness along $X$ identifies all four coefficients. Finally the form with readings $c,U_p,V_p$ is closed by the first compatibility equation and invariance along $K$. Integrate locally to recover $p$. This proves the reverse construction.
+
+\subsection{Why constant oblique inclination supplies another motion}
+Set $\mu=n=0$, $C=qc$, $D=C+(1/r-2r)G$. Now $B=2z+D$. Equations \eqref{eq:kinrot} and \eqref{eq:kforcesource} prescribe all derivatives of the four readings $x,y,z,A$ along $X,Y$. In particular
+\begin{align*}
+ XA=H={}&[(r-2/r)G-2C-4z]A+[(2r^2-3)G-4r C-8r z]x\\
+       &-[(r+2/r)G+2C+3z]y,\\
+ YA=J={}&G^2+x^2+A^2-yA+(B+z)B .
+\end{align*}
+Commute once on $A$. The following polynomial must vanish, as must its derivatives along $X,Y$.
+\[
+              P=-\tfrac13\{XJ-YH+(A+y)H+(B+z)J\}.
+\]
+If $\omega=0$, set $h=(r-2/r)G-2C$, $D_1=G^2+D^2$. We get $YA=A^2+D_1$ and $(2h+D)A^2+(D-h)D_1=0$. If $D_1>0$, $A$ varies on an interval, so $h=D=0$. Since $h+2D=-3rG$ this is impossible. Hence $G=c=0$, the translation already treated in the text.
+
+\run{The rotation readings have at most one independent variation.} Suppose their image contains an open patch of $x^2+y^2+z^2=|\omega|^2>0$. At each of an interval of fixed heights $z$ it then contains an arc of a circle of positive radius. We use an elimination in $A$ on such arcs. The resultant of two polynomials in $A$ vanishes when they have a common root. Here we can divide the quadratic first polynomial by its nonzero leading coefficient at fixed height and take the product of the second over the two roots. On the circle this product is a Laurent polynomial in $x+\mathrm i y$, since $(x+\mathrm i y)(x-\mathrm i y)$ is a nonzero constant. Vanishing on an arc gives vanishing on the entire complex circle. Only polynomial identities are continued.
+
+First take $G\ne0$. Use $P,XP$ and omit the height $2z+C+G/r=0$, where the coefficient of $A^2$ in $P$ vanishes. Along the complex circle take $|x|\to\infty$ with $y/x\to\mathrm i$. At fixed $z$ the total degree of $P$ in $x,y,A$ is two. Thus $A/x$ stays bounded for the common roots. Pass to a limit $w$ along a subsequence. Put
+\begin{align*}
+ Q_1(w)&=w^2+(4r+6\mathrm i)w+4r\mathrm i-1,\\
+ V_1(w)&=w^2/r+[4-2r^2+(6/r-6r)\mathrm i]w+(4-6r^2)\mathrm i+2r-1/r .
+\end{align*}
+Keeping the highest powers in $P/x^2,XP/x^4$ gives respectively
+\[
+           (2z+C)Q_1(w)+G V_1(w)=0,\qquad -2\mathrm i(w-\mathrm i)Q_1(w)=0 .
+\]
+Only differentiation in $z$ contributes at degree four through $Xz=-x^2-Ay$. But $\operatorname{Res}_w(Q_1,V_1)=-32\mathrm i r^2(r+\mathrm i)^3\ne0$. Hence $w=\mathrm i$. Since $Q_1(\mathrm i)=8\mathrm i(r+\mathrm i)\ne0$ this permits at most one height.
+
+For $G=0$ expansion gives $P=(C+2z)P_1$ with
+\[
+ P_1=A^2+4rAx+6Ay-C^2-6Cz+4rxy+y^2-8z^2 .
+\]
+Omit $C+2z=0$. Use $P_1,YP_1$ in the same argument. The limits after division by $x^2,x^3$ are $Q_1(w)$ and
+\[
+               U_1(w)=2w^3+(4r+4\mathrm i)w^2+(14-8\mathrm i r)w+12r+8\mathrm i .
+\]
+Their resultant $-512\mathrm i(r+\mathrm i)(r-1+\mathrm i)(r+1+\mathrm i)$ is nonzero. This too excludes an open patch. By the local rank theorem the rank is at most one.
+
+\run{Recovering the axis.} Center the axis and write $\omega=\Omega_* e_3$, $\Omega_*>0$. At cylindrical radius $\rho$ and height $\zeta$ the reading $x$ is
+\[
+ \frac{\Omega_* h_0}{\sqrt{\Omega_*^2\rho^2+h_0^2}}
+ \quad\text{or}\quad
+ \frac{\Omega_* G\zeta}{\sqrt{(G^2+\Omega_*^2)\rho^2+G^2\zeta^2}}
+\]
+for a screw of axial speed $h_0\ne0$ or a rotating dilation, respectively. Off the axis $\dd x\ne0$. Hence $\dd y,\dd z$ are multiples of $\dd x$. Rotation about the axis preserves all three readings and carries $k$. It carries $e$ too since
+\[
+          e=\frac{y(\omega-xk)-z\,k\times(\omega-xk)}{y^2+z^2}.
+\]
+This gives a second generator. The infinitesimal identity extends to the axis by continuity.
+
+For pure rotation $x=0$ and we need constancy of $y,z$. If $z$ varies, $P_1,YP_1$ have a common root on an arc of $y^2+z^2=|\omega|^2$ with $C+2z\ne0$. Their resultant must vanish on the circle. At $z=0$ it equals
+\[
+         -16(C^6+24C^4y^2+148C^2y^4+16y^6),
+\]
+strictly negative. Thus $z$ and then $y$ are constant. The reconstruction of $e$ now gives axial translation. This completes the count for constant oblique inclination.
+
+
+\subsection{The rate of departure at finite outward contact}\label{sec:rateproof}
+\crumb{Appendix K. The restriction on a change of fiber}
+Consider the two arcs of \fg{turnout}. Why can an alteration that matches \emph{all} derivatives still be too large? We give the estimate on any two completions first. It uses no proposed construction of the second one. Then we indicate how the same rate enters the converse. We use the local estimates of \cite[142, pp.~12--15 and 143, pp.~9--14]{Comp} in the notation of Section~\ref{sec:neighborone}.
+
+\run{What the unchanged side supplies.} Use the same crossing labels in both materials. Every $s$ derivative of their difference vanishes at $s=0$ for every nearby $v$. Compare the readings at equal $(s,v)$, even though the corresponding positions in space may differ. Write $P$ for the difference of $(\mu,\operatorname{sign}(\mu_*)A)$ and use the first field for the principal coefficients
+\[
+ \beta=n/d,\quad k_1=|\mu|/(qd),\quad E=b_*|\mu|/d,\quad
+ D=\partial_v+\beta\partial_s .
+\]
+Here $E$ is a coefficient, with $E/s$ smooth and positive at zero. In particular $E_s>0$ on a small patch. For integer $m\ge2$ put $(U,V)=\partial_s^m P$. Differentiating \eqref{eq:crossmatrix} gives
+\[
+\begin{aligned}
+ DU&=k_1 V_s+m(k_1)_sV-m\beta_sU+F_m,\\
+ DV&=E U_s+mE_sU-m\beta_sV+G_m .
+\end{aligned}
+\]
+With $C$ independent of $m$ and $C_m$ allowed to depend on it,
+\[
+ |F_m|+|G_m|\le C(|U|+|V|)+C_m\int_0^s(|U|+|V|)(\xi,v)\,\dd\xi .
+\]
+Indeed a top derivative of a coefficient multiplies only a known first derivative. Terms with exactly one derivative on a principal coefficient have been kept on display. Every lower derivative of the difference is an integral from zero. The auxiliary differences in \eqref{eq:krebuild} start at zero and even their order $m$ derivatives cost at most $m-1$ derivatives of $P$. This proves the bound by integration on a fixed small interval.
+
+\run{A flux through a rectangle of labels and inclinations.} In $(s,v)$ order set
+\[
+ J=(k_1 V^2+EU^2-2\beta UV,-2UV).
+\]
+This flux concerns the difference of two drawings. Direct differentiation cancels $U_s,V_s$ and gives
+\begin{equation}\label{eq:kflux}
+ \operatorname{div}J=(1-2m)\big((k_1)_s V^2+E_s U^2-2\beta_sUV\big)-2VF_m-2UG_m .
+\end{equation}
+The term with $E_s$ controls $U$. To control $V$ at the same time we use a decreasing weight in $s$.
+
+Write $k_0=2j+1>1$ for the order of contact. On $0\le s\le S$, $|v|\le T$ set
+\[
+ \delta=M T^{k_0},\quad R=\sqrt{s+\delta^2},\quad
+ w=\exp\!\left[-\frac{m}{\delta}\{2(R-\delta)+\lambda |v|\}\right],
+ \qquad Q=\frac R\delta U^2+\frac1{\delta R}V^2 .
+\]
+Here $M$ is large and $\lambda>0$ small. In $\operatorname{div}(wJ)/w$ the derivative of the weight contributes
+\[
+ -\frac{m}{\delta R}(k_1V^2+EU^2-2\beta UV)
+       +\frac{2m\lambda}{\delta}\operatorname{sign}(v)\,UV .
+\]
+There is no jump across $v=0$. Since $E$ is comparable to $s$ and $1+s/(\delta R)\ge R/\delta$, the two favorable diagonal coefficients together control $mQ$. The adverse term $O(m)V^2$ is absorbed by taking $S,T$ small. In units of $m/\delta$ the mixed coefficient is bounded by a constant times
+\[
+       \delta+|\beta|/R+\lambda,\qquad
+       |\beta|/R\le C/M+C\sqrt S .
+\]
+This uses $\beta(0,v)=\eta(v)$. The geometric mean of the two coefficients of $Q$ is $1/\delta$. Thus $M$, $\lambda$, and the initial upper bound on $S$ can be fixed independently of $m$. The bounded top terms are absorbed for large $m$. At each such \emph{fixed} $m$ choose $S=S_m$ smaller if needed. Integration from zero has norm at most $S_m$ in $L^2(w\,\dd s)$ by monotonicity of $w$. This absorbs the integral remainders.
+
+At $s=0$ the flux vanishes. At $s=S_m$, $k_1 E>\beta^2$ for small $T$, so the outward flux is nonnegative. At $v=\pm T$ the weight is at most $e^{-\lambda mT/\delta}$. Integration gives
+\[
+ \iint wQ\,\dd s\,\dd v\le C_m e^{-\lambda mT/\delta}.
+\]
+On $\sqrt{s}\le\lambda T/8$, $|v|\le T/4$ the weight is at least $e^{-\lambda mT/(2\delta)}$. Thus on this smaller rectangle the unweighted integral of $|P|^2$ is at most $C_m e^{-\lambda mT/(2\delta)}$ by integration from zero. At a point in the middle half where $|P|=p_1$, a fixed Lipschitz bound keeps $|P|\ge p_1/2$ on a disk of radius proportional to $p_1$. The disk fits for small $T$ since $P=O(s^2)$ uniformly, with zero extension below the edge. This bounds $p_1^4$ by the same integral times a constant.
+
+Take $T$ a sufficiently large fixed multiple of $\sqrt s+|v|$. Since $m$ can now be arbitrarily large and $T/\delta=T^{-2j}/M$, for every $B>0$ we obtain locally
+\begin{equation}\label{eq:capdecay}
+       |P(s,v)|\le C_B \exp[-B/(\sqrt s+|v|)^{2j}].
+\end{equation}
+At $v=0$ this is \eqref{eq:costfinite}. Neither a single fixed $B$ nor an assumption of convergence of the Taylor series entered the argument.
+
+\run{Reversing the estimate.} First a narrow region $0\le s\le\delta_1|v|^{2k_0}$ on each side is fixed by the given half. In this region advance in $s$ as in \cite[143, p.~12]{Comp}. Choose $0<\delta_0<\delta_1$ and use $t=|v|$ outside $s=\delta_0t^{2k_0}$. Both characteristic speeds outwards in $t$ exceed the speed of this lower edge there for sufficiently small $\delta_0$. Supply the two readings from the narrow region. At $t=0$ supply the desired marked pair. The perturbation of a known completion can be cut off smoothly between the two edges since all its fixed derivatives obey the same family of bounds. Integrate the auxiliary equations again after the cutoff.
+
+Put $\rho=\sqrt s+C_1t$. Outside the lower edge the speeds have magnitude $O(\sqrt s)$, so $C_1$ can be chosen to give $\dd\rho/\dd t\ge1$ on both families. There $\rho^{k_0}\le C_2\sqrt s$. Hence along either path, for $w_B=\exp(-B/\rho^{k_0-1})$,
+\[
+      \frac{\dd w_B}{\dd t}\ge
+        \frac{B(k_0-1)}{C_2\sqrt s}\,w_B .
+\]
+The inverse of the two characteristic rows costs $O(1/\sqrt s)$. After projection this is also the loss in the path estimate at each fixed differentiated order~\cite[143, pp.~13--14]{Comp}. Integrating the last inequality makes the corresponding factor $O(1/B)$. One can therefore absorb it. For uniqueness the required finite weighted supremum follows from \eqref{eq:capdecay} for two actual solutions. Mere smooth joining would not justify this step. For existence the truncated solves start with zero correction and the residual of the modified field satisfies every rate. The estimates are uniform as the truncation is removed. For $k_0=1$ use $\rho^m$ instead. Its derivative supplies $m/\rho$, which now suffices because $\rho$ is comparable to $\sqrt s$. This explains the different freedom at simple contact.
+
+\subsection{The readings away from the marked fiber}\label{sec:graphproof}
+\crumb{Appendix K. Two readings on neighboring fibers}
+We check three points needed when the order of vanishing is unknown. On one side write $h=h_\epsilon$, $Z=Z_\epsilon$, and $t=\epsilon v>0$ as in Section~\ref{sec:neighborone}. We have $h(t)>0$, $h(0)=h'(0)=0$, and $Z'=-1/h$. No monotonicity of $h$ is required.
+
+\run{The same rates after differentiation.} Since $\dd\log h/\dd Z=-h'$ and $\dd\log t/\dd Z=-h/t$, both logarithms are $o(Z)$. Thus any fixed power of $1/h$ or $1/t$ costs less than $e^{\delta Z}$ for each fixed $\delta>0$ on a sufficiently short interval. For $g$ smooth through zero satisfying \eqref{eq:costinfinite}, use a forward difference of length $e^{-2BZ}$. Over this step $h$ changes by $o(h)$, so $Z$ changes by $o(1)$. The value bound at $5B$ bounds the difference quotient by $O(e^{-3BZ})$. The remainder in approximating $g'$ is $O(e^{-2BZ})$ by boundedness of $g''$. Repeat at each order. The same argument with $Z=s^{-j}$ proves the derivative assertion used above.
+
+\run{The incoming row.} For $s>0$ the two rows and speeds of $\epsilon\mathcal B$, with $\mathcal B$ as in Section~\ref{sec:neighborone}, are
+\[
+ l_\pm=(\mp\epsilon\operatorname{sign}(\mu_*)\sqrt{q b_*},1),\qquad
+ \Lambda_\pm=\frac{\epsilon n\pm|\mu|\sqrt{b_*/q}}{d}.
+\]
+With $D$ now the constant of \eqref{eq:graphreading}, at $s=S(t)=D^2h^2$ we have $\Lambda_-<S'<\Lambda_+$ for large fixed $D$ and small $t$. The row coming into the strip from above is $l_-$. Its second entry is one. Thus adding the prescribed change to $A$ on the graph enforces exactly the desired change of reading there before the correction step.
+
+Why does correcting the equations not require another incoming function? For the correction $P$ of the pair $(\mu,A)$ set $L_i=l_-\partial_s^iP$ on the graph. Let $G_i$ be the right side of its equation after $i$ derivatives in $s$, with the commutators included. Imposing $L_0=0$ preserves the specified trace. Differentiation along the graph gives
+\[
+   (\Lambda_- -S')L_{i+1}
+      =l_-G_i+S'(\partial_s l_-)\partial_s^iP-\frac{\dd L_i}{\dd t}.
+\]
+The derivative of the row is radial since it depends only on $s$. For $i=0$ the last term vanishes. Inductively $L_{i+1}$ uses derivatives of $P$ through order $i$ only. Indeed the equation trades one $t$ derivative for at most one $s$ derivative. In the auxiliary equations differentiate the integral from the moving lower edge. An endpoint term contains one fewer differentiation of the integrand, and the highest derivative of the auxiliary difference solves a linear ordinary equation. This is the boundary calculation of \cite[148, R3]{Comp}. Division costs $O(1/h)$ at each step. The preceding rate estimate permits these losses.
+
+\run{From the two graphs to the central fiber.} Inside either strip the characteristic estimate for the correction costs $C_i/h$ at fixed order $i$. Use $(e^{-BZ})'=Be^{-BZ}/h$ to absorb it. The two signed strips are still separated. In the region $s\ge D^2\eta(v)^2$ return to signed $v$ and advance in $s$. Each graph now provides both readings. For a characteristic with signed speed $\lambda=\dd s/\dd v$ the derivative of $s-D^2\eta(v)^2$ along this inverse march at the graph is
+\[
+                1-2D^2\eta\eta'/\lambda>\tfrac12
+\]
+on a sufficiently small punctured interval since $|\lambda|\ge c_1\sqrt s$ there. This transversality concerns a curve in the $(s,v)$ plane. A horizontal slice can have several components. The extension and truncation in \cite[147, pp.~15--19 and 148, R3--R4]{Comp} use this sign to prevent information entering through an artificial continuation past the graph. The marked fiber is recovered in this final region. Prescribing its two readings again could overdetermine the construction.

@@ -1,0 +1,24 @@
+trace change weight 0
+degree 4  det 0.8804547  force 4.263e-06  unit 1.11e-16  tangent 2.13e-07  outer 1.94e-08  inner 1.3e-07
+degree 6  det 0.8804538  force 1.349e-08  unit 2.22e-16  tangent 6.05e-10  outer 3.96e-12  inner 2.79e-10
+  max change vs previous 1.03e-07
+degree 8  det 0.8804538  force 4.64e-11  unit 2.22e-16  tangent 1.78e-12  outer 1.98e-15  inner 7.28e-13
+  max change vs previous 2.274e-10
+degree 10  det 0.8804538  force 6.263e-12  unit 2.22e-16  tangent 1.29e-12  outer 1.84e-15  inner 2.06e-15
+  max change vs previous 5.834e-13
+degree 12  det 0.8804538  force 7.397e-12  unit 2.22e-16  tangent 1.33e-12  outer 1.76e-15  inner 1.6e-15
+  max change vs previous 2.928e-15
+degree 14  det 0.8804538  force 6.457e-12  unit 2.22e-16  tangent 1.26e-12  outer 1.91e-15  inner 3.08e-15
+  max change vs previous 3.851e-15
+trace change weight 1
+degree 4  det 0.8802365  force 4.368e-06  unit 1.11e-16  tangent 2.17e-07  outer 1.94e-08  inner 0.0155
+degree 6  det 0.8802356  force 1.382e-08  unit 2.22e-16  tangent 6.15e-10  outer 3.96e-12  inner 0.0155
+  max change vs previous 1.038e-07
+degree 8  det 0.8802356  force 4.681e-11  unit 2.22e-16  tangent 1.86e-12  outer 1.98e-15  inner 0.0155
+  max change vs previous 2.295e-10
+degree 10  det 0.8802356  force 1.128e-11  unit 1.11e-16  tangent 1.29e-12  outer 1.84e-15  inner 0.0155
+  max change vs previous 5.907e-13
+degree 12  det 0.8802356  force 1.212e-11  unit 1.11e-16  tangent 1.33e-12  outer 1.76e-15  inner 0.0155
+  max change vs previous 4.108e-15
+degree 14  det 0.8802356  force 1.211e-11  unit 1.11e-16  tangent 1.26e-12  outer 1.91e-15  inner 0.0155
+  max change vs previous 6.55e-15

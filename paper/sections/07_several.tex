@@ -1,0 +1,64 @@
+\clearpage
+\part[Layouts with two or more independent similarities]{Universal equilibrium for rigid placements\\[.3em] \large Layouts with two or more independent similarities}\label{part:several}
+\crumb{Several independent similarities}
+\section{The number of independent similarities}\label{sec:several}
+In \fg{screwcaps} the same screw carried every particle of one disk to the other along its own fiber. In \fg{motions} a rotation carried the marked particle to a different fiber. Both operations reproduce the drawing. In \fg{sixcounts} the number above each bundle records how many independent choices we have. We now count all independent generators of such comparisons by \eqref{eq:count}. Throughout this part $m$ denotes that count. Torsion will play no role.
+
+The pressure shift in \eqref{eq:drift} is allowed. Thus the associated logotropic flow can change speed in a comparison. We ask how much freedom remains in the geometry when several independent comparisons must hold at once.
+
+\subsection{A fixed particle}
+At a particle $O$ consider the linear map $K\mapsto K(O)$ from the $m$-dimensional space of generators to the three-dimensional space of velocities. Its kernel consists of the fields that vanish at $O$. Each fixes that particle. With origin there we have
+\[
+             K(\X)=\gamma\X+\omega\times\X,\qquad
+                        \omega\times N(O)=0 .
+\]
+There are at most two independent choices. If $\gamma\ne0$ the layout is uniform near $O$. Indeed in the contracting sense the orbits spiral or shrink to $O$. The inclination to $N(O)$ is unchanged along each orbit, since the rotation fixes $N(O)$. Continuity makes this inclination zero. The argument works throughout any ball centered at $O$ on which the generator equation holds.
+
+\subsection{Four and five similarities}
+\begin{theorem}\label{thm:fourfive}
+Among local admissible layouts, $m=5$ occurs precisely for parallel lines and $m=4$ precisely for rays from a point away from that point.
+\end{theorem}
+\begin{proof}
+Five generators leave at least two independent ones fixing the marked particle. Some combination has nonzero dilation rate. The uniform layout has exactly five by Section~\ref{sec:carry}.
+
+Suppose $m=4$. On a common ball at least one nonzero generator fixes each particle. Restrict to the concentric ball of one third the radius. A fixed particle there with nonzero dilation rate would give a uniform layout near the original mark, by the preceding argument. Thus at every particle of the smaller ball there is a rotation about its fiber tangent. Differentiating the carrying condition at its fixed point shows that $\D N$ commutes with these rotations. Thus $b$ is invariant and perpendicular to the axis, so it vanishes. The map $L$ commutes with all transverse rotations. Its symmetric trace-free part is therefore zero.
+
+By Theorem~\ref{thm:straight} the possibilities are now very limited. For a bundle of constant normal area $L$ is skew. At the mark choose a normal cut in \eqref{eq:straightmap}. There $\D V=L$ and $\det L=0$, forcing $L=0$. The same reasoning at every particle gives a uniform field, which has five generators. Cylindrical rays have transverse eigenvalues $1/r,0$ up to sign, so they have shear. Spherical rays remain. Their center is determined by any two nonparallel fibers, so every similarity fixes it. All three rotations about the center and the dilation are admitted.
+\end{proof}
+
+\clearpage
+\crumb{Two and three comparisons}
+\subsection{Examples at the two smaller counts}
+At the two smaller counts, specifying some generators and checking equilibrium leaves a second task. We must still exclude additional generators. We illustrate the distinction with two of the families already drawn.
+
+\run{Three comparisons.} For the cylindrical rays in Figure~\ref{fig:straightlist}, a similarity carrying the drawing into itself must preserve the axis. We can recover that line even on a small patch. The axial direction is already determined as the direction perpendicular to the span of all fiber directions. In each transverse plane the extensions of any two nonparallel fibers locate the axis point. Rotation about the axis, translation along it, and dilation about an axis point account for all continuous similarities. Thus $m=3$.
+
+\run{Two comparisons.} Now take the straight fibers
+\[
+                     N=\frac{(0,-kx,1)}{\sqrt{1+k^2x^2}},
+                            \qquad k\ne0 ,
+\]
+of \eqref{eq:stack}. Translations along $e_y$ and $e_z$ work. Since $N$ depends only on $x$ and $N'(x)\ne0$, the equation
+\[
+        (v_x+\gamma x+\omega_y z-\omega_z y)N'(x)=\omega\times N
+\]
+first gives $\omega_y=\omega_z=0$. As $N'=k(e_x\times N)/(1+k^2x^2)$, the remaining identity is
+\[
+                  k(v_x+\gamma x)=\omega_x(1+k^2x^2).
+\]
+Comparison of coefficients gives $\omega_x=v_x=\gamma=0$. Thus $m=2$.
+
+\run{The freedom in the angle.} In fact take $N=(0,-\sin\theta(x),\cos\theta(x))$ with any smooth nonconstant angle on the patch. Every one of these layouts has zero elastic force in the normalized experiment. The same argument gives
+\begin{equation}\label{eq:anglecount}
+                   (v_x+\gamma x)\theta'(x)=\omega_x .
+\end{equation}
+A third independent generator must have $\omega_x\ne0$, since $\theta'$ is nonzero on some interval. The coefficient of $\theta'$ can therefore have no zero. We obtain either a nonconstant affine angle or
+\[
+                 \theta(x)=\theta_*+c\log(|x-x_*|/L_*),
+                     \qquad c\ne0,\quad L_*>0 .
+\]
+Conversely each gives exactly one further independent comparison by \eqref{eq:anglecount}. In the affine case it is a screw. In the logarithmic case it combines rotation with dilation. All other nonconstant angle profiles have exactly two comparisons. For a count at a particle, nonconstancy here means nonconstancy on every neighborhood of the particle.
+
+For example, equally spaced planes with a constant angle increment per unit spacing give the screw. Space the planes instead at equal intervals of $\log |x-x_*|$, keeping that same increment. A dilation about the plane coordinate $x_*$ now accompanies the rotation. An arbitrarily small perturbation of the angle can break this third comparison while leaving the first two untouched.
+
+These conclusions exhaust the possibilities within the stated stack. Could a third comparison also carry a drawing of curved fibers? The gold spiral of Section~\ref{sec:carry} already suggests an answer. We shall find all the possibilities by first asking in how many directions we can simply translate the drawing.

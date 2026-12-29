@@ -1,0 +1,209 @@
+\clearpage
+\part[Layouts without bending, spreading, twist, or shear]{Universal equilibrium for rigid placements\\[.3em] \large Layouts without bending, spreading, twist, or shear}\label{part:vanish}
+\crumb{Layouts without bending}
+The four requirements in the title are separate choices. Each is to hold throughout a neighborhood. The families can overlap. Compare A and B of \fg{sixmeasures}. Both have straight fibers. One arrangement twists without spreading. The other spreads without twisting. We begin by asking what else can be done with straight fibers.
+
+\section{Layouts without bending}\label{sec:nobend}
+\subsection{The three drawings}
+For no bending the curvature vector must vanish along each fiber. In Figure~\ref{fig:straightchoices} we saw why choosing the slopes independently need not work. Which choices do work?
+
+First choose whether a small bundle may change its normal area. If the area changes anywhere, the designer has just a point or a line to locate in space. If the area stays fixed, there is freedom to change direction from one row of marks to the next. We shall give the precise meaning of a row below.
+
+\begin{theorem}[No bending]\label{thm:straight}
+Let a smooth layout on a connected open ball satisfy \eqref{eq:Euclidean} and have $b=0$ throughout. Exactly one of the following alternatives holds locally.
+\begin{enumerate}
+\item If $\sigma$ vanishes at even one particle, it vanishes on the ball. The potential is constant. The complete family consists of the straight bundles in \eqref{eq:straightmap}--\eqref{eq:twocond} below.
+\item Otherwise the fibers are rays normal to coaxial circular cylinders or to concentric spheres. With $r$ the distance to the axis or center and $r_*>0$ fixed, the potentials up to a constant are $\log(r/r_*)$ and $2\log(r/r_*)$, respectively.
+\end{enumerate}
+Conversely each construction gives universal equilibrium on every sufficiently small regular patch. The axis or center in the second alternative is excluded.
+\end{theorem}
+
+In \fg{straightlist}, extend the gold fibers backwards. The separate poles of the middle drawing lie on a line. The corresponding poles in the last drawing coincide.
+
+\readmark{fig:straightlist}\lowplate[.77]{straightlist}{Three layouts without bending. Left, the fibers from any one of the three rows of crossings are parallel. Their direction changes from row to row. Center, each transverse plane has its own pole on the same line. Right, the poles coincide. Dotted extensions locate the poles.}
+
+\clearpage
+\crumb{The area of a straight bundle}
+\subsection{The slopes on a plane cut}\label{sec:slope}
+Use a plane cut transverse to the fibers. Choose coordinates making it $z=0$ and orient the fibers towards increasing $z$. Denote the two coordinates of a crossing by $a=(\xi,\eta)$. In this construction $a$ labels a fiber. Write $V(a)$ for the two horizontal displacements per unit rise. Straightness fills the whole neighborhood,
+\begin{equation}\label{eq:straightmap}
+ \X(a,z)=(a+zV(a),z),\qquad
+ N(\X(a,z))=\frac{(V(a),1)}{\sqrt{1+|V(a)|^2}} .
+\end{equation}
+Every smooth choice gives coordinates near the mark, since the Jacobian determinant is one at height zero. This formula draws the fibers directly. We need no inclination bound of $45^\circ$ here.
+
+\run{Area on the cut and area normal to a fiber.} Consider a small parallelogram of initial labels. Its signed area on the horizontal cut at height $z$, divided by its initial area, is
+\[
+ D(a,z)=\det(I_2+z\D V)=1+z\,\divx_a V+z^2\det\D V .
+\]
+Here $I_2$ denotes the identity on the cut, distinct from the second invariant. Projection onto the normal plane multiplies the area by $N\cdot e_z$. This factor is constant along a straight fiber. Hence $D$ is also the ratio of projected areas. Equivalently, taking the divergence in \eqref{eq:straightmap} gives $\sigma=(N\cdot e_z)D_z/D$. Thus the area is preserved at every height precisely when
+\begin{equation}\label{eq:twocond}
+                  \boxed{\qquad \divx_a V=0,\qquad \det\D V=0 .\qquad}
+\end{equation}
+Zero initial spreading tests only the linear coefficient. For example, $V=(-\eta,\xi)$ gives $D=1+z^2$. The bundle initially has zero spreading and immediately develops it. Theorem~\ref{thm:straight} excludes this straight drawing.
+
+\run{A potential for the slopes.} On a disk the first equality says that $(V_2,-V_1)$ is a gradient. As in Section~\ref{sec:diff} we can integrate it along radii. Thus for a scalar $\phi$ we have
+\[
+         V=(-\partial_\eta\phi,\partial_\xi\phi),\qquad
+                     \det\D^2\phi=0 .
+\]
+Here $\D^2\phi$ is the matrix of second derivatives. We still need to solve a scalar partial differential equation for this description. Section~\ref{sec:chords} gives another construction using only curves.
+
+For any $V$ satisfying \eqref{eq:twocond}, we have $b=\sigma=0$. Equation~\eqref{eq:components} gives equilibrium with constant $p$. This proves the construction and its necessity when spreading vanishes throughout.
+
+The dashed square in \fg{areacuts} makes the difference visible. The marked side turns at first order in height, whereas its length changes only at second order.
+
+\readmark{fig:areacuts}\lowplate[.78]{areacuts}{The test $V=(-\eta,\xi)$. The square of labels turns and grows. Its area factor is $1+z^2$. The initial derivative of that factor misses the change.}
+
+\clearpage
+\crumb{The pole of a spreading bundle}
+\subsection{The surfaces perpendicular to a spreading bundle}
+\begin{proof}[Proof of the spreading alternative in Theorem~\ref{thm:straight}]
+Work first where $\sigma\ne0$. We have $\grad p=\sigma N$. Taking the curl and dotting with $N$ gives $\sigma\tau=0$. Since also $b=0$, the curl formula of Section~\ref{sec:measurements} gives $\curl N=0$. Locally $N=\grad d$ and $|\grad d|=1$. Take $d=0$ on a small connected level surface. Along each unit speed fiber $d$ increases at rate one. Thus the level at distance $d$ consists of the points
+\[
+                 \X=\X_0+d\,N(\X_0).
+\]
+The potential is constant over each level since its gradient is normal. Consequently $p=p(d)$ and $\sigma=p'(d)$.
+
+On the starting surface the map $L$ of transverse derivatives is symmetric. Let $\lambda,\mu$ be its eigenvalues. A tangent step $u$ on the starting surface becomes $u+dLu$ on the offset surface. The area ratio is $(1+d\lambda)(1+d\mu)$. By the area formula in Section~\ref{sec:measurements} the same ratio is $\exp(p(d)-p(0))$. Comparison for all small $d$ fixes the sum and product of the two eigenvalues across the starting surface.
+
+\run{Equal values.} When $\lambda=\mu$, the common value is nonzero since their sum is $\sigma$. Every tangent derivative of $\X_0-N/\lambda$ vanishes. This point is the common center of all the normals.
+
+\run{Distinct values.} Choose local orthonormal eigenvectors $u,v$ on the surface, with $\D_uN=\lambda u$ and $\D_vN=\mu v$. Write $\D_u v=c u$, $\D_v u=e v$. There are no normal components since $u\cdot Lv=v\cdot Lu=0$. Commuting the two derivatives of $N$ gives
+\[
+       \mu c u-\lambda e v
+       =\D_{[u,v]}N=\lambda c u-\mu e v .
+\]
+Thus $c=e=0$ and $[u,v]=0$. Now $\D_vv=-\mu N$. Commuting the derivatives of $v$ gives $0=-\mu\lambda u$. Relabel so $\mu=0$. Both tangent derivatives of $v$ vanish, so $v$ is a fixed direction in space. The derivatives of $\X_0-N/\lambda$ along $u,v$ are $0,v$, respectively. Its image lies on a fixed line parallel to $v$. All normals meet that line at right angles, at distance $1/|\lambda|$ from the starting surface.
+
+Offsets preserve the pole or axis. For the outward lift the divergence is $2/r$ for a point and $1/r$ for a line, by Section~\ref{sec:coords}. Reversal changes the signs of $N$ and $\sigma$ together. Integration gives the stated potentials and also verifies the converse.
+\end{proof}
+
+The matching corners in \fg{offsetareas} give another way to read the factors one and two. Count the independent sides that grow in proportion to radius.
+
+\readmark{fig:offsetareas}\lowplate[.94]{offsetareas}{Normal offsets of two patches. On a cylinder the axial side keeps its length. On a sphere both sides increase in the same ratio. The logarithm of the area ratio gives the change in potential.}
+
+\clearpage
+\crumb{The direction of each row}
+\subsection{The boundary between the alternatives}
+\begin{proof}[Completion of Theorem~\ref{thm:straight}]
+On the two spreading families $|\grad\sigma|$ is $\sigma^2/2$ or $\sigma^2$. Thus $|\grad\sigma|\leq \sigma^2$ wherever $\sigma\ne0$. This inequality holds on the interior of the zero set as well, and at the remaining points by continuity. On a closed segment in the ball take $M=\max|\sigma|$. The absolute rate of change along the segment is bounded by $M|\sigma|$. If we start at a zero, the integral $I(t)$ of $|\sigma|$ along the first $t$ units satisfies $I(0)=0$ and $I^\prime\le MI$. Thus $e^{-Mt}I(t)$ cannot increase from zero. From one zero we can reach every point of the ball in this way. The construction in Section~\ref{sec:slope} finishes the proof.
+\end{proof}
+
+\section{Straight bundles of constant normal area}\label{sec:chords}
+\subsection{Two functions of one variable}
+We now give a way to draw the first family. On the cut $z=0$ use $s$ as a label on the $\xi$ axis, unrelated to a strain reading. Draw a straight row through $(s,0)$ in direction $(f(s),1)$. In a disk the portion of this line is a chord. Pick a starting slope $V_*$ and a second scalar function $g$. With $s=0$ the base label, set
+\begin{equation}\label{eq:chord}
+ \boxed{\quad \xi=s+\eta f(s),\qquad
+ V(\xi,\eta)=V_*+\int_0^s g(t)\,(f(t),1)\,\dd t .\quad}
+\end{equation}
+Use this very same slope at every mark of the row. Then draw the fibers by \eqref{eq:straightmap}. The rows lie in the cut. The fibers leave it.
+
+For smooth $f,g$ take $|\eta|$ small enough that $1+\eta f'(s)>0$. The first function sets the direction of each row. The second sets the signed change of the second slope component per unit change in label. An increment in the slope vector must be parallel to its row. That is the restriction missed by choosing slopes independently.
+
+Read \fg{chordconstruction} from left to right. In the middle drawing the three arrows based on the gold chord agree. Their common value determines the displacement per unit rise of every gold fiber on the right. At the central crossing the slope itself vanishes, although its rate of change across the rows is nonzero. For instance the second slope component changes from $0$ to $0.54$ on going from the central chord to the gold one.
+
+\readmark{fig:chordconstruction}\lowplate[.99]{chordconstruction}{From the rows to the fibers. Here $f(s)=s^2$, $g=1$, $V_*=0$. Left, the rows in the plane $z=0$. Center, the horizontal slopes $(s^3/3,s)$ on these rows. Right, the straight fibers. The gold row has $s=0.54$.}
+
+\clearpage
+\crumb{Completeness of the row construction}
+\subsection{Regular rows and the extent of a chord}
+Differentiation of \eqref{eq:chord} gives
+\begin{equation}\label{eq:chordder}
+       \D V=\frac{g(s)}{1+\eta f'(s)}
+                       (f(s),1)\ot(1,-f(s)).
+\end{equation}
+The two vectors are perpendicular, so the trace and determinant are zero. Equation~\eqref{eq:twocond} holds without solving a partial differential equation.
+
+\begin{proposition}[Regular rows]\label{prop:regularrows}
+Every solution of \eqref{eq:twocond} near a point with $\D V\ne0$ has the form \eqref{eq:chord} in suitable orthonormal axes in the cut, with smooth $f,g$ and $g\ne0$. Moreover, in any open disk of definition the row through such a point continues as a chord of regular points with the same $V$.
+\end{proposition}
+\begin{proof}
+Call a point regular here if $\D V\ne0$. The matrix then has rank one and square zero by its two-dimensional characteristic equation. Its image and its kernel, the steps it sends to zero, are therefore the same line. On a small patch choose a component of $V$ with nonzero gradient as a coordinate $t$. The other component is constant on each connected level by the rank condition. Thus $V=C(t)$ for a regular plane curve $C$. The tangent to a level belongs to the kernel of $\D V$, which is the line of $C'(t)$. This direction is fixed along the level. The levels are straight.
+
+Choose a transverse axis and label the levels by their crossings $(s,0)$. The line of the kernel can be written $(f(s),1)$. Differentiation along the axis gives $V_s=g(s)(f(s),1)$ with $g$ nonzero. Integration proves the formula.
+
+How can a regular row end? Take the chosen row vertical through the origin. Close to any regular point of this vertical segment write the kernel as $(F,1)$, where $F=\partial_\xi V_1/\partial_\xi V_2$ and $a_0=\partial_\xi V_2\ne0$. Put $T=\partial_\eta+F\partial_\xi$. Straightness gives $TF=0$ and constancy gives $TV_2=0$. Differentiate both identities in $\xi$. Along the row, with $c=\partial_\xi F$, we obtain
+\[
+ \frac{\dd c}{\dd\eta}=-c^2,\qquad
+ \frac{\dd a_0}{\dd\eta}=-ca_0,\qquad
+ a_0(\eta)=\frac{a_0(0)}{1+\eta c(0)}.
+\]
+The denominator cannot vanish at an interior endpoint since $\D V$ is bounded there. Nor can $a_0$ tend to zero at a finite endpoint. By continuity the kernel is still vertical there, and the local construction continues the segment. Both ends reach the rim.
+\end{proof}
+
+\run{Twist in a straight bundle.} Choose a fresh cut normal to the fiber at a regular mark. There $\D V=L$, since $V=0$ at that mark. In an oriented orthonormal transverse frame whose second axis is the kernel, the matrix is
+\[
+               L=\begin{pmatrix}0&0\\ c&0\end{pmatrix}.
+\]
+Hence $\tau=c$ and the eigenvalues of $S$ are $\pm |c|/2$. Changing cut does not change whether the direction derivative vanishes, since its derivative along the fiber is already zero. Within this branch suppressing either twist or shear everywhere gives parallel lines. In particular a transverse turn and a distortion of a bundle can coexist with exact preservation of its area.
+
+On a regular patch the kernel gives $f$, and $\partial_\xi V_2$ on the axis gives $g$. Rows with distinct directions can intersect outside the disk.
+
+\clearpage
+\crumb{Rows at stationary slopes}
+\subsection{Stationary slopes and smooth joins}\label{sec:rowjoins}
+A constant $V$ gives parallel fibers. There is a more delicate possibility. Regular chords may accumulate at a point where $\D V=0$. Must we choose a smooth row direction even there?
+
+\begin{theorem}[The full row construction]\label{thm:fullrows}
+Every smooth solution of \eqref{eq:twocond} has the local form \eqref{eq:chord} after a choice of axes. One can take $g$ smooth and $f$ Lipschitz, meaning $|f(s)-f(t)|\le K|s-t|$ for a finite $K$. The product $gf$ is smooth. Conversely these data give exactly the smooth solutions provided they pass the derivative test in Section~\ref{sec:flatrow}.
+\end{theorem}
+\begin{proof}
+Suppose regular points accumulate at the center of a disk of radius $R$. Otherwise either the regular result applies or $V$ is locally constant. By Proposition~\ref{prop:regularrows} the regular chords cannot cross inside the disk. Take a sequence approaching the center whose directions converge and choose the limiting direction vertical.
+
+Every regular chord meeting a sufficiently small central disk then has direction $(f,1)$ with $|f|\le1$. Otherwise a sequence approaching the center with a different limiting line would intersect members of the first sequence inside the disk, by continuity of intersection for nonparallel lines. In particular all regular chords meeting a still smaller disk meet the horizontal diameter near the center.
+
+Choose $0<\delta<R/8$ so that this direction bound holds within $2\delta$ of the center. On the interval $|s|<\delta$ of the diameter assign $f(s)$ to each regular crossing. The chords extend at least to $\eta=\pm R/4$ since $|\xi|\le\delta+R/4$ there. Since two such chords cannot cross, comparison there gives
+\[
+                  |f(s)-f(t)|\le(4/R)|s-t|.
+\]
+Extend $f$ by limits on the closure, linearly across gaps, and constantly on any unfilled end intervals. For $|\eta|\le h$ with $hK<1$, the row map at each height is strictly increasing. Its inverse label is jointly Lipschitz since
+\[
+ (1-hK)|s-s'|\le|\xi-\xi'|+\|f\|_\infty|\eta-\eta'|.
+\]
+Take $|s|,|\eta|<\delta/4$. Every point of this segment has $|\xi|<\delta/2$. If even one point is regular, its regular chord reaches the diameter at a label $|t|<3\delta/4$. Strict increase forces $t=s$. Hence a stationary crossing has an entirely stationary segment, even in a gap filled by interpolation. On either kind of segment $V$ is constant. On the diameter set $g=\partial_\xi V_2$. The derivative of $V$ is $g(f,1)$ there, including its zeros, proving necessity.
+
+Conversely, where $g\ne0$ formula \eqref{eq:chordder} applies since $f=(gf)/g$. Where $g=0$, the integral in \eqref{eq:chord} has zero derivative as a function of $s$. Its composition with the locally Lipschitz inverse label has zero derivative there. This proves both equations at every point.
+\end{proof}
+
+\crumb{Smoothness across exceptional rows}
+\subsection{A test in the row parameters}\label{sec:flatrow}
+We can check the smoothness clause of Theorem~\ref{thm:fullrows} in the parameters. Assume $g,gf$ smooth and $f$ Lipschitz. Call $g$ \emph{flat} at a label if its value and every derivative vanish there. The set $Z$ of these labels is closed. Away from $Z$, $f$ is smooth. Indeed at a zero of finite order $m$ divide both $gf$ and $g$ by the $m$th power of the distance in signed label coordinates. The numerator vanishes to at least that order by boundedness of $f$. Continuity fixes the quotient at the zero. Work on a strip $|\eta|\le h$, $hK<1$.
+
+Off $Z$ put $J_0=1+\eta f'(s)$. In the row coordinates the operators for differentiation in $\xi,\eta$ at fixed other Cartesian coordinate are
+\[
+       A=J_0^{-1}\partial_s,\qquad B=\partial_\eta-f(s)A .
+\]
+Apply every finite string of these operators, including the empty string, to the matrix on the right of \eqref{eq:chordder}. The test is that every resulting entry tend to zero as $(s,\eta)$ approaches any $(s_0,\eta_0)$ with $s_0\in Z$ in the patch.
+
+\run{Necessity.} Near such a point the inverse label is Lipschitz in both coordinates. The difference of the integral in \eqref{eq:chord} from its value at $s_0$ is bounded by a constant times $|s-s_0|^k$ for every positive integer $k$. If $V$ is smooth its positive-order derivatives must all be zero there, by Taylor expansion. This proves the test.
+
+\run{Sufficiency.} The first derivative exists on every row by the proof of Theorem~\ref{thm:fullrows}. Extend the matrix and each of its calculated derivatives by zero on the exceptional rows. The test gives continuity. To justify each further differentiation, take a short coordinate segment starting at an exceptional point. If its endpoint is exceptional, the difference of the extended entries is zero. Otherwise integrate from the last exceptional point to the endpoint. The absolute difference quotient is bounded by the supremum of the next derivative on the intervening part. This tends to zero. Induction gives smoothness of all orders.
+
+\run{A change of row direction.} Let $f(s)=|s|$, $V_*=0$, and $g(s)=\exp(-1/s^2)$ off zero with $g(0)=0$. On the two sides the inverse labels are $\xi/(1+\eta)$ and $\xi/(1-\eta)$, respectively. All derivatives in the test vanish in the limit. The layout is smooth although its row direction has a corner as a function of the label. Insisting on smooth $f$ here would lose the drawing in these axes.
+
+\run{The freedom in the drawing.} For a fixed cut with fixed axes, two smooth constructions give the same unoriented layout exactly when they give the same $V$ on the cut. Equivalently their starting slopes and the functions $g,gf$ coincide there. In fact the row directions are then fixed on $g\ne0$, and on gaps the integrated slope is constant. The sign choice has already been removed by orienting every fiber upward.
+
+\subsection{Smooth data on a diameter}
+Is it enough to check the two components of the slope along the diameter? The derivative in the other direction supplies an obstruction. At $\eta=0$,
+\[
+ \partial_\xi V=(gf,g),\qquad \partial_\eta V=(-gf^2,-gf).
+\]
+The extra factor of $f$ in the first component can matter, even if the first pair vanishes to every order at the join.
+
+Here is an example in dimensionless coordinates. Center disjoint intervals at $s_j=2^{-j}$ with radii $r_j=s_j/8$, $j=1,2,\ldots$. In each write $t=s-s_j$, $h_j=\exp(-1/r_j^2)$. Pick smooth cutoff functions $\chi_{\rm b},\psi$ supported in $(-1,1)$, with $\chi_{\rm b}=1$ near zero and $\psi=1$ on the support of $\chi_{\rm b}$. Use
+\[
+ g=\chi_{\rm b}(t/r_j)h_j(t^2+h_j^2),\qquad
+ f=\psi(t/r_j)\,\frac{h_j^3}{t^2+h_j^2}
+\]
+and set both functions to zero elsewhere. The rounded peak in $f$ has width and height of order $h_j$. Its derivative is bounded independently of $j$ by rescaling $t=h_j u$, and differentiation of the cutoff costs only a bounded multiple of $h_j/r_j$. This gives a Lipschitz function across the gaps and at zero. Both $g$ and $gf=\chi_{\rm b}(t/r_j)h_j^4$ are smooth and flat at zero since each fixed derivative costs at most a fixed power of $1/r_j$ against exponential decay.
+
+Nevertheless, near each center on the diameter,
+\[
+ \partial_\eta V_1=-\frac{h_j^7}{t^2+h_j^2},
+ \qquad
+ \partial_\xi^6\partial_\eta V_1(s_j,0)=\frac{720}{h_j}.
+\]
+Thus even seven continuous derivatives of the drawing are impossible near zero. This is why the join test follows the slope across the rows as well as along the diameter.
+
+The rows have given us every equilibrium with both zero bending and zero spreading. What if we keep only the second requirement? This brings us back to the flow of an incompressible fluid.

@@ -1,0 +1,31 @@
+\clearpage
+\crumb{Reading the appendices}
+\section*{Reading the appendices}\label{app:guide}
+\addcontentsline{toc}{section}{Reading the appendices}
+Each group returns to a construction in the text. Start with the question about the drawing. The letters lead to the arguments needed to settle it.
+
+\run{The turned cylinder, Section~\ref{sec:fam5}.} How can a placement with two equal stretches still restrict the inclination of a fiber? \appFull{A} shows that two readings on a sheet cannot vary independently. \appFull{B} uses neighboring sheets to decide which inclinations remain. For the meridian drawing of \fg{meridian5}, go directly to \appFull{C} to see why adding a circumferential component can destroy equilibrium.
+
+\run{The normal section of a bundle, Sections~\ref{sec:nospread} and~\ref{sec:noshear}.} Fix its area. \appFull{D} finds the rigid motion on a pressure surface and recovers the cylindrical bands. \appFull{E} constructs the variable-curvature family, including the straight fiber at a pressure saddle. Here the unit-speed Euler pressure is $-p$ up to a constant. Fix the shape instead, allowing a change of scale. \appFull{F} rules out simultaneous spreading and twist.
+
+\run{Two similarities, Sections~\ref{sec:twosheets} and~\ref{sec:twocones}.} What can we prescribe when traction no longer determines a nearby inclination smoothly? For a spiral sheet use \appFull{G}. For a cone start with \appFull{H}. Where even the entire Taylor series leaves a choice, \appFull{I} determines on which side we can change the drawing and by how much.
+
+\run{One similarity, Sections~\ref{sec:prescribed}--\ref{sec:neighborone}.} To prescribe readings at one mark and exclude a second motion use \appFull{J}. For recovering the fibers and testing a change of path use \appFull{K}. Sections~\ref{sec:rateproof} and~\ref{sec:graphproof} explain the two rates of decay. For the flux prescription of \fg{rimdesign} go to \appFull{L}. There the points at which we prescribe the twist move as we solve for the fibers.
+
+\run{A calculation used in several arguments.} Let $f$ be a scalar reading and let $V,W$ be two smooth vector fields. Write $Vf=\D_V f$ and $V(Wf)=\D_V(\D_W f)$. In taking the second reading we must allow the first direction to turn. In the convention of Section~\ref{sec:circuit},
+\[
+       V(Wf)-W(Vf)=[V,W]f,\qquad [V,W]=\D_V W-\D_W V .
+\]
+Indeed the second derivatives of $f$ in Cartesian coordinates cancel in pairs. For example, at radius $r>0$ take $V=e_r$ and $W=e_\theta$. The angle changes at the rate $1/r$ per unit arc length. Thus
+\[
+       V(Wf)-W(Vf)=
+       \partial_r(r^{-1}\partial_\theta f)-r^{-1}\partial_\theta\partial_r f
+       =-r^{-1}Wf .
+\]
+When equilibrium supplies both directional derivatives, this identity tests whether they can belong to one field.
+
+Try this test on the two arcs of \fg{circulation}. Ask whether a force with radial component $a(r)$ and circumferential component $b(r)$ has a potential $f$. We would need $Vf=a(r)$ and $Wf=b(r)$. The test gives
+\[
+                 b'(r)-0=-b(r)/r,\qquad (r b(r))'=0 .
+\]
+Thus the work per unit angle must be the same on both arcs. This recovers the first condition of Lemma~\ref{lem:cyl}. A nonzero constant force component around the circles fails even on a narrow sector. A component inversely proportional to radius passes this test. In the proofs that follow the directions themselves can be unknown, so the same calculation can restrict the drawing.

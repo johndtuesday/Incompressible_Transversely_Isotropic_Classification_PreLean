@@ -1,0 +1,423 @@
+\clearpage
+\part{Rigid placements and the Euclidean geometry problem}\label{part:line}
+\crumb{A layout on an unmoved body}
+Remove the last restriction on the spiral of Section~\ref{sec:pressure}. What could we draw if the direction were free to vary in all three coordinates? Theorem~\ref{thm:disk} gives a starting point for every such drawing. We shall see how much harder it is to foresee the shape of a fiber from the data on the disk.
+
+\section{The line field and its potential}\label{sec:field}
+\subsection{The Euclidean problem}
+Remove the rigid motion as in Proposition~\ref{prop:one}. The configurations now coincide. Write $\X=(x,y,z)$ with fixed unit axes $e_x,e_y,e_z$. The strain readings are $X=Y=3$. On a ball choose one of the two smooth unit arrows $N$ along the line at each point. Recall the line projector $P_N=N\ot N$. Our one experiment is $W=s/2$. Its elastic stress is $P_N$ in the chosen stress unit. The pressure force must cancel the divergence of this tensor.
+\begin{quote}\color{navy}\noindent\textbf{The Euclidean question.}
+\emph{Which arrangements of lines in a ball have the property that the divergence of the projection onto the lines is a gradient?}
+\end{quote}
+In symbols we seek
+\begin{equation}\label{eq:Euclidean}
+             |N|=1,\qquad \divx P_N=\grad p .
+\end{equation}
+Here $p$ is the potential for the elastic force in this experiment. Equation \eqref{eq:lawpressure} supplies the pressure $\pi_W$ for any law. Reversing the arrows leaves $P_N$ and the equation for $p$ unchanged.
+
+For an existing drawing $\curl\divx P_N=0$ is a complete local test. To construct a drawing it pays to keep $p$ and solve the first-order system \eqref{eq:Euclidean}.
+
+\subsection{The Cauchy problem}
+On an open disk as in Figure~\ref{fig:ballsection} choose a unit normal $\nu$. Prescribe the line at each point with an inclination less than $45^\circ$ to the normal line. Choose the lift $N_0$ pointing towards $\nu$ and prescribe a scalar function $p_0$. Thus
+\[
+                 N_0\cdot\nu>1/\sqrt2 .
+\]
+By Theorem~\ref{thm:disk} arbitrary smooth choices give a unique smooth solution locally on both sides of the disk, with those traces. Adding one constant to $p_0$ changes no fiber. Every local solution admits such a cut. The theorem gives no guarantee of reaching the far face of a specimen.
+
+With $N$ known, the fiber through $\X_0$ has the arc length parametrization
+\[
+                  \X(0)=\X_0,\qquad \X'(\ell)=N(\X(\ell)).
+\]
+Both $\ell$ and the distance from the disk measure lengths. The particles stay in place. Distinguish two ways of reading a horizontal cut. We may look directly above a fixed site on the disk, or find where the fiber from that site pierces the cut. The two arrows need not agree.
+
+\input{sections/05a_numerical}
+\section{Geometry of a fiber and its neighbors}\label{sec:measurements}\crumb{Bending and spreading}
+\subsection{Bending}
+Move a short distance along the fiber. Its tangent changes at the rate
+\[
+                   b=\D_N N=\X''(\ell),\qquad b\cdot N=0 .
+\]
+The vector $b$ measures \emph{bending}. Where $b\ne0$ the radius of curvature is $1/|b|$. Reversing the sense in which we trace the curve preserves its curvature vector. A fiber is straight on an interval precisely when $b$ vanishes all along that interval.
+
+\subsection{Spreading}
+Now follow a small bundle of neighboring fibers. At a marked particle cut the bundle normally to its central fiber. Carry two infinitesimal sides $u,v$ of unit initial length along the bundle by equal arc lengths. If $\Phi_\ell$ denotes this motion along the arrows, the carried sides $u_\ell=\D\Phi_\ell u$ and $v_\ell=\D\Phi_\ell v$ have initial derivatives $\D_uN,\D_vN$ by differentiation of the curve equation.
+
+Take $u,v,N$ initially right handed and orthonormal. Measure the area projected onto the plane perpendicular to the central fiber by $A=(u_\ell\times v_\ell)\cdot N$. At the mark,
+\[
+        \frac{A'}{A}=u\cdot\D_uN+v\cdot\D_vN=\divx N=:\sigma .
+\]
+Indeed $A=1$ there and $N\cdot\D_NN=0$. The same relative rate holds at every section. To see this even if the carried sides have tilted, add multiples of $N$ to them to make them perpendicular at that section. This leaves the triple product unchanged along the bundle since $\D\Phi_\ell N(\X_0)=N(\X(\ell))$. A constant change of basis in the two sides multiplies both $A$ and $A'$ by the same determinant. The scalar $\sigma$ is the \emph{spreading} in the chosen sense. We reserve $\sigma_W$ for the stress.
+
+\readmark{fig:bundle}\plate[.95]{bundle}{Bending and spreading on a sector. The arrows at the gold particle resolve the force of the unit dyad. The end cuts on the right are perpendicular to the radial fibers. For a layer of fixed height the area between rays is proportional to the radius.}
+
+\subsection{Two components of the force}
+The product rule gives an orthogonal resolution,
+\begin{equation}\label{eq:components}
+      \grad p=b+\sigma N,\qquad \D_Np=\sigma,\qquad
+                   (\unit-P_N)\grad p=b .
+\end{equation}
+In the middle panel of \fg{bundle} the two oblique arrows add to the vertical one. In the outer panels a single contribution supplies the entire force. Thus pressure variation along a fiber measures spreading. Variation across it measures bending. In particular $Ae^{-p}$ is constant along an infinitesimal bundle. At zero spreading $p$ is constant along each fiber, but it may differ from one fiber to another.
+
+\crumb{Twist and shear}
+\subsection{The transverse derivative}
+At a particle let $E=N^\perp$ be the plane of steps perpendicular to $N$. Write $I_E$ for its identity map. Displace the particle a distance $\epsilon$ in a unit direction $w$ of this plane. Translate the neighboring arrow back for comparison. Its difference from the first arrow is $\epsilon Lw+o(\epsilon)$, where
+\[
+               Lw=\D_wN,\quad w\in E .
+\]
+Since the arrows have unit length, $L$ takes values in $E$. In particular this measurement requires no surface with normal $N$.
+
+Let $Jw=N\times w$ be the positive quarter turn in $E$. The trace of $L$ is $\sigma$. In an oriented orthonormal basis $u,v=Ju$ of $E$, put
+\[
+       \tau=v\cdot\D_u N-u\cdot\D_vN=N\cdot\curl N,\qquad
+       S=\tfrac12(L+L\T)-\tfrac{\sigma}{2}I_E .
+\]
+The scalar $\tau$ is the \emph{twist} of the direction. The trace-free symmetric map $S$ measures \emph{shear} of the drawing. This describes the relative directions of fibers even in an unstrained body. Taking the transpose in the plane gives
+\begin{equation}\label{eq:parts}
+              L=\underbrace{\tfrac{\sigma}{2}I_E}_{\text{spreading}}
+                  +\underbrace{S}_{\text{shear}}
+                  +\underbrace{\tfrac{\tau}{2}J}_{\text{twist}} .
+\end{equation}
+Thus the rotation rate of the skew part is half the twist. The eigenvalues of $S$ are opposite. A small circle of neighboring particles distinguishes these three effects to first order. One part changes both radii equally, one stretches along a diameter and shortens along its perpendicular, and one turns the marks on the circle.
+
+Compare the top right mark in the three panels of \fg{transverse}. The difference from the central arrow points radially outward, down and to the right, or up and to the left, respectively.
+
+\readmark{fig:transverse}\begin{figure}[!b]\recordfloat{fig:transverse}\centering\input{figures/normal_measurements}
+\caption{The three contributions to the difference of two nearby arrows. Here $N$ points toward us. At the same nine marks we plot the differences on a common scale, with $a>0$. In the middle panel the two diagonal entries are $a,-a$ and the other entries are zero.}\label{fig:transverse}\end{figure}
+
+\run{The complete first derivative.} For any step $w$, writing $\Pi=\unit-P_N$ gives
+\[
+             \D_wN=(w\cdot N)b+L(\Pi w),\qquad
+             \curl N=\tau N+N\times b .
+\]
+The second equality follows by resolving the curl in $u,v,N$. Thus zero twist still allows a transverse curl when the fibers bend. Together $b,\sigma,\tau,S$ account for $2+1+1+2$ scalar components, each with units of inverse length. Reversing the lift leaves $b$ and $\tau$ unchanged and reverses $\sigma,S,J$. All four vanishing conditions belong to the unoriented layout.
+
+
+\crumb{A circuit across straight fibers}
+\subsection{A circuit in the perpendicular planes}\label{sec:circuit}
+Try to take four short steps within the assigned planes. Extend $u,v$ above to smooth orthonormal fields in those planes. Follow $u,v,-u,-v$ in order for distances $a,d,a,d$. The mixed displacement is $ad[u,v]$, using $[u,v]=\D_u v-\D_v u$ as in \cite[\S6.2]{Evans}. Indeed the two cross terms obtained by taking the steps in opposite orders are $ad\D_u v$ and $ad\D_v u$. The end displacement vanishes if either length is zero, so the error after the mixed term is $O(|ad|(|a|+|d|))$. Its leading normal component is given by
+\[
+                 N\cdot[u,v]= -v\cdot\D_uN+u\cdot\D_vN=-\tau .
+\]
+For tangent planes to a surface the bracket must be tangent. A nonzero twist therefore prevents us from fitting the perpendicular planes together into surfaces.
+
+\run{An equilibrium example.} Draw straight lines in each plane $x=\text{constant}$, choosing the slope anew in each plane. For a constant $k$ use
+\begin{equation}\label{eq:stack}
+         N=\frac{(0,-kx,1)}{\sqrt{1+k^2x^2}},\qquad p=0 .
+\end{equation}
+Every fiber is straight and $\divx N=0$, so the force vanishes. Nevertheless $\tau=-k/(1+k^2x^2)$. The planes perpendicular to the fibers prescribe $\dd z=kx\,\dd y$. The exact circuit in Figure~\ref{fig:transloop} uses coordinate steps, without normalizing their lengths.
+\readmark{fig:transloop}\begin{figure}[!b]\recordfloat{fig:transloop}\centering\input{figures/twist_circuit}
+\caption{The same projected rectangle, first with $k=0$ and then with $k>0$. Advance by $a$ in $x$, then by $d$ in $y$, and return in the same coordinate order. Only the second leg gains height. The gap $kad$ at the origin is $-\tau ad$ there.}\label{fig:transloop}\end{figure}
+
+\run{Untwisted fibers.} For a solution we can also establish sufficiency of zero twist for the existence of perpendicular surfaces directly. Equations \eqref{eq:components} and \eqref{eq:parts} and the curl formula give
+\begin{equation}\label{eq:weighted}
+     \curl(e^pN)=e^p(\grad p\times N+\curl N)=\tau e^pN,
+     \qquad \divx(e^{-p}N)=0 .
+\end{equation}
+If $\tau$ vanishes on the ball, $e^pN$ is a gradient there. Its potential has nonvanishing gradient and its levels give the desired surfaces. A zero at a single particle does not suffice.
+
+\section{The information in the Cauchy data}\label{sec:designcuts}\crumb{The information in the Cauchy data}
+\subsection{The curvature at a crossing}
+To see what the disk theorem supplies, mark a plane section of a specimen. Prescribe $N_0=e_z$ on the disk $z=0$. At every crossing the two derivatives along the disk vanish. Hence $L=0$ there. By \eqref{eq:components},
+\begin{equation}\label{eq:entry}
+    \partial_z p=0,\qquad
+    \partial_z N=b=(\partial_xp_0,\partial_yp_0,0)
+                  \qquad\text{on the disk}.
+\end{equation}
+In particular two layouts can have the same crossings and the same directions at every crossing but depart with different curvatures.
+
+\run{A test on the data.} Suppose we specify the initial bending vector $B_1 e_x+B_2 e_y$. Which smooth prescriptions are possible? Precisely those satisfying
+\[
+                      \partial_x B_2=\partial_y B_1 .
+\]
+Necessity follows from \eqref{eq:entry}. For sufficiency integrate the planar field on the disk to get $p_0$ up to a constant. Theorem~\ref{thm:disk} then gives a unique local layout. For example, a prescription proportional to $(x,y)$ works. One proportional to $(-y,x)$ with a nonzero constant of proportionality fails. This test can be applied before solving the three-dimensional problem.
+
+\subsection{An explicit drawing through the thickness}
+Take $p_0=\beta y$ with $\beta$ a constant of inverse length. For $\beta=0$ the vertical layout with constant potential works. For $\beta\ne0$ try an inclination $\psi$ depending only on height and write
+\[
+        N=(0,\sin\psi,\cos\psi),\qquad p=\beta y+f(z).
+\]
+The last column of $P_N$ is $(0,\sin\psi\cos\psi,\cos^2\psi)\T$. Only this column contributes to its divergence. Consequently
+\[
+              (\sin\psi\cos\psi)'=\beta,\qquad
+              f'=(\cos^2\psi)' .
+\]
+The initial values select a smooth branch near the disk,
+\begin{equation}\label{eq:entryangle}
+    \psi=\tfrac12\arcsin(2\beta z),\qquad p=\beta y-\sin^2\psi .
+\end{equation}
+Uniqueness in Theorem~\ref{thm:disk} shows that this is the solution for the prescribed data. The assumption made in finding it imposes no further restriction on the answer.
+
+For the fiber entering at $(x_0,y_0,0)$ use $\dd y/\dd z=\tan\psi$ and $\beta\,\dd z=\cos(2\psi)\dd\psi$. The drawing is
+\begin{equation}\label{eq:toolpath}
+  \boxed{\quad x=x_0,\qquad
+  y=y_0+\frac{\log(\cos\psi)+\sin^2\psi}{\beta},\qquad
+  z=\frac{\sin\psi\cos\psi}{\beta},\quad |\psi|<\frac{\pi}{4} .\quad}
+\end{equation}
+A section at any permitted height now requires just one offset for all its marks. We can locate every fiber without a spatial integration.
+
+\crumb{Data, tests and explicit drawings}
+Figure~\ref{fig:offsets} compares two solutions at the same crossings. Even knowing the directions at all these points does not determine the picture.
+\readmark{fig:offsets}\begin{figure}[!b]\recordfloat{fig:offsets}\centering
+\includegraphics[width=.98\linewidth]{figures/offsets.pdf}
+\caption{Two choices of $p_0$ for exactly the same normal crossings. The views are in a plane $x=x_0$. The dark points in the two views have identical positions and tangents. The gold fiber reaches the upper cut $z=H>0$ at different positions. In the right drawing $\beta>0$ and the dashed lines are levels of $p$.}\label{fig:offsets}\end{figure}
+
+\subsection{Three kinds of answers to a design question}
+\run{A parametrization by data.} The line and potential on a positive disk parametrize every local layout. The parameters are two direction coordinates and one scalar function up to a constant. The theorem supplies existence, uniqueness, and coverage. It does not tell us which of these choices will give no spreading throughout the material.
+
+\run{A condition on the data or on the solution.} The initial bending test \eqref{eq:entry} uses only data on the section. In contrast, testing for zero spreading on the section alone can be misleading. For \eqref{eq:entryangle},
+\[
+              \sigma=-\sin\psi\,\psi'=
+              -\frac{\beta\sin\psi}{\cos(2\psi)} .
+\]
+It vanishes at every crossing and, for $\beta\ne0$, at no neighboring height. To substitute a test on the section for a condition on the completed layout we need a proof of persistence.
+
+\run{An explicit parametrization of the full family.} Equation \eqref{eq:toolpath} draws the fibers directly for a particular choice of traces. Even a long list of such examples would leave the designer wondering what other possibilities there might be. For comparison, consider the wider hole in Section~\ref{sec:widechoices}. After the layer calculation there were just two alternatives. One needed no parameters. The other allowed an arbitrary smooth angle as a function of radius. The converse let us choose freely within the list, and necessity told us when we had reached its end.
+
+There is a similar distinction even for the unmoved sector. If we insist that the lines be horizontal with inclination depending only on radius, the last calculation in Section~\ref{sec:pressure} gives \emph{all} choices by two constants and the choice of a smooth angle branch. Our present interest is in requirements that can be stated without first choosing cylinders or even an axis. For each we want to know how close we can come to this third kind of answer.
+
+\section{Families of layouts for materials design}\label{sec:designfamilies}\crumb{Families of layouts for materials design}
+\subsection{Geometric choices and their consequences}
+An admissible layout can be quite unsuitable for manufacture. Imagine changing the direction at a few points of a section and having to solve a differential equation to see what the fibers have become on the other side. We would prefer to change a dimension of the drawing itself, perhaps the rise of a helix in one turn, and see the whole new layout immediately. If equilibrium and a desired geometric property are built into every choice, we can explore the remaining choices for their suitability. A limit on the curvature of a fiber or a requirement on the spacing of actual tows would be additional design information.
+
+\run{No bending.} Vanishing curvature fixes the shape of each individual path. Equilibrium restricts how we can arrange those paths next to one another. In a plane label crossings of the $x$ axis by $a$ and put
+\[
+                 x=a+y f(a),\qquad z=z_0 .
+\]
+Copy the drawing at every height $z_0$. Use a box on which $1+y f'(a)>0$. The unit vector $(f(a),1,0)/\sqrt{1+f(a)^2}$ has zero bending since $a$ is constant along a fiber. Implicit differentiation gives
+\[
+          \sigma=\frac{f'(a)}{\sqrt{1+f(a)^2}\,(1+y f'(a))}.
+\]
+For $f=0$ the force vanishes. For $f(a)=c a$, $c\ne0$, the lines are radii from $(0,-1/c)$ in each plane. The logarithm of distance from the common axis, relative to a fixed distance, gives the potential. Try $f(a)=a^2$ in the same length units. At the origin $\sigma=0$ and $\partial_x\sigma=2$. Thus $\curl(\sigma N)$ has third component two there. No pressure can balance this choice.
+
+A test at one particle suffices to reject the last example. To see the derivative in that test, at $y=0$ the second component of $\sigma N$ is $f'(x)/(1+f(x)^2)$. Its $x$ derivative is two at zero for $f(x)=x^2$. The first component vanishes along $x=0$, so the other derivative in the curl is zero.
+
+\readmark{fig:straightchoices}\plate[.96]{straightchoices}{Three arrangements with no bending. The points label the same crossings. Translating the center of the fan gives new equilibrated drawings. Changing the slopes independently can destroy equilibrium even though every fiber still has zero curvature.}
+
+We can choose the center of the fan. We also have the very different freedom in \eqref{eq:stack}, where the direction varies across parallel planes. In fact the slope $-kx$ there can be replaced by any smooth function of $x$. Which other freedoms, if any, must a complete parametrization with no bending include?
+
+\crumb{One helix and its neighbors}
+\subsection{No spreading, no twist, and no shear}
+Choose an axis and a reference cylinder of radius $r_*>0$. Draw a helix of signed rise $H_*$ per turn on it. Let $H(r)$ be the rise per turn we will use on a nearby cylinder of radius $r$. Write $h(r)=H(r)/(2\pi)$, and define $\eta$ by $\tan\eta=h(r)/r$, $|\eta|<\pi/2$. The paths and their unit tangent are
+\begin{equation}\label{eq:lead}
+       r=r_0,\qquad z=z_0+h(r_0)(\theta-\theta_0),\qquad
+       N=\cos\eta\,e_\theta+\sin\eta\,e_z .
+\end{equation}
+For every smooth choice we have
+\[
+        \sigma=0,\qquad b=-\frac{\cos^2\eta}{r}e_r,\qquad
+        p=-\int_{r_*}^r\frac{\cos^2\eta(s)}{s}\,\dd s .
+\]
+The integral supplies a pressure after the drawing is known. It does not enter the fiber paths.
+
+How do we remove twist or shear? Use the transverse basis $u=e_r$, $v=N\times u=\sin\eta\,e_\theta-\cos\eta\,e_z$. The radial derivative gives $Lu=-\eta'v$ and the turning of $e_\theta$ gives $Lv=-(\sin\eta\cos\eta/r)u$. Thus
+\[
+ \tau=\frac{\sin\eta\cos\eta}{r}-\eta'
+       =\frac{2h-rh'}{r^2+h^2},\qquad
+  2\,v\cdot Su=-\frac{\sin\eta\cos\eta}{r}-\eta'
+       =-\frac{rh'}{r^2+h^2}.
+\]
+Both diagonal entries of $S$ vanish. With the gold helix fixed, two very simple choices now present themselves,
+\[
+     \boxed{\quad H(r)=H_*(r/r_*)^2\quad\text{for no twist},\qquad
+                 H(r)=H_*\quad\text{for no shear}.\quad}
+\]
+\readmark{fig:leads}\lowplate[.95]{leads}{The same gold helix on the cylinder $r=r_*$, with two choices of neighbors. Dots mark the starts of the turns. Here $H_*/r_*=1.65$. The neighbors have radii $0.62r_*$ and $1.38r_*$. Both layouts have no spreading.}
+
+Follow the dots to the right-hand graph of \fg{leads}. The curves meet at the marked radius. Both drawings agree in direction and bending along the gold helix. Its radius of curvature is $r_*+H_*^2/(4\pi^2 r_*)$ in both. A measurement along that fiber alone could not distinguish them. One needs a transverse step. In the first drawing the neighboring turns rise by different amounts, and in the second the neighbors keep pace.
+
+The axis, $r_*$, and $H_*$ are free geometric choices. These calculations assumed coaxial helices from the outset. For an exhaustive answer we must ask what is possible \emph{before} prescribing the shapes of the fibers or their supporting surfaces.
+
+\section{The same geometry in fluid mechanics}\label{sec:euler}\crumb{The same geometry in fluid mechanics}
+\subsection{Velocity along the fibers}
+Choose one sense along the material lines and imagine a fluid flowing along the fibers. The solid remains at rest. Write $U$ for fluid velocity, $\rho>0$ for density, and $P$ for fluid pressure. Keep $p$ for the normalized solid experiment. We use nondimensional variables. In a steady flow of an inviscid fluid without body forces, conservation of mass and momentum give the Euler equations~\cite{Baro},
+\begin{equation}\label{eq:fluid}
+     \divx(\rho U)=0,\qquad \divx(\rho U\ot U)+\grad P=0 .
+\end{equation}
+Our geometric equation already has the second form if $\rho U\ot U=P_N$ and $P=-p$. Can we satisfy the first as well?
+
+There is a reason for allowing the speed to vary. At unit speed a bundle whose area increases needs a compensating change in density to conserve mass. But changing density alone would change the momentum flux. Let $U=V N$, $V>0$. Preserving the unit dyad requires $\rho V^2=1$. We would then have $\rho V=1/V$. Since $Ae^{-p}$ is constant along the bundle, a natural choice is
+\begin{equation}\label{eq:dictionary}
+ V=e^p,\qquad U=e^p N,\qquad \rho=e^{-2p},\qquad
+                   P=\tfrac12\log\rho=-p .
+\end{equation}
+Indeed the mass equation is exactly the second identity in \eqref{eq:weighted}.
+
+\readmark{fig:streamtube}\plate[.96]{streamtube}{A radial bundle of fixed height at $r=R_*$ and $r=2R_*$. The velocity vectors double in length. The density falls to a quarter and the mass passing through each cut per unit time is the same. The gold arcs mark the two cuts.}
+
+Take $N=e_r$, $p=\log(r/R_*)$ in a cylindrical sector. The fibers have no bending, yet the fluid accelerates. With $V=r/R_*$,
+\[
+           \rho\,\D_U U=\rho V V'e_r=\frac1r e_r=-\grad P .
+\]
+At the second gold cut in \fg{streamtube} the flux per unit area has halved. The area has doubled, so the total flux is unchanged. This accelerating flow and the elastic force of a spread of radial fibers use precisely the same tensor divergence. The pressure signs differ because the momentum flux is transported by the flow, whereas the elastic stress acts across a cut.
+
+\crumb{The logotropic and incompressible flows}
+\subsection{The pressure law and the disk angle}
+A pressure prescribed as a function of density is called barotropic. A logarithmic law $P=A_0\log(\rho/\rho_*)$ is called \emph{logotropic}~\cite{Log}. We use $A_0=1/2$ and $\rho_*=1$ in our units. The sound speed $c_s$ is given by $c_s^2=P'(\rho)$, and the local Mach number is the ratio $|U|/c_s$. To see the speed, write $t$ for time and $\delta\rho,\delta U$ for small disturbances of a uniform state at rest. The linearized conservation laws give $\partial_t \delta\rho+\rho\,\divx\delta U=0$ and $\rho\,\partial_t\delta U+P'(\rho)\grad\delta\rho=0$. Eliminating $\delta U$ gives the wave equation at this speed.
+
+\begin{proposition}[Steady logotropic flow]\label{prop:log}
+Smooth solutions $(N,p)$ of \eqref{eq:Euclidean} with a chosen lift and potential correspond by \eqref{eq:dictionary} to smooth positive-density solutions of \eqref{eq:fluid} with $P=\tfrac12\log\rho$ and Mach number $\sqrt2$ everywhere.
+\end{proposition}
+\begin{proof}
+The two conservation laws were checked above. Since $P'(\rho)=1/(2\rho)$ and $|U|^2=1/\rho$, the squared Mach number is two. Conversely this Mach number gives $\rho |U|^2=1$. Set $N=\sqrt\rho\,U$ and $p=-\tfrac12\log\rho$. Then $|N|=1$ and the momentum equation is precisely \eqref{eq:Euclidean}. These formulas invert \eqref{eq:dictionary}.
+\end{proof}
+
+Reversing a lift reverses the flow. Changing $p$ by $c$ multiplies $U$ by $e^c$, multiplies $\rho$ by $e^{-2c}$, and subtracts $c$ from $P$. Fixing an actual fluid state requires these choices. A material line does not.
+
+\run{The angle of the cut.} The positive sign for the lift on the disk gives a particularly simple translation of \eqref{eq:positive},
+\[
+                N\cdot\nu>1/\sqrt2
+                \quad\Longleftrightarrow\quad U\cdot\nu>c_s .
+\]
+Thus the normal component of the flow is supersonic. The two ways in which the normal matrix in Section~\ref{sec:disk} becomes singular are zero normal flow and sonic normal flow in either sense. A nonzero subsonic normal component avoids both singularities. The smooth theorem for arbitrary data still uses the strict positive cone.
+
+\subsection{A second flow when there is no spreading}
+If $\sigma=0$, we may instead take constant density one, velocity $N$, and fluid pressure $\widehat P=-p$. We then have exactly the steady incompressible Euler equations~\cite{Hunter},
+\[
+              \divx N=0,\qquad \D_NN=-\grad\widehat P .
+\]
+Conversely every such flow of unit speed gives a layout with no spreading. Now the pressure enforces the divergence constraint. It is not prescribed by density. On circular fibers the unit-speed flow has an inward acceleration and $\widehat P=\log(r/R_*)$. The logotropic flow on those same circles has speed $R_*/r$.
+
+
+\run{Vorticity along the fibers.} The vorticity of a fluid is the curl of its velocity. For the logotropic flow \eqref{eq:weighted} gives $\curl U=\tau U$. The divergence of this curl vanishes, so $\D_N\tau+2\sigma\tau=0$ since $\D_Np=\sigma$. We have obtained a scalar that can be read anywhere along the fiber,
+\[
+                         \D_N(\tau e^{2p})=0 .
+\]
+Thus a zero of twist persists along a fiber. It need not persist across neighboring fibers. The two roles of a zero are already different for the field in \eqref{eq:stack} with $-kx$ replaced by $x^2$.
+
+\section{Similarities of a material layout}\label{sec:carry}\crumb{Similarities of a material layout}
+\subsection{Copies of a drawing}
+Instead of specifying a local rate, we might require that one piece of a drawing determine the drawing elsewhere. A translated copy of a plane profile could supply the layout along an extrusion. A rotated copy of a meridian could supply it around a tube. We may also wish to change the size of a pattern as we repeat it. Which such operations can we combine, and what freedom remains in the part of the drawing we must still specify?
+
+A direct Euclidean similarity in our single configuration is a map
+\[
+            g(\X)=d+\lambda Q\X,\qquad
+            \lambda>0,\qquad Q\T Q=\unit,\quad\det Q=1 .
+\]
+The vector $d$ translates, the factor $\lambda$ scales, and the rotation $Q$ turns the drawing. The material placement is still the identity. In particular $\lambda$ need not be one. We say the layout is carried into itself if
+\begin{equation}\label{eq:transportP}
+                 P_N(g(\X))=Q P_N(\X)Q\T
+\end{equation}
+on the patch under comparison. The scale factor drops out in normalizing a tangent. The line at the new point must coincide with the carried line. It need not belong to the same fiber.
+
+\subsection{Infinitesimal similarities}
+Let $g_t(\X)=d_t+\lambda_t Q_t\X$ depend smoothly on $t$, with $g_0(\X)=\X$ and $g_{s+t}=g_s\circ g_t$. This is a local one-parameter group. Restrict the neighborhood and parameter interval as needed. The sign in $N(g_t(\X))=\pm Q_tN(\X)$ is positive by continuity from $t=0$. Differentiating the similarity and the lift at zero gives
+\begin{equation}\label{eq:infinitesimal}
+       K(\X)=v+\gamma \X+\omega\times \X,\qquad
+                       \D_K N=\omega\times N .
+\end{equation}
+Here $v=d'_0$, $\gamma=\lambda'_0$ is the relative rate of change of length, and $Q'_0$ is skew (its transpose equals its negative) by orthogonality. The constant vector $\omega$ represents that skew map by a cross product. The parameter $t$ labels comparisons of the layout. Their initial velocity field $K$ is the \emph{generator}.
+
+Conversely put $\Omega w=\omega\times w$ and solve $g'_t=K(g_t)$ with $g_0(\X)=\X$. Its derivative in $\X$ is $e^{\gamma t}Q_t$ with $Q_t=e^{t\Omega}$. Along the resulting curves,
+\[
+  \frac{\dd}{\dd t}\{Q_t\T N(g_t(\X))\}
+              =Q_t\T(\D_KN-\Omega N)(g_t(\X)) .
+\]
+Thus \eqref{eq:infinitesimal} gives precisely the continuous carrying condition. This is the single-line version of the comparison used for the monoclinic frame~\cite{Mono}. There is no second marked direction in the perpendicular plane.
+
+\run{Orbits and fibers.} A trajectory of $K$ is an \emph{orbit}. A trajectory of $N$ is a fiber. An orbit with nonzero velocity follows a fiber only where the velocity is parallel to the line. For example, translating the gold spiral vertically moves it through a stack of different spirals.
+
+\crumb{Similarity orbits and the pressure}
+\subsection{Five types of nonzero generator}
+For $\gamma=0$ and $\omega=0$ we have a translation. If $\gamma=0$ and $\omega\ne0$, shift the origin to remove the part of $v$ perpendicular to $\omega$. Indeed $\Omega$ maps that plane invertibly onto itself. What remains is rotation about an axis, possibly accompanied by translation along it. With nonzero axial velocity the motion is a screw.
+
+For $\gamma\ne0$ the matrix $\gamma\unit+\Omega$ is invertible since its determinant is $\gamma(\gamma^2+|\omega|^2)$. Move the origin to the unique zero of $K$. The motion becomes $\X\mapsto e^{\gamma t}Q_t\X$. It is a dilation or a rotation combined with a dilation. In the latter case take cylindrical coordinates about the rotation axis. With $\omega=\omega_z e_z$ we have
+\[
+           r=r_0e^{\gamma t},\qquad
+           \theta=\theta_0+\omega_z t,\qquad z=z_0 e^{\gamma t}.
+\]
+Off the axis the orbit stays at constant $z/r$. Its horizontal projection is a logarithmic spiral. If the neighborhood contains the fixed point, the carrying equation must hold there too.
+
+Read the top row of \fg{motions} starting at the gold dots. The curves record where the same comparison takes a mark as we increase $t$. In the third panel the axial advance per turn is constant. In the last panel even the radius changes from turn to turn. A fluid mechanician can view these as paths along which to compare the pattern at different positions or scales. What happens to the pressure in making that comparison?
+
+\subsection{The pressure accompanying a similarity}
+Differentiate \eqref{eq:transportP} in space. The divergence at the image is $\lambda^{-1}Q$ times the original divergence. For an equilibrated layout the chain rule therefore gives
+\[
+     \grad(p\circ g)=\lambda Q\T\grad p(g(\X))=\grad p(\X).
+\]
+On a connected comparison patch $p\circ g-p$ is constant. For a local group these constants add under composition and depend smoothly on $t$. Hence
+\begin{equation}\label{eq:drift}
+                  p(g_t(\X))=p(\X)+t c_K,\qquad
+                  \D_Kp=c_K .
+\end{equation}
+Changing the arbitrary additive constant of $p$ does not change $c_K$. A fixed point forces $c_K=0$. On the other hand the gold spiral has $p=\theta$ locally and unit angular rotation gives $c_K=1$. We may compare two sectors without continuing this potential around a whole circle.
+
+The fluid variables remember this constant. Equations \eqref{eq:dictionary} and \eqref{eq:drift} give $U(g_t(\X))=e^{t c_K}Q_t U(\X)$ and $\rho(g_t(\X))=e^{-2t c_K}\rho(\X)$. Exact agreement of the material lines thus allows a change of fluid speed and density.
+
+\run{A scaling that can be read from the sector.} On the radial drawing of \fg{streamtube}, $p=\log(r/R_*)$. A dilation about an axis point by a factor $\lambda$ adds $\log\lambda$ to $p$. Hence a copy twice as large has twice the speed and one quarter the density, exactly the readings at the second cut. On the circular drawing $p=-\log(r/R_*)$ and the speed is halved instead. The unit-speed incompressible description of those same circles retains unit speed at every scale.
+
+\clearpage
+\crumb{Comparing a pattern and following a streamline}
+\subsection{The comparison field and the fluid velocity}\label{sec:threefields}
+In a self-similar flow one can compare two points at different scales without ever sending fluid from one to the other. Here $K$ generates the comparison. The unit tangent to a fiber is $N$. The logotropic velocity is $U=e^p N$ and the mass flux is $\rho U=e^{-p}N$. Both follow the same fibers. The solid has zero velocity throughout.
+
+\run{An unrolled cylinder.} Take \eqref{eq:lead} with constant rise per radian $h=1/2$ in the chosen units. On $r=1$ measure horizontal distance $\xi$ from a chosen meridian, positive with $\theta$. A fiber through the origin of this sheet has $z=\xi/2$. Both
+\[
+                 K_1=r e_\theta,\qquad K_2=r e_\theta+\tfrac12 e_z
+\]
+carry the layout. Follow the lower panels of \fg{motions} to $\xi=1$. Rotation takes the mark to a different fiber at $z=0$. The screw keeps it on the gold fiber, at $z=1/2$. In the second case the speed of copying is $|K_2|=\sqrt{r^2+1/4}$, whereas the incompressible fluid travels at unit speed.
+
+\run{A potential flow test.} Direct differentiation of \eqref{eq:infinitesimal} gives
+\[
+                    \divx K=3\gamma,\qquad \curl K=2\omega .
+\]
+A rotation has zero divergence and nonzero curl. A pure dilation about the origin is the gradient of $\gamma|\X|^2/2$ and changes volume. For incompressible potential flow the velocity has zero divergence and is locally a gradient. Only translations among the nonzero generators meet both conditions. Neither test is required of a comparison. The volume constraint on the placement leaves the scale of a copy free. In the screw example one can even choose the additive constant so that $p=-\tfrac12\log(r^2+1/4)$. Then $K_2=e^{-p}N$ is exactly the mass flux. This extra agreement will return when we suppress shear.
+
+\readmark{fig:motions}
+\begin{figure}[!b]\recordfloat{fig:motions}\centering
+\includegraphics[width=.96\linewidth]{figures/motions.pdf}\par
+\input{figures/comparison}
+\caption{Above, five possible orbits. Below, two comparisons of the same helical layout on the unrolled unit cylinder. Start at the dark dot. The dashed arrow follows the comparison and the gold line follows the marked fiber. The neighboring fibers are parallel on the sheet.}\label{fig:motions}
+\end{figure}
+\clearpage
+
+\crumb{Independent similarities and design freedom}
+\subsection{The number of similarities}
+How many independent comparisons can we make? For a fixed layout, \eqref{eq:infinitesimal} is linear in the seven constant coefficients $(v,\gamma,\omega)$. We require the same constants to satisfy the equation throughout a neighborhood. Define
+\begin{equation}\label{eq:count}
+ \mathfrak s(N)=
+ \{(v,\gamma,\omega)\in\R^3\times\R\times\R^3:
+       \D_{v+\gamma \X+\omega\times \X}N=\omega\times N\},\qquad
+ m=\dim\mathfrak s(N).
+\end{equation}
+The space $\mathfrak s(N)$ consists of the allowed triples and $m$ is its dimension. For a local question at a particle we admit a triple if it works on some neighborhood of that particle. A basis works on one common neighborhood by taking a finite intersection. Opposite lifts give the same space. Independence means that no nontrivial constant linear combination of the generators vanishes throughout the neighborhood. Isolated discrete repetitions are outside this count.
+
+\run{A uniform layout.} Let $N=e_z$. All three translations, the rotation about the $z$ axis, and dilation are admitted. The equation $\omega\times e_z=0$ allows no others independent of these, so $m=5$. At the origin only the translations have nonzero values. Counting the velocities at one point would miss two generators. More generally the two tangent equations at a single particle are independent as equations on the seven constants. Indeed we can choose $v$ to make $K$ vanish there and still prescribe $\omega\times N$ arbitrarily in the perpendicular plane. Thus $m\le5$.
+
+\run{The marked spiral.} Translating axially, rotating about the axis, and dilating about the origin each preserves the constant inclination to the radius. Thus we have at least three generators. Their combinations include screws and rotating dilations. All five types of orbit in Figure~\ref{fig:motions} can therefore occur in one drawing without supplying five independent generators.
+
+\subsection{A geometric requirement on the whole drawing}
+A prescribed translation allows us to copy a drawing along a chosen direction. A screw permits us to use one pattern repeatedly with a fixed advance per turn. A dilation allows the same proportions to be used at a succession of sizes. These instructions are useful when the geometry of a component suggests how one region should determine another. Prescribing the number $m$ leaves the types and relative positions of the generators to be found.
+
+There are two distinct design questions even at a specified integer $j$. We may require \emph{at least} $j$ independent similarities and accept a choice of parameters that gives us more. Or we may want \emph{exactly} $j$, in which case we have to identify and separate those exceptional choices. The bound above gives a short list of integers. It gives no list of layouts.
+
+For example, for every choice of $H(r)$ in \eqref{eq:lead}, rotation about the axis and translation along it carry the layout. The rise is still a free function. A dilation about a point on the axis would in addition require $H(\lambda r)=\lambda H(r)$ for all $\lambda$ near one. That is a tangible design restriction. The inclination must be the same on all the neighboring cylinders.
+
+\run{A local restriction.} A pattern compared by a rotation on a small patch need not extend over a full revolution. A profile drawn off an axis may not continue smoothly to it. For example the purely circumferential field has different limiting lines on perpendicular radii. A helix with fixed nonzero rise, on the other hand, has an axial limit. Multiplying its tangent by $r$ in the angular coordinate and writing $r e_\theta=(-y,x,0)$ gives the smooth direction $(-y,x,h)$ for fixed rise per radian $h\ne0$. In using a description with geometric parameters we must specify where the formula is regular and what happens when the chosen neighborhood meets such a set.
+
+\clearpage\section{The design questions for rigid placements}\label{sec:classes}\crumb{The design questions for rigid placements}
+What would we like to vary while viewing the layout? In Figure~\ref{fig:leads} we can change the rise of one helix and watch its neighbors adjust. We can switch between two requirements without disturbing the marked helix. This is the advantage of a geometric parameter. We see what we have chosen and what is forced by the choice.
+
+\subsection{Properties of the fibers}
+Put one of the conditions in Table~\ref{tab:asks} on a whole neighborhood in addition to equilibrium. The derivative conditions describe local geometry. The similarity condition compares different pieces of the layout. These requirements can overlap.
+
+\readmark{tab:asks}\begin{table}[!b]\recordfloat{tab:asks}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}l l L@{}}\toprule
+Requirement & Condition & Meaning for the drawing\\\midrule
+No bending & $b=0$ & The tangent is preserved along each fiber. The directions of adjacent fibers may differ.\\[3pt]
+No spreading & $\sigma=0$ & An infinitesimal bundle preserves its normal area. Its shape can still change.\\[3pt]
+No twist & $\tau=0$ & The planes perpendicular to the fibers fit together into local surfaces.\\[3pt]
+No shear & $S=0$ & Transverse dimensions change at the same relative rate in every direction. A transverse turn is allowed.\\[3pt]
+Similarity count & $m=j$ & Exactly $j$ independent infinitesimal similarities carry the layout. Their orbits need not be fibers.\\\bottomrule
+\end{tabularx}
+\caption{Geometric requirements a designer can specify before drawing any fibers. In the last row the positive counts to examine are $j=1,2,3,4,5$. The value $j=0$ means that no nonzero generator is admitted. None of the first four conditions is a statement about the strain of the unmoved solid.}\label{tab:asks}\end{table}
+
+For instance, cross-sectional area and cross-sectional shape are different specifications. Requiring both to be preserved sets the symmetric part of $L$ to zero. A rigid turn of the neighboring marks in the transverse plane remains possible. If we also suppress twist, all of $L$ vanishes and the derivative along the fiber is the only remaining part of $\D N$.
+
+\subsection{Exhaustive parametrizations}
+For each requirement the objective is the same. We seek all the local layouts that satisfy it. Where possible we would like to specify geometric objects and free functions, vary them over stated ranges, and draw the resulting fibers directly. The proof has two jobs. Each permitted selection must give equilibrium and retain the requested property. Every admissible layout with the property must be recovered by some selection. We must also say when different choices describe the same lines.
+
+For similarities, in particular, an exhaustive answer for one specified axis or one specified motion would leave open the question for a prescribed count. We want the union over possible generators with the stated count, allowing the axes, centers, and scales themselves to be design choices.
+
+A family giving the first guarantee alone can already be useful in design. The second tells us what has been lost by assuming a particular geometry at the outset. For example, how much did we lose when we began Figure~\ref{fig:leads} by drawing a common axis? It is this last question that turns the construction of a useful family into a classification problem.
+
+Before taking up the proofs, try reading the table in reverse. Given a picture of the fibers, which requirements could we recognize? We shall use two sets of drawings, first to compare individual fibers with their neighbors and then to compare whole regions of the specimen.

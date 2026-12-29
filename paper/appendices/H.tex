@@ -1,0 +1,147 @@
+\paperappendix{Two similarities. Starting on a cone or its axis}\label{app:H}\crumb{Appendix H. Two similarities. Starting on a cone or its axis}
+For a rotation and a dilation, the surfaces on which we copy a mark are cones. The two failures of traction recovery on the spiral sheets recur, and a cone can also degenerate to a ray on the axis. The distinction from \appFull{G} matters most when the measured inclination is stationary. Keep the axes, components, and pressure rates of \eqref{eq:conepair}. In every construction integrate the last row for the pressure. All tests are made before dividing by the exceptional factor.
+
+\subsection{The smooth pole}
+Orient the axis towards the mark. A half turn about the axis, viewed on a signed meridian through it, makes $f$ even and $g,w$ odd in the signed angle $u$. Choose $f(0)=1$. The rate $q$ is zero by the fixed particle. Comparing constant terms in the first balance gives
+\[
+                     a=g'(0)=(M-2)/2 .
+\]
+For $a=0$ use the two integrated factors
+\[
+ (\sin u\,fg)'=3\sin u\,(g^2+w^2),\qquad
+ ((\sin^2u\,gw)^2)'=-6\sin^4u\,fgw^2 .
+\]
+For small positive $u$ the first gives $g\ge0$, so the second forces $gw=0$. The undivided second balance then gives $w=0$. The first equation for $\sin u\,fg$ is now homogeneous linear with coefficient $3g/f$. Only the point rays remain.
+
+For $a\ne0$, $g$ has no further zero sufficiently near the pole. The circumferential component solves
+\[
+ w'=\left(-\frac{3f}{g}-\frac{g'}{g}-2\cot u\right)w
+    =\left(\frac{-3/a-3}{u}+O(u)\right)w .
+\]
+The remainder is smooth odd. Hence a nonzero solution is a constant times $u^{-3/a-3}$ times a smooth even factor nonzero at zero. A flat onset is impossible. The exponent must be a positive odd integer $j$, giving \eqref{eq:swirlpair}.
+
+\run{Constructing the profiles.} Put $fg=uG$ and for a nonzero swirl put $gw=u^{j+1}D$. With the coefficient $B$ of \eqref{eq:swirlpair} set $(G_0,D_0)=(a,aB)$. Define
+\[
+ L=1+u^{2j}(D/G)^2,\qquad Y=f^2=\frac{1+\sqrt{1-4Lu^2G^2}}{2L},\quad
+ g=uG/f,\quad w=u^j Df/G .
+\]
+Take the positive $f$ and put $C=u\cot u$, with $C(0)=1$. The two balances become
+\[
+ uG'=M+1-3Y-(1+C)G,\qquad
+ uD'=-(3Y/G+2C+j+1)D .
+\]
+The right sides vanish initially and their derivative in $(G,D)$ is lower triangular with diagonal $-2,0$. For zero swirl take $L=1$, $w=0$, and use just the first equation. Lemma~\ref{lem:pairrec} gives unique analytic solutions, even by reflection. The apparent divisions by $G$ occur only when $a\ne0$. The pressure integrand in \eqref{eq:conepair} is odd. The axial component $f\cos u-g\sin u$ is even, and both cylindrical transverse components $f\sin u+g\cos u,w$ are odd. Since $\varrho\sin u=r$, the Cartesian field and pressure are smooth across the axis. For $j=1$ the circumferential term is $B(-y,x,0)/\varrho$ to first order. Its axial curl gives the stated twist, with zero contribution for $j>1$.
+
+\subsection{A tangent cone off the axis}
+Write $t=u-u_0$. At $g_0=0$ put $(f,w)=\sqrt{1-g^2}(\cos y,\sin y)$. Project \eqref{eq:conepair} along and perpendicular to $(f,w)$ as in \appFull{G}. Then
+\begin{equation}\label{eq:gturn}
+\begin{aligned}
+ g'&=H=\frac{f(M-2+3g^2)+Qw-cg(2-2g^2-f^2)}{1-2g^2},\\
+ gy'&=J=\frac{fQ-(M+1)w-cgfw}{1-g^2}.
+\end{aligned}
+\end{equation}
+Require $J_0=0$. If $H_0\ne0$, take $g$ as variable in
+\[
+                  g\frac{\dd(u,y)}{\dd g}=(g,J)/H .
+\]
+The eigenvalues are $0,(J_y)_0/H_0$. Apply Lemma~\ref{lem:pairrec} and invert $u(g)$.
+
+\run{Stationary tangency.} For $H_0=0$ too, the two products give $M+1=3f_0^2$, $Q_0=3f_0w_0$. At $w_0=0$ the first equation bounds $|g'|$ by a constant times $|g|$ and the second then gives only point rays. At $f_0=0$ the second equation cancels to $y'=-cfw/(1-g^2)$. It holds on open zero intervals as well since $H=0$ there forces $f=0$. Regular uniqueness leaves circles.
+
+If $f_0w_0\ne0$, $(J_y)_0=-3f_0$. Solve $J(u,0,y_c(u))=0$ locally. Smoothness and the second equation imply $y-y_c=O(g)$. Thus $g'=H(u,0,y_c)+O(g)$. On this comparison path $w/f=Q/(M+1)$ and $Q'=-cQ$. Consequently the leading term of $H(u,0,y_c)$ is $-6f_0 w_0^2 c_0 t$ away from the equator and $3f_0w_0^2 t^2$ at the equator. Integration, with the error estimated by Gronwall's inequality, gives
+\begin{equation}\label{eq:gtangent}
+ g\sim-3f_0w_0^2 c_0 t^2\quad(c_0\ne0),\qquad
+ g\sim f_0w_0^2 t^3\quad(c_0=0).
+\end{equation}
+These leading terms are compulsory. \appFull{I} constructs and counts the smooth solutions with them.
+
+\subsection{The two tractions and the crossing angle}
+At $g_0^2=1/2$ choose $g_0>0$ by reversing the lift if necessary. Double the two tangential tractions and retain the difference of squared components,
+\[
+              z=2fg,\qquad W=2gw,\qquad d=2g^2-1 .
+\]
+In this calculation $z$ is a stress coordinate. The three numbers lie on the unit sphere. Recover $g=\sqrt{(1+d)/2}$, $f=z/(2g)$, $w=W/(2g)$. The first two rows of \eqref{eq:conepair} and differentiation of the sphere give
+\begin{equation}\label{eq:coneflux}
+\begin{aligned}
+ z'&=P_1=2(M+1)-3z^2/(1+d)-cz,\\
+ W'&=P_2=2Q-3zW/(1+d)-2cW,\\
+ dd'&=F=-zP_1-WP_2=(1-2M-3d)z-2QW+c(2-2d^2-z^2).
+\end{aligned}
+\end{equation}
+Where $W_0\ne0$ take $Y=z$, $G=P_1$, and eliminate $W$ by the signed root. Otherwise take $Y=W$, $G=P_2$, and eliminate $z$. In either chart the retained equations $Y'=G$, $dd'=F$ recover the omitted one even at $d=0$, since the eliminated component is nonzero.
+
+Require $F_0=0$. Solve $Y_c'=G(t,0,Y_c)$ through the mark, with arguments now ordered $(t,d,Y)$. This is a comparison along $d=0$, and we write $F_c(t)=F(t,0,Y_c(t))$. The eliminated component has zero partial derivative in $d$ at zero, so $(F_d)_0=-3z_0$. Differentiating the last equation at the mark gives the slope test
+\begin{equation}\label{eq:dslope}
+                 \lambda^2+3z_0\lambda-F_c'(0)=0,\qquad \lambda=d'(0).
+\end{equation}
+For each distinct nonzero real root substitute $d=tZ$, $Y=Y_0+tV$. With $F,G$ evaluated at these arguments the equations are
+\[
+          tZ'=F/(t Z)-Z,\qquad tV'=G-V,\qquad
+          (Z_0,V_0)=(\lambda,G_0).
+\]
+The right sides extend analytically, with eigenvalues $-3z_0/\lambda-2,-1$. Use Lemma~\ref{lem:pairrec}. This covers repeated nonzero slopes. If $W_0=0$ then $z_0^2=1$, $W_c'=2Q_0$ at the mark, and $F_c'(0)=-4Q_0^2-1-c_0^2$. Thus only $W_0\ne0$ can require a zero-slope test.
+
+\subsection{A stationary crossing with both tractions nonzero}
+Now $z_0W_0\ne0$ and $\lambda=0$. If $F_c\sim L t^m$ for $m\ge2$, then
+\begin{equation}\label{eq:mixedcone}
+                   d\sim L t^m/(3z_0).
+\end{equation}
+Indeed absorb $dd'$ against the nonzero linear term in $d$ to get $|d|\le C_1(|F_c|+|Y-Y_c|)$. Integrating the regular equation gives $Y-Y_c=O(t^{m+1})$ and substitution gives the coefficient. We show next that testing through degree three suffices. This rules out even a profile staying at this inclination on an open interval.
+
+\run{A finite polynomial test.} Along the comparison set $x=z^2$, $v=cz$, and $p_*=2M+2-3x-v$. Then $0<x<1$, $z'=p_*$, and $W'=-zp_*/W$. Differentiation multiplied by $z$ on polynomials of $(x,v)$ is
+\[
+ \mathcal L=2xp_*\partial_x+(-x+v(p_*-v))\partial_v .
+\]
+Use $Q'=-cQ$ and $c'=-1-c^2$ to differentiate $F_c$. Replacing $2QW$ by $(1-2M)z+c(2-z^2)-F_c$ gives
+\[
+ (1-x)F_c'=\mathcal R-\{c(1-x)+zp_*\}F_c,\qquad
+ \mathcal R=-4M^2+6Mx-2M-v^2 x+vx(4M-3x+1)-x^2 .
+\]
+Thus vanishing through degree three would require $\mathcal R=\mathcal L\mathcal R=\mathcal L^2\mathcal R=0$. Here is a reproducible elimination. Reduce the last two polynomials modulo $\mathcal R$ in $M$, calling their remainders $U,V$. The leading divisor is the constant $-4$. Form
+\[
+ H_1=\operatorname{Res}_M(\mathcal R,U),\quad
+ H_2=\operatorname{Res}_M(U,V),\quad H_3=\operatorname{Res}_M(\mathcal R,V).
+\]
+The resultant means the determinant of the Sylvester matrix. A common finite root makes it zero by evaluation on successive powers of that root. Taking the polynomial greatest common divisor gives, up to a nonzero constant,
+\[
+ \gcd\big(\operatorname{Res}_v(H_1,H_2),\operatorname{Res}_v(H_1,H_3)\big)
+       =x^{27}(x-1)^{30}(9x+4)(715x^2+410x+396).
+\]
+This identity can be checked by polynomial division with rational coefficients. None of the factors vanishes on the allowed interval. We used only the necessary direction of each elimination. Loss of a leading coefficient upon specialization cannot remove a common finite root. Consequently the order is two if $\mathcal L\mathcal R\ne0$ at the mark and three otherwise. In the latter case $F_c'''(0)=\mathcal L^2\mathcal R/[x(1-x)]$ there.
+
+For \eqref{eq:flatcone}, $(x,v,M)=(1/10,1,-1/5)$, $F_0=\mathcal R=\mathcal L\mathcal R=0$, and $\mathcal L^2\mathcal R=-486/625$. Formula \eqref{eq:mixedcone} gives the stated cubic term. The sign of $-3z_0$ relative to this coefficient will determine how much freedom remains.
+
+\subsection{A stationary crossing with zero radial traction}
+Let $z_0=0$. We may take $W_0=1$ by changing the signs of both $W,Q$ if necessary and restoring them afterwards. Then $Q_0=c_0=:C$. Along $d=0$ use $z_c'=2(M+1)-3z_c^2-cz_c$, $W_c=\sqrt{1-z_c^2}$. Equation \eqref{eq:dslope} gives $F_c'(0)=-2M(2M+1)$, so zero slope requires $M=-1/2$ or $0$. Expanding these same equations gives
+\[
+ F_c\sim
+ \begin{cases}
+   -t^3 & M=-1/2,\\
+   2Ct^4 & M=0,\ C\ne0,\\
+   -24t^5/5 & M=C=0 .
+ \end{cases}
+\]
+To reproduce these coefficients start at $(z_c,c,Q)=(0,C,C)$. At row $i$ take the coefficients of degree $i$ of $(P_1,-1-c^2,-cQ)$, divide by $i+1$, and append them at degree $i+1$. Use $W_c=1-z_c^2/2-z_c^4/8+O(t^6)$ in $F_c$.
+
+For $d=O(t^l)$, $z-z_c=O(t^{l+3})$ since $(P_1)_d=3z^2/(1+d)^2$. Also $F_d(t,0,z_c)=-3z_c=b_1t+O(t^2)$ with $b_1=-6(M+1)$. Write $d=\ell t^2+O(t^3)$. The third order gives
+\[
+                     2\ell^2=b_1\ell+[t^3]F_c .
+\]
+At a nonzero $\ell$ put $d=t^2 Z$, $z=z_c+t^5 V$. With the full arguments so obtained use
+\[
+ tZ'=\frac{F}{t^3 Z}-2Z,\qquad
+ tV'=\frac{P_1-P_1(t,0,z_c)}{t^4}-5V .
+\]
+The indicated orders ensure analytic division. Set $Z_0=\ell$ and set $5V_0$ equal to the initial value of the displayed quotient in the second equation, namely $3[2(M+1)]^2\ell$. The eigenvalues are $b_1/\ell-4,-5$.
+
+For $M=-1/2$ the root $-1$ passes. At $\ell=-1/2$ the positive exponent is two. To see the obstruction write $d=-t^2/2+L t^3+T t^4+O(t^5)$ and repeat the coefficient calculation above, now using $P_1$ with this $d$ and $W=\sqrt{1-d^2-z^2}$. The fourth coefficient of $dd'-F$ is $L/2+C/4$. Setting $L=-C/2$ gives
+\[
+            [t^5](dd'-F)=9(2C^2+1)/10 .
+\]
+The coefficient $T$ cancels and later ones cannot enter since $d',F_d=O(t)$ and $(P_1)_d=O(t^2)$. No smooth solution takes this root.
+
+For $M=0$ the root $-3$ passes. At the remaining root $\ell=0$, balance $F_c$ against $-6td$ at degree four and, if $C=0$, again at degree five. This yields
+\begin{equation}\label{eq:singcone}
+         d\sim Ct^3/3\quad(C\ne0),\qquad d\sim-4t^4/5\quad(C=0).
+\end{equation}
+For these branches, \eqref{eq:gtangent} and \eqref{eq:mixedcone}, ordinary power series have reached their limit as design data. We next determine exactly what is still free.

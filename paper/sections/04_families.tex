@@ -1,0 +1,295 @@
+\section{Family 5. A cylinder with logarithmic shear}\label{sec:fam5}\crumb{Family 5. A cylinder with logarithmic shear}
+\subsection{A strain with turning axes}
+Consider again the gold spiral. The second experiment on the sector changes the angle a fiber makes with the radius but leaves each of the three principal stretches constant throughout the body. Where are we to find the layers this time?
+
+Write the placement and its physical gradient as
+\[
+ r=A_rR,\quad\theta=M\Theta+K\log(R/R_*),\quad z=EZ,\qquad
+ \mathbf{F}=\begin{pmatrix}A_r&0&0\\ A_rK&A_rM&0\\0&0&E\end{pmatrix}.
+\]
+We have $A_r^2ME=1$. After the affine overlap is removed, the horizontal block $B_2$ of $B$ and the axial eigenvalue are
+\[
+ B_2=\begin{pmatrix}U&W_0\\ W_0&V\end{pmatrix}
+ =A_r^2\begin{pmatrix}1& K\\ K & K^2+M^2\end{pmatrix},\qquad B_{zz}=E^2 .
+\]
+The two eigenvalues of $B_2$ are distinct. Indeed equality would require $K=0$ and $M^2=1$. A repeated eigenvalue of $B$ is therefore possible only when the axial stretch agrees in magnitude with a horizontal stretch.
+
+\par\lead{A changing fiber length.} Suppose first that $s$ is regular. From Section~\ref{sec:tangent} and the constant-strain case of Theorem~\ref{thm:20}, $a$ is perpendicular to $\grad s$, a principal direction. Theorem~\ref{thm:criterion} makes $f_X=\divx B$ parallel to this same gradient. By \eqref{eq:cylforce} the horizontal components of $r f_X$ are the nonzero vector $v=(U-V,2W_0)\T$. Its axial component is zero. Thus
+\[
+       0=\det[\,v,B_2v\,]=-W_0\big((U-V)^2+4W_0^2\big).
+\]
+Consequently $K=0$, the normal is radial, and $a$ is tangent to a cylinder. The two squared tangent stretches must differ, since equality would make $s$ constant. On each connected cylinder patch, unit reference length and the single reading $s$ determine the two squared components of $N$. Continuity of a lift fixes their signs. This is the shell profile $\mathrm R$.
+
+\par\lead{Constant fiber length.} On an open set with $s$ constant, $j$ is constant as well, by the last step of the twenty-law argument. In corresponding principal axes let $b_i$ denote the eigenvalues of $B$. The squared reference components solve
+\begin{equation}\label{eq:threeMom}
+       \sum N_i^2=1,\qquad \sum b_iN_i^2=s,\qquad \sum b_i^2 N_i^2=j .
+\end{equation}
+With three distinct stretches the coefficient determinant $(b_2-b_1)(b_3-b_1)(b_3-b_2)$ is nonzero. Each squared component is fixed. The principal axes have constant physical cylindrical components, so the same is true of $a$. Write $a=P e_r+Q e_\theta+H_0 e_z$. The axial forces of $D$ and $H$ are
+\[
+        \frac{PH_0}{r},\qquad
+        \frac{H_0((U+E^2)P+W_0 Q)}r .
+\]
+They must be constant by Lemma~\ref{lem:cyl}, and hence zero. Thus either the direction is horizontal, or $P=W_0Q=0$. Inverting $\mathbf{F}$ gives $\mathrm Q$, the axial line, or a constant shell inclination when $K=0$.
+
+\subsection{The plane of equal stretches}\label{sec:double}
+With a repeated squared stretch $\lambda$ and a simple one $\mu$, let $b$ be the current unit simple axis. We shall use the same calculation for Family 0. Put
+\[
+ P_u=u\ot u,\qquad S(u,v)=u\ot v+v\ot u,\qquad
+ B=\lambda\unit+(\mu-\lambda)P_b .
+\]
+Here $P_u$ projects onto the line of a unit vector $u$. We say a tensor has \emph{gradient force} when its divergence is a gradient. The projector $P_b$ already has gradient force since the same is true of $B$. By \eqref{eq:norm}, the two projections of $a$ have constant lengths on a constant-$s$ patch. The two lengths answer the first question. Is the line on the simple axis, in the repeated plane, or does it have a component in each? A line along the simple axis works because its two line stresses are constant multiples of $P_b$. For a pure line of unit direction $k$ in the double plane, $D=\lambda P_k$ and $H=2\lambda D$. Its sole additional equation is $\divx P_k=\grad p$.
+
+When both projections are present, write $a=\alpha b+\beta k$ with $|k|=1$, $k\perp b$, and locally constant nonzero $\alpha,\beta$. Separating the two line stresses gives
+\begin{equation}\label{eq:separate}
+\begin{pmatrix} D-\alpha^2P_b\\ H-2\mu\alpha^2P_b\end{pmatrix}
+ =
+ \begin{pmatrix}
+  \beta^2&\alpha\beta\\
+  2\lambda\beta^2&(\mu+\lambda)\alpha\beta
+ \end{pmatrix}
+ \begin{pmatrix}P_k\\S(b,k)\end{pmatrix}.
+\end{equation}
+The determinant is $\alpha\beta^3(\mu-\lambda)\ne0$. Thus in the mixed case \emph{both} tensors on the right must have gradient force. Conversely these tests suffice on a constant-reading patch by linearity.
+
+In the logarithmic cylinder write
+\[
+ b=c e_r+d e_\theta,\quad \ell=-d e_r+c e_\theta,\qquad c^2+d^2=1 .
+\]
+The constants $c,d$ describe the inclination of the simple axis. The repeated plane is spanned by $\ell,e_z$. If $b$ is radial it is the tangent plane to the cylinder. If $b$ is circumferential it is a meridian plane. Otherwise the horizontal trace of the plane follows a logarithmic spiral. In all three cases the plane itself turns with azimuth.
+
+\readmark{fig:planes5}\plate{planes5}{Horizontal traces of three repeated planes. The vertical direction also belongs to each plane. The short rust strokes mark the perpendicular simple direction $b$. The gold trace passes through the marked particle. The middle drawing has $c=3/5$ and $d=4/5$.}
+
+\begin{lemma}[The rotating repeated plane]\label{lem:rotating}
+For a unit field $k$ in this plane the local equation $\divx P_k=\grad p$ gives exactly the following possibilities.
+\begin{enumerate}[itemsep=2pt,topsep=4pt]
+\item For $cd\ne0$ the line is $\ell$ or $e_z$.
+\item For $d=0$ it is $\cos\psi(r)e_\theta+\sin\psi(r)e_z$ with an arbitrary smooth inclination.
+\item For $c=0$ it is an azimuth-independent meridian field satisfying \eqref{eq:meridian}.
+\end{enumerate}
+\end{lemma}
+The third assertion is proved below. For the first two the main difficulty is deciding whether inclination can change along the vertical sheets in Figure~\ref{fig:planes5}. Appendix~\ref{app:A} obtains a restriction on its derivatives within each sheet. Appendix~\ref{app:B} turns that restriction into the first two conclusions. In particular axial variation is allowed at the outset.
+
+\subsection{The meridian equation and the azimuth}
+Let $k=H_1 e_r+G_1 e_z$ with $H_1=\cos\psi$, $G_1=\sin\psi$. Initially $\psi$ may depend on $r,\theta,z$. Since the angular column of $P_k$ vanishes, differentiation of its physical components gives
+\begin{equation}\label{eq:merForce}
+\begin{aligned}
+ p_\theta&=0,\\
+ p_r&=(H_1^2)_r+(H_1G_1)_z+H_1^2/r,\\
+ p_z&=(H_1G_1)_r-(H_1^2)_z+H_1G_1/r .
+\end{aligned}
+\end{equation}
+The terms divided by $r$ come from $\divx e_r=1/r$. Although no azimuthal derivative appears on the right, the pressure is the same on all the meridians. How much can their drawings differ?
+
+Set $w=\exp(2\I\psi)$. Twice the complex combination $p_r+\I p_z$ is $(\partial_r-\I\partial_z)w+(1+w)/r$. Differentiating in $\theta$ shows
+\[
+              (\partial_r-\I\partial_z)(r w_\theta)=0 .
+\]
+In the complex coordinate $r+\I z$ this is the Cauchy--Riemann equation for an antiholomorphic function. On a box where $v=\psi_\theta$ has fixed nonzero sign, $r w_\theta=2\I r v w$ has a local logarithm. The argument and logarithmic modulus are harmonic in $(r,z)$, meaning that the sum of their two pure second derivatives is zero. Thus $\psi$, then $v$, are harmonic, as is $\log r+\log|v|$. With $\Delta=\partial_r^2+\partial_z^2$ we would have
+\[
+       0<1/r^2=\Delta\log|v|=-|\grad_{r,z}v|^2/v^2\le0 .
+\]
+Therefore $\psi_\theta=0$. Resolving \eqref{eq:merForce} along $k$ and the perpendicular meridian direction gives exactly \eqref{eq:meridian}. This proves both directions of the third assertion.
+
+For example choose a point at height $z_0$ on the axis, put $\rho^2=r^2+(z-z_0)^2$, and draw
+\[
+       k=\frac{r e_r+(z-z_0)e_z}{\rho},\qquad p=2\log(\rho/\rho_*) .
+\]
+Indeed $\D_k k=0$ and $\divx k=2/\rho$. The current fibers fan out from a point. This prescription works on any regular patch with the stated meridian degeneracy.
+
+\readmark{fig:meridian5}\plate[.96]{meridian5}{An exceptional drawing in Family 5. The material rays and their images in two corresponding meridian sections are shown below the sectors. Here $A_r=|E|=4/5$, $E<0$, $M=-125/64$, and $K=0$. Both angle and height reverse. The gold fiber is carried to a ray with opposite vertical slope.}
+
+\subsection{The additional force of a mixed line}
+For a mixed line we must still test $S(b,k)$ in \eqref{eq:separate}.
+
+\par\lead{Oblique simple axis.} For $cd\ne0$ a choice $k=e_z$ gives the force $(c/r)e_z$, which cannot be a gradient. The other choice $k=\ell$ is horizontal. Including the pure lines leaves just horizontal polar lines and the axial line.
+
+\par\lead{Radial simple axis.} For $d=0$ choose $b=e_r$. Write $k=H_1(r)e_\theta+G_1(r)e_z$. The force of $S(b,k)$ has physical components
+\[
+          0,\qquad H_1'+2H_1/r,\qquad G_1'+G_1/r .
+\]
+Lemma~\ref{lem:cyl} gives $H_1=A+B_0/r^2$ and $G_1=C_0r+D_0/r$. Comparing the coefficients of $r^2,r^{-4},r^{-2}$ successively in $H_1^2+G_1^2=1$ gives $C_0=B_0=D_0=0$. A mixed line of this type must be horizontal. The pure double lines still allow the entire shell profile.
+
+\par\lead{Circumferential simple axis.} For $c=0$ choose $b=e_\theta$. By the meridian argument the force of $S(b,k)$ is
+\[
+      \big((H_1)_r+(G_1)_z+2H_1/r\big)e_\theta .
+\]
+The coefficient multiplied by $r$ must be a constant $L$. Appendix~\ref{app:C} shows that this additional equation forces $H_1G_1=0$ with both components constant. A mixture with $e_r$ gives a horizontal polar line and a mixture with $e_z$ gives a shell line. A nonconstant meridian drawing such as Figure~\ref{fig:meridian5} survives only as a pure double line.
+
+\subsection{The common axial direction}\label{sec:joins5}
+The open sets where $s$ is regular or locally constant have dense union. For $K\ne0$ only the horizontal and axial options remain on that union and all physical components of the line projector have zero derivatives there. This persists by continuity. For $K=0$ we must be more careful.
+
+In this paragraph reset $(P,Q,H_0)$ to be the current cylindrical components of a local \emph{unit} lift, obtained by dividing the carried vector by its length. On the open set $PQ\ne0$ the preceding alternatives give a horizontal line with constant polar components on a dense union of patches. The derivatives vanish throughout this open set. Each connected component is relatively closed in our box since its constant nonzero product cannot approach zero. Thus if this option occurs we have finished. Otherwise $PQ=0$. Without the meridian degeneracy the remaining radial and shell alternatives are separated by $P^2\in\{0,1\}$. In the shell case the angular and axial derivatives of its components vanish by density.
+
+At the meridian degeneracy $E^2=A_r^2\ne A_r^2 M^2$, all components are independent of azimuth by the same density argument. Away from the axial line the two choices are separated by which of $P,Q$ is nonzero. On $P\ne0$ the meridian projector equation holds by continuity, and on $Q\ne0$ the direction depends only on $r$. Near the axial line take $H_0>0$. We have $Q_z=0$ where $Q\ne0$ and on the interior of $Q=0$, hence everywhere. Thus $Q=Q(r)$.
+
+Normalize $P e_r+H_0 e_z$ to a unit meridian field. Its projector has gradient force on the whole smaller box. On $Q\ne0$ it is vertical, and on the interior of $Q=0$ the meridian equation holds, including any vertical interiors. The curl is continuous across the rest. If radii with $Q\ne0$ accumulate at the marked radius, the normalized field and its first derivatives there agree with the constant vertical field along a height interval. Its potential is constant on that interval. Both directions in \eqref{eq:meridian} have nonzero radial component there. Uniqueness from the curve data of Section~\ref{sec:f5} gives the constant vertical meridian field locally. Hence $P=0$ and the full unit line is a shell profile. If there are no such radii nearby we have a meridian field. This proves the list through the common direction without assuming analyticity of the layout.
+
+Finally invert the physical gradient. A constant horizontal polar line pulls back to a constant horizontal polar line, and the axial line remains axial. At $K=0$ the shell profiles pull back to \eqref{Rcase}, and the meridian fields pull back by \eqref{eq:meridian}. The exceptional equality with the radial stretch is thus correctly imposed on the given map before drawing in either body.
+
+
+\section{Family 0. An affine stretch with fixed axes}\label{sec:fam0}\crumb{Family 0. An affine stretch with fixed axes}
+In the logarithmic cylinder the principal stretches were constant but their axes could turn. In a nonrigid affine deformation the principal frames can be chosen once for the entire specimen. Use corresponding orthonormal frames, so that the placement scales the three coordinates by the principal stretches, up to translation. We take derivatives in the current body and read reference components there by composition with $\chi^{-1}$.
+
+\subsection{Three distinct stretches}
+On a constant-$s$ interior all readings are constant and \eqref{eq:threeMom} gives a uniform line. Where $s$ is regular its normal is a fixed principal direction locally. The line lies in the perpendicular principal plane. On each connected layer the squared components, and hence the line, are fixed. We obtain a plane profile $\mathrm P$ by restriction to a transverse segment.
+
+Could the choice of plane change across a region of uniform lines? In a rectangular box put $P=P_N\circ\chi^{-1}$ and let $U_i$ be the open set where $\partial_iP\ne0$. On this set density of the preceding alternatives gives $\partial_jP=0$ for every $j\ne i$, and $P E_i=0$. In a fixed $x_i$ slice, $\partial_iP$ is constant on each connected component of the slice in $U_i$, by commutation of derivatives. Its nonzero constant value persists at any limit point in the slice. A connected relative neighborhood of such a point is in $U_i$ and meets the same component. Thus that component fills the slice.
+
+Two full slices of different types would intersect. At most one $U_i$ is nonempty. If all are empty we have a uniform line. Otherwise $P$ depends only on $x_i$. The plane condition extends to limits of varying slices and across any intervening interval of constant slices from a boundary value. This proves the claimed alternative, also when the angle has derivatives vanishing to all orders at some slices.
+
+\subsection{The tilt out of a repeated plane}
+Let the vertical be the simple axis with squared stretch $\mu$ and the horizontal plane have squared stretch $\lambda$. As in Section~\ref{sec:f0}, write $N=w+fE_Z$ with $w$ horizontal. On a patch with $f\ne0$ and $w\ne0$, let $k$ have the horizontal components of $w/|w|$ in current axes and write
+\[
+ a=\alpha e_z+\beta k,\quad
+ \alpha=\sqrt\mu\,f,\quad\beta=\sqrt{\lambda(1-f^2)},\qquad
+ s=\lambda+(\mu-\lambda)f^2 .
+\]
+Where $s$ is regular its principal normal is perpendicular to $a$. It cannot be vertical, so $f_z=0$ and $\D_k f=0$. These identities also hold at critical points since $f\ne0$.
+
+The two tests in \eqref{eq:separate} still separate, even though their coefficients may now vary. To see this, every coefficient is locally a smooth function of $s$ since $f$ has fixed nonzero sign. All three tensors $P_{e_z},P_k,S(e_z,k)$ annihilate $\grad s$. Thus taking divergences in \eqref{eq:separate} produces no derivative of a coefficient. On the regular set the two forces on the left are normal by Theorem~\ref{thm:criterion} and constancy of $e_z$. Invert the matrix. Both extracted forces are normal, so taking curls of these linear combinations introduces no cross product with a coefficient gradient. The same reasoning works at $\grad s=0$ since those coefficient gradients vanish there. Both extracted forces therefore have zero curl throughout the mixed patch.
+
+\subsection{Parallel lines and circles in horizontal projection}
+Write $k=(\cos\psi,\sin\psi,0)$ and $m=e_z\times k$. For brevity let
+\[
+ A=\D_k\psi,\quad B_0=\D_m\psi,\quad h=\partial_z\psi .
+\]
+Here $A$ measures turning along a horizontal trajectory, $B_0$ its spreading, and $h$ variation from height to height. The two gradient forces are
+\begin{equation}\label{eq:affforces}
+           \divx P_k=B_0 k+A m,\qquad
+           \divx S(e_z,k)=h m+B_0e_z .
+\end{equation}
+The first is a horizontal gradient. Its potential has zero height derivative, so the force itself is independent of height. Using $A_z=\D_k h+hB_0$ and $(B_0)_z=\D_m h-hA$ gives
+\[
+          \D_m h=2hA,\qquad \D_k h=-2hB_0 .
+\]
+The horizontal curl equation for the second force gives $\D_k h=-hB_0$. Its other two equations give $\partial_z^2 k=\grad_{x_1,x_2} B_0$. On an open set where $h\ne0$ we would have $B_0=0$ identically and thus $0=k\cdot\partial_z^2 k=-h^2$. Consequently $h=0$ and $B_0$ is constant.
+
+The commutator is $[k,m]=-A k-B_0m$. The horizontal curl of the first force in \eqref{eq:affforces} and the commutator applied to $\psi$ now give
+\[
+             \D_k A=-2AB_0,\qquad \D_m A=A^2+B_0^2 .
+\]
+Applying the same commutator to $A$ gives $3B_0(B_0^2-A^2)=0$. A nonzero $B_0$ would make $A^2=B_0^2$ constant, contradicting the second derivative formula. Hence $B_0=0$ and $\grad A=A^2m$.
+
+If $A$ vanishes at one point it vanishes along every path from that point by scalar ordinary differential equation uniqueness. Then $k$ is fixed. Otherwise let $\x_h$ denote horizontal position. The point
+\[
+                         C=\x_h+m/A
+\]
+is fixed. Indeed $\D_k m=-Ak$, $\D_m m=0$, and differentiation of $C$ along both $k$ and $m$ gives zero. Its height derivative vanishes as well. Thus $k$ runs around circles with center $C$. Since $f_z=\D_k f=0$, the tilt varies only across the parallels or with distance from the center. A common horizontal scale factor preserves both descriptions in the reference body.
+
+On the diameter in \fg{centers}, $w_2$ changes sign at each center. The flat interval between the disks is what allows the second center to be chosen independently.
+
+\readmark{fig:centers}\plate{centers}{Two centers in one affine specimen. The upper sections show the horizontal projection $w$ and its image. The lower view shows the signed transverse amplitude on a diameter through both centers. Between the disks the line is axial. The center formula applies separately on each mixed patch.}
+
+\subsection{The pure horizontal plane}
+On a pure horizontal patch we have just the first equation of \eqref{eq:affforces} with a gradient on its left. In complex notation its horizontal force is
+\[
+   \tfrac12(\partial_{x_1}-\I\partial_{x_2})w_*,\qquad
+                       w_*=\exp(2\I\psi).
+\]
+It is independent of height. Therefore $(w_*)_z$ is antiholomorphic on each horizontal disk. Wherever $h=\psi_z$ is nonzero, the logarithm argument of Section~\ref{sec:fam5} now gives horizontal harmonicity of $\psi,h,\log|h|$. It follows that $|\grad_{x_1,x_2} h|^2=0$. At any such height $(w_*)_z$ has constant modulus on a disk and is constant there. By the identity theorem it is the same nonzero constant on the full connected slice. Its magnitude fixes $|h|$, continuity fixes the sign, and $(w_*)_z=2\I h w_*$ fixes $w_*$ on that slice.
+
+The force consequently vanishes at that height and so at every height. By \eqref{eq:affforces} we have $A=B_0=0$ and the line varies with height alone. If $h$ never differs from zero we instead have a planar solution repeated in height. Uniform horizontal scaling gives precisely the planar equation \eqref{eq:flatprojector} in the reference variables.
+
+\subsection{Smooth joins in the repeated plane}
+On a small product box $f_z=0$ by the mixed result, the two pure interiors, and continuity. First suppose $w$ is nonzero on the box. The field $k=w/|w|$ in corresponding axes has conservative projector force on the mixed part and the interior of $f=0$. Its force curl therefore vanishes everywhere. The pure horizontal argument applies to $k$ on the entire box. Wherever $f\ne0$ the mixed rule holds as well. In particular if $f$ is nonzero at one horizontal location it is nonzero on a full vertical interval through that location, precluding any nonconstant height-only rotation of $k$ on this box.
+
+Near a zero of $w$, choose the lift so that $f$ has fixed sign and shrink to $|w|<1$. The mixed argument gives $w_z=0$ where $w\ne0$. The same holds in the interior of its zero set and hence everywhere. The signed components of $w$ are smooth, even if there is no limiting angle at a zero. This proves both matching rules of Section~\ref{sec:f0}. Figure~\ref{fig:centers} uses the two-disk example there.
+
+\section{The converse and a material test}\label{sec:pressure}\crumb{The converse and a material test}
+\subsection{The balancing pressures}
+We verify sufficiency against the original energy class. Take any $W$ of \eqref{eq:energy}. The stress used here is the full elastic stress $\Sigma_W$ with its factor of two. Its balancing pressure is computed separately.
+
+\par\lead{Normal and tangent layers.} In Families 1--4 use \eqref{eq:quadrature}. The same quadrature applies to all shell profiles in Family 5 with $K=0$. There the strain is diagonal and $a$ has no radial component. The normal shear is zero for all four stresses, even when the inclination is not constant across the shells.
+
+\par\lead{Constant polar components.} For a horizontal polar line or an axial line in Family 5 all readings and physical stress components are constant. The radial-axial shear vanishes. By \eqref{eq:cylforce} a pressure is
+\[
+       \pi_W=(S_{rr}-S_{\theta\theta})\log(r/r_*)+
+                                    2S_{r\theta}\theta+c_W ,
+\]
+where $S_{ij}$ are the components of $\Sigma_W$. The angle is a local branch. At the meridian degeneracy the strain contribution is of this form, while the line contribution is $2\lambda(W_s+2\lambda W_j)P_k$ with constant coefficient. Add that coefficient times the meridian potential to the strain pressure.
+
+\par\lead{Affine strain.} For a uniform line a constant pressure works. A plane profile with principal normal has no normal shear and depends only on the normal coordinate. Equation \eqref{eq:quadrature} applies again. This covers mixed parallel projections and a horizontal line turning with height at a repeated stretch. For a circular horizontal projection choose the recovered axis. The cylindrical quadrature applies, with arbitrary radial tilt. A pure horizontal planar drawing contributes $2\lambda(W_s+2\lambda W_j)P_k$ as above and the remaining stress is constant. The planar potential, evaluated at the corresponding reference point, supplies the line pressure after multiplication by this coefficient.
+
+\par\lead{Interfaces.} For a fixed law the Cartesian curl of the elastic force is continuous. We have shown that it vanishes on a dense union of open patches, so it vanishes everywhere, including the twisted axis and every smooth join. The integral in Section~\ref{sec:diff} now gives a single pressure on a small ball. One does not have to match constants from separate pressure formulas at an accumulation of interfaces.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{nonrigid}]
+Every universal pair passes the six isotropic tests. Section~\ref{sec:maps} leaves the six placements with the stated conventions for overlaps. Theorem~\ref{thm:oneforce} and Sections~\ref{sec:fam1}--\ref{sec:fam4} prove necessity for the varying-strain members. Sections~\ref{sec:fam5} and~\ref{sec:fam0} give necessity in the two families with constant stretches, including critical points and smooth joins. The pressure constructions prove sufficiency.
+\end{proof}
+
+\subsection{Changing the stress law}\label{sec:cauchycheck}
+We can now check the comparison in Section~\ref{sec:litTI} for all admissible markings, including those that break a symmetry of the strain. In hyperelasticity the four coefficients in \eqref{eq:stress} come from differentiating one function. What if we can specify them independently? The incompressible Cauchy elastic class of Motaghian and Yavari~\cite[(4.11)]{MY} also permits a fifth tensor. In our notation put
+\[
+ \overline H=a\ot B^{-1}a+B^{-1}a\ot a .
+\]
+Using \eqref{eq:channels}, write the total stress as
+\[
+        -\pi\unit+c_X B-c_Y B^{-1}+c_sD+c_jH+c_*\overline H .
+\]
+The five coefficients are arbitrary smooth functions of $X,Y,s,j$. The subscripts label coefficients and do not denote differentiation. Only the pressure $\pi$ can be adjusted after specifying the law. We refer to (4.11) in the authors' manuscript.
+
+\begin{corollary}[Comparison with Cauchy elasticity]\label{cor:cauchycheck}
+For this stress class the local universal pairs are exactly those of Theorem~\ref{thm:atlas}.
+\end{corollary}
+\begin{proof}
+Putting $c_i=2W_i$ for $i=X,Y,s,j$ and $c_*=0$ recovers \eqref{eq:stress}. Hence every pair universal for this class is hyperelastically universal. For the converse fix a hyperelastic universal pair. Work first where one of the four readings varies regularly. By Theorem~\ref{thm:criterion} the readings locally depend on a single regular coordinate $u$. The four linear laws make each $\divx T_i$ a gradient. Theorem~\ref{thm:criterion} puts those gradients along the layer normal. By \eqref{eq:layerhyp} and Section~\ref{sec:tangent}, $T_i\grad u=\ell_i(u)\grad u$. Thus for any scalar coefficient $c(u)$,
+\[
+       \divx(cT_i)=c\,\divx T_i+c'\ell_i\grad u .
+\]
+Both terms are gradients. For the first, the potential of $\divx T_i$ is constant on connected layers and hence is locally a function of $u$.
+
+The layer normal is principal for $B$. If $a$ is normal with $Ba=\lambda a$, then $\overline H=2D/\lambda$. If $a$ is tangent, write $b_1,b_2$ for the two eigenvalues of $B$ in the tangent plane. On that plane $B^{-1}=((b_1+b_2)\unit-B)/(b_1b_2)$, so
+\[
+     \overline H=\frac{2(b_1+b_2)D-H}{b_1b_2}.
+\]
+The eigenvalue on the normal depends only on $u$ by the argument of Section~\ref{sec:iso}. So do the sum and product on the plane by Section~\ref{sec:tangent}. This reduces the fifth stress to the preceding calculation.
+
+On an open set of constant readings the coefficients and the spectrum of $B$ are constant. The four linear energy tests supply the first four gradient forces. With at most two distinct eigenvalues the same inverse formula holds on the whole space, repeating the eigenvalue for a rigid motion. With three distinct eigenvalues the affine marking is uniform by Section~\ref{sec:fam0}, so $\overline H$ is constant. In the nonaffine case only Family~5 remains. Section~\ref{sec:fam5} leaves an axial line, a horizontal line, or, at zero logarithmic shear, a cylinder tangent. Each lies in a principal plane. The plane can turn in space, but we can keep the same two eigenvalues since \eqref{eq:threeMom} fixes the squared principal components. Thus the inverse formula again has constant coefficients.
+
+Every open set missed by the regular points has all readings locally constant. The two types of open sets therefore have dense union. Continuity of the force curl and integration on a small ball finish the proof, including smooth joins.
+\end{proof}
+
+This recovers the conclusion of~\cite[Proposition~4.2]{MY} for the unrestricted local list. The first four coefficients need not be partial derivatives of any one function. The reduction works because of the geometry of the pair. We return to hyperelasticity and the material sector of \fg{sector}.
+
+\subsection{A prescribed reference drawing}\label{sec:reverseread}
+Suppose we are handed the first sector with the gold curve, before any placement is specified. Its angle with the radius is $\pi/4$ at every height. Which changes of the tube can be supported? In Family 3 the radial and circumferential components are both nonzero, so the drawing fails for every member remaining in that family. In Family 5 it works for \emph{every} choice of the admissible constants. Indeed \eqref{eq:polarimage} gives the current slope relative to the radius as $K+M$. Choosing $K=-M$ straightens every one of these fibers into a radius.
+
+There is also an affine option. Stretch both horizontal directions by the same positive factor and adjust the height for volume preservation. The planar drawing is unchanged up to scale and its potential in \eqref{eq:polarpressure} is the angle. For a nonrigid affine stretch with three distinct stretches, no choice of fixed principal axes can support the same drawing on an open sector. The lines there span the horizontal plane, yet within that plane the direction varies. This violates the plane profile condition.
+
+We can check the straightening directly without computing a force curl. Use $R_*=1$ in the chosen units and take $A_r=M=E=1$, $K=-1$. A fiber has $\Theta=\Theta_0+\log R$ at fixed $Z$, so $\theta=\Theta_0$. Its carried tangent is $a=e_r/\sqrt2$. In the physical cylindrical basis
+\[
+       B=\begin{pmatrix}1&-1&0\\-1&2&0\\0&0&1\end{pmatrix},
+       \qquad (X,Y,s,j)=(4,4,1/2,1/2).
+\]
+Consequently for each law the polar formula of this section gives a pressure. A radial image does not require a purely radial pressure gradient. For $W=s$ we find $\pi_W=\log(r/r_*)+c_W$, while $W=X$ gives $\pi_W=-2\log(r/r_*)-4\theta+c_W$. Both laws act on exactly the same current drawing in Figure~\ref{fig:sector_choices}.
+
+\run{The same current drawing.} Could we determine the shape of the original fibers from the straightened drawing alone? Replace the coefficient of $\log R$ in the material curve by a real number $q$ and choose $K=-q$ in the placement, keeping $A_r=M=E=1$. For every $q$ we get the same radial directions. What changes is the length of the image of a material unit step. In fact,
+\[
+  N=\frac{E_R+q E_\Theta}{\sqrt{1+q^2}},\qquad
+  a=\frac{e_r}{\sqrt{1+q^2}},\qquad
+  B=\begin{pmatrix}1&-q&0\\-q&1+q^2&0\\0&0&1\end{pmatrix}.
+\]
+The two pressures just calculated become
+\[
+ \pi_s=\frac{2}{1+q^2}\log(r/r_*)+c_s,\qquad
+ \pi_X=-2q^2\log(r/r_*)-4q\theta+c_X .
+\]
+The first experiment distinguishes different absolute slopes. The second also detects the sense in which the layers were turned. The limit $q=0$ leaves the material in place.
+
+\readmark{fig:sector_choices}
+\begin{figure}[!b]\recordfloat{fig:sector_choices}\centering
+\includegraphics[width=.999\linewidth]{figures/sector_choices.pdf}
+\caption{One material sector and three placements from Families 3, 5, and 0, respectively. In the wider hole the image has nonzero radial and circumferential components. The shear $K=-1$ straightens the spiral, and a uniform horizontal scale factor preserves its inclination. Gold identifies the same fiber and the dot the same particle throughout.}\label{fig:sector_choices}\end{figure}
+
+\run{The sector left in place.} Now keep the particles fixed and return to the original gold spiral. By \eqref{eq:polarpressure} its potential is the angle. Can we change the inclination from radius to radius? Replace $\pi/4$ by a smooth function $\zeta(R)$ in the reference drawing and put $b=\sin(2\zeta)$. The shear of $N\ot N$ is $b/2$. By \eqref{eq:cylforce} the angular force multiplied by the radius is
+\[
+                  \tfrac12 R b'+b .
+\]
+The axial force vanishes. Thus \eqref{eq:rigid} holds precisely when the displayed quantity is constant, or equivalently
+\[
+                 \sin(2\zeta(R))=C_1+C_2/R^2 .
+\]
+Where the right side lies strictly between $-1$ and $1$ either local angle branch gives a drawing. But if it equals one at an interior radius, its derivative must vanish there. Then $C_2=0$ and the original inclination persists throughout the interval, modulo reversal of the lift. A single marked inclination has determined this entire drawing.
+
+Compare the first and last panels of \fg{sector_choices}. A common change of scale in the horizontal plane preserves the angle with a radius. The equal lengths of the two projected components of the tangent in these panels explain why the original spiral sits at the extreme value of $\sin(2\zeta)$.
+
+The assumption that the inclination depends only on radius did the work here. Without it the data in Theorem~\ref{thm:disk} allow many drawings through the very same marked line. The differential equation that determined just a few exceptional entries in the nonrigid table now determines the entire material geometry.

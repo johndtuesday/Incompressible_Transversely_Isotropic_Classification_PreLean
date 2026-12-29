@@ -1,0 +1,87 @@
+\section{A fiber that follows the comparison}\label{sec:followone}
+\crumb{A circle at the center of a bundle}
+In the rim experiment each projected fiber crossed the disk. What becomes of its label if the projected velocity vanishes? In the left drawing of \fg{sweepone} pin a point where the arrow happens to lie along the orbit. Every copy has this property, so the orbit through the pin is a fiber. On the section that entire local fiber is represented by a single stationary point. Its neighbors can run around the point, leave it, or approach it along one direction and leave along another.
+
+\subsection{One orbit and a whole neighborhood}
+What if we make \emph{all} the orbits fibers? Direct differentiation of $N=K/L$ gives
+\[
+ \grad p=\frac{\omega\times K+2\gamma K}{L^2}
+        =-\grad\log L+3\gamma\,K/L^2 .
+\]
+For an isometry $\gamma=0$. We recover parallel lines, circles, or the constant-rise helices. A pure dilation gives point rays. For a rotating dilation with center at the origin the last vector cannot be a gradient on an open set. Indeed $K\cdot\curl(K/L^2)=2\gamma\,\omega\cdot\X/L^2$ there. Every admissible open alignment has already appeared in Part~\ref{part:several}. One aligned fiber can occur for every motion by Theorem~\ref{thm:oneparticle}.
+
+How much can a single aligned fiber tell us? A small closed projected curve surrounding it already determines the pressure rate. Use the section of \eqref{eq:oneflux}, so $j>0$. Integrate the divergence of $P=jY$ over the enclosed disk. There is no flux through the curve. Thus $c=2\gamma$. Call an isolated stationary point a \emph{center} when all nearby projected curves surround it in closed loops. If $\gamma\ne0$ the twist must vanish near a center. Indeed in one period $S>0$ along $Y$ the reading $T$ would have to return to itself multiplied by $e^{3\gamma S}$.
+
+The conclusion for a rotation is very different. The pressure repeats, and the fibers can wind around the circular core in infinitely many ways.
+
+\subsection{A toroidal specimen}
+Rotate a small meridian disk about the vertical axis, the disk lying entirely on one side of the axis. Its center traces a circle. We want this one orbit to be a fiber. Draw an oval enclosing the center on the disk. Rotation carries it over a torus. If the projected fiber follows that oval, the true fiber runs on this torus. It returns to the same meridian \emph{coordinates} after a circuit of the oval, generally at a different azimuth. We must determine that advance from equilibrium.
+
+Take unit core radius. Denote cylindrical coordinates by $r,\phi,z$ and put $x=r-1$, $y=-z$ on the meridian. Here the pair $(x,y)$ is local to this construction. Seek a scalar $\psi(x,y)$ with a strict minimum at zero. Use its levels as the ovals. Choose $\kappa>0$. With $\grad_2,\divx_2$ referring to $x,y$, define
+\[
+ d=\frac{2}{r^2+\sqrt{r^4-4|\grad_2\psi|^2}},\quad
+ E=d/r^2,\qquad I=\exp(-2\kappa\psi).
+\]
+For $K=r e_\phi$ prescribe the velocity of the logotropic flow by its physical cylindrical components,
+\begin{equation}\label{eq:onetorus}
+ U=\frac{I}{r}(-d\psi_y,\,1,\,-d\psi_x),\qquad
+ N=\frac{U}{|U|},\qquad p=\log|U| .
+\end{equation}
+Then $I=K\cdot U$ as before. At zero gradient the velocity is purely circumferential. The rate $c$ is zero. Direct substitution gives equilibrium provided
+\begin{equation}\label{eq:oval}
+     \divx_2(E\grad_2\psi)+\frac Er\psi_x=2\kappa .
+\end{equation}
+
+\run{Checking the construction.} The selected root gives $1+d^2|\grad_2\psi|^2=r^2d$, hence $|U|^2=I^2d$. The meridian components of $U/|U|^2$ in the $r,z$ directions are $(-\psi_y,-\psi_x)/(rI)$. Their cylindrical divergence vanishes since $y=-z$ and $I$ depends only on $\psi$. The radial and axial components of $\curl U$ are those of $2\kappa I^2 U/|U|^2$ by differentiation of $I$. In the circumferential component the equality reduces to
+\[
+ \divx_2\big((d/r)\grad_2\psi\big)
+       =2\kappa\{d|\grad_2\psi|^2/r+1/(rd)\}=2\kappa r .
+\]
+This is \eqref{eq:oval}. We have verified both equations of \eqref{eq:weighted}, with $T=2\kappa I^2$. The direction equation follows since $N\times\curl N=-\D_N N$.
+
+\run{Making the ovals.} On $y=0$ take $\psi=\kappa x^2/2$, $\psi_y=0$. The coefficient of $\psi_{yy}$ at zero is one. The analytic Cauchy theorem gives a local analytic solution depending analytically on $\kappa$. Equation \eqref{eq:oval} makes the Hessian at zero $\kappa\unit$. Consequently the nearby small positive levels are nested ovals. Indeed the derivative along every radius is $\kappa R+O(R^2)$ at meridian distance $R$ from zero. Rotation extends this particular solution to an entire thin solid torus. Its potential is single valued. On the core $\grad p=-e_r$, the inward curvature vector of the unit circle.
+
+\run{Exactly one.} There is a short count peculiar to this construction. The gradient of $T=2\kappa e^{-4\kappa\psi}$ vanishes precisely on the core within the tube. Every comparison carries this critical set into itself since $T$ changes by a constant factor. A similarity carrying an open circular arc into the same circle preserves its radius, center, and plane. Only the axial rotation remains continuously. This argument works on arbitrarily short core arcs.
+
+\subsection{How many turns close a fiber}
+Use azimuth as parameter in \eqref{eq:onetorus}. The actual fiber satisfies
+\[
+       \frac{\dd(x,y)}{\dd\phi}=r d\,J\grad_2\psi .
+\]
+On $\psi=\kappa a^2/2$ write $(x,y)=R(\cos\chi,\sin\chi)$. The azimuthal turns per meridian circuit are
+\begin{equation}\label{eq:turnratio}
+        \mathcal W(a)=\frac{1}{2\pi}
+         \int_0^{2\pi}\frac{R}{r d\,\psi_R}\,\dd\chi .
+\end{equation}
+Since $R/a\to1$ uniformly, $\mathcal W(0)=1/\kappa$ by continuity. Divide the level equation by $a^2$ and solve for $R/a$ near one. The analytic implicit function theorem gives smooth dependence through zero. Given any desired positive ratio, start with its reciprocal for $\kappa$ and adjust $\kappa$ at small $a>0$. The derivative at zero amplitude is $-1/\kappa^2$, so the adjustment is possible.
+
+For a ratio $p_1/q_1$ in lowest terms, the fiber returns after $q_1$ meridian circuits and $p_1$ azimuthal turns. In \fg{oneturn} follow the rust oval. The ratio $2/3$ gives a trefoil. For an irrational ratio the returns are dense on the circle of azimuths. Indeed differences of returns give arbitrarily small nonzero angular increments, whose multiples come arbitrarily close to every angle. Following each return through a meridian circuit gives density on the torus.
+
+\readmark{fig:oneturn}\plate{oneturn}{One computed specimen. Left, a meridian through the core. Middle, three circuits of the rust oval. Right, a finite segment on the teal torus. Gold dots on each path start the first three circuits. The targets are $2/3$ and $\sqrt{2/5}$ turns per circuit. Density follows from the return angle.}
+
+Even with $\kappa$ fixed there are both kinds in arbitrarily thin tubes. For these data expansion of \eqref{eq:turnratio} gives
+\[
+              \kappa\mathcal W(a)=1+\tfrac{67}{4}a^2+O(a^4).
+\]
+The calculation is given in the supporting derivation~\cite[102, pp.~12--14]{Comp}. Thus every sufficiently small interval next to the core supplies an interval of ratios. The plot uses a finite Taylor approximation to the meridian solution. The proof uses the expansion at the core and the exact return map.
+
+\subsection{A sheet of aligned spirals}
+A very different possibility is a \emph{row} of stationary points. Consider a rotating dilation,
+\[
+    K=e_z+\X-e_x\times\X,\qquad O=(0,1/2,-1/2),\qquad c=2 .
+\]
+The comparison expands by $e^t$ about $O$ while turning by $-t$ about the axis parallel to $e_x$ through $O$. Carry the small segment $(x,0,0)$ by this motion. On that segment take
+\[
+     N=\frac{(x,0,1)}{\sqrt{1+x^2}},\qquad p=\log(1+x^2).
+\]
+These directions are precisely those of $K$. Thus each curve swept by a point of the segment is a fiber, as shown in \fg{alignedone}. The middle one follows a planar logarithmic spiral. Away from the middle the orbits lie on cones about the axis.
+
+\readmark{fig:alignedone}\plate{alignedone}{A segment carried by a rotating dilation. The gold spiral comes from the midpoint. Left, the other colored curves are neighboring aligned fibers. Right, their common projection along the rotation axis. The dot marks the start at $t=0$.}
+
+Can the fibers on one side of this sheet tell us what to draw on the other? Here the twist of each aligned fiber is zero by \eqref{eq:alignone}. There is an analytic untwisted solution through the sheet. Keep this entire solution for $y\ge0$ on a starting section $z=0$. On a short segment $y=-d_*$ of that section, with $d_*>0$ small, we can prescribe a sufficiently small analytic profile of $T$ and obtain smooth layouts agreeing to every order on the sheet. A nonzero constant profile already changes the twist arbitrarily close to it. The construction and count are given in \cite[108, pp.~8--16 and 109, pp.~2--4]{Comp}. The analytic profiles are small on a fixed complex disk in the coefficient norm specified there.
+
+The transport mechanism is worth seeing. Equation \eqref{eq:oneflux} gives $\D_Y T=3T$. If comparison distance $t_*$ in this planar flow takes a label to the measuring segment, its reading is the exit reading times $e^{-3t_*}$. Near the stationary row this distance becomes very large. The construction couples this backward transport to the solution for the direction and pressure starting at the row. It produces exactly one comparison even with the untwisted side fixed.
+
+There is no conflict with Theorem~\ref{thm:disk}. The plane $z=0$ is positive at the origin and samples both sides. The spiral sheet there is tangent to the fiber. Data on the sheet omit the very measurements made at the exit. Further degeneracies of a stationary projection remain covered by \eqref{eq:sectionone}. The center and the row illustrate two specific possibilities.
+
+We have lost unique continuation from a surface made of fibers. Can anything similar happen when the comparison and the fiber are visibly separated? The next examples keep an angle of $45^\circ$ between them along a surface.

@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.tex text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.html text eol=lf
+*.template text eol=lf
+*.cff text eol=lf
+*.yml text eol=lf
+SHA256SUMS text eol=lf

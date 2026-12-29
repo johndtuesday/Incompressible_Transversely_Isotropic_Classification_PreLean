@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Stealth,font=\small, line join=round]
+\begin{scope}[shift={(0,0)}]
+\node[font=\bfseries,text=navy] at (0,2.10) {A ball in the body};
+\fill[wash] (0,0) circle (1.61);
+\draw[navy!70,line width=.65pt] (0,0) circle (1.61);
+\draw[teal!55,dashed] (1.61,0) arc[start angle=0,end angle=180,x radius=1.61,y radius=.55];
+\draw[teal!65] (-1.61,0) arc[start angle=180,end angle=360,x radius=1.61,y radius=.55];
+\fill[water!20] (0,0) ellipse (1.18 and .405);
+\draw[water,thick,densely dashed] (0,0) ellipse (1.18 and .405);
+\draw[->,navy,thick] (0,0)--(131:1.61) node[midway,left] {$L$};
+\fill[navy] (0,0) circle (1.5pt) node[below=1pt] {$O$};
+\draw[amber,->,very thick] (0,0)--(0,1.35) node[right] {$\nu$};
+\end{scope}
+\begin{scope}[shift={(5,0)}]
+\node[font=\bfseries,text=navy] at (0,2.10) {Face view};
+\draw[navy!48] (0,0) circle (1.61);
+\fill[water!14] (0,0) circle (1.18);
+\draw[water,thick,densely dashed] (0,0) circle (1.18);
+\draw[water,thick,->] (0,0)--(22:1.18) node[midway,above] {$d$};
+\fill[navy] (0,0) circle (1.5pt) node[below] {$O$};
+\node[text=water] at (0,-.77) {Disk};
+\end{scope}
+\begin{scope}[shift={(10,0)}]
+\node[font=\bfseries,text=navy] at (0,2.10) {From the side};
+\draw[navy!48] (0,0) circle (1.61);
+\draw[water,very thick] (-1.18,0)--(1.18,0);
+\foreach \pt in {-1.18,1.18}{\draw[water,fill=white] (\pt,0) circle (1.9pt);}
+\draw[->,very thick,amber] (0,0)--(0,1.34) node[right] {$\nu$};
+\fill[navy] (0,0) circle (1.5pt) node[below] {$O$};
+\node[text=navy] at (-.72,.6) {$+$};
+\node[text=navy] at (-.72,-.6) {$-$};
+\end{scope}
+\end{tikzpicture}

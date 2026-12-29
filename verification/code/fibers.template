@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cauchy data and fibers • Transverse isotropy</title>
+<style>
+:root{color-scheme:light;--ink:#172f45;--sea:#006d6b;--gold:#ab6204;--rust:#ae4122;--hair:#c6d5d3}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f8f5;color:var(--ink);font:16px/1.4 system-ui,sans-serif}
+main{margin:auto;max-width:1250px;padding:22px 3vw}
+header,footer,.controls,.pair,.tab{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-top:3px solid var(--sea);padding-top:13px}small{font-size:.76em;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:var(--sea)}
+h1,h2,h3{font-family:Georgia,serif;font-weight:500;margin:3px 0}h1{font-size:clamp(1.7rem,4vw,2.45rem)}h2{font-size:1.35rem}
+button{cursor:pointer;background:transparent;color:var(--ink);border:1px solid var(--hair);border-radius:5px;padding:8px 13px;font:inherit}
+button[aria-pressed=true]{color:white;background:var(--sea);border-color:var(--sea)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.tab{justify-content:start;gap:8px;margin:17px 0 12px;font-size:.92rem}
+#intro{margin:0 0 14px;min-height:2.8em;max-width:80ch}
+.controls{padding:12px 16px;background:#e7efed; font-size:.94em;gap:18px}
+.controls label{flex:auto;display:flex;align-items:center;gap:9px;white-space:nowrap}
+input{accent-color:var(--sea);flex:1;min-width:65px}
+output{font-variant-numeric:tabular-nums;font-weight:600;min-width:3em}
+.panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:white;border:1px solid var(--hair);gap:0}
+section{padding:16px}section+section{border-left:1px solid var(--hair)}
+canvas{width:100%;height:clamp(292px,30vw,400px);display:block}
+p{margin:4px 0 10px}section p,footer{font-size:.89em;color:#455c6c}
+.gold{color:#9b5a08;font-weight:650}
+footer{padding:16px 0;align-items:start}footer div{max-width:76ch}
+#result{font:1.15em Georgia,serif;color:var(--ink);margin-bottom:8px}
+.legend{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;margin:12px auto;color:#344f60}
+#bar{background:linear-gradient(90deg,#83c9d0,#faf8f0,#edac88);border:1px solid #aec4c4;width:130px;height:11px}
+#read{background:#fff;border:1px solid var(--hair);border-top:none;padding:14px 18px}
+@media(max-width:900px){.panels{grid-template-columns:100%}section+section{border:0;border-top:1px solid var(--hair)}.controls label{flex-basis:100%}canvas{height:325px}main{padding:12px}.tab button{flex-grow:1}section{padding:10px}}
+</style>
+<main>
+<header><div><small>Transverse isotropy &nbsp; · &nbsp; Part IV &nbsp; · &nbsp; §24</small><h1>From the disk to the fibers</h1></div><button id="reset">Reset view</button></header>
+<div class="tab" role="group" aria-label="Initial data">
+<button data-key="normal" aria-pressed="false">Figure 31 · Vertical arrows</button><button data-key="cells" aria-pressed="true">Figures 32–33 · Two sine waves</button><button data-key="shear" aria-pressed="false">Straight control</button><button data-key="cross" aria-pressed="false">Control with varying pressure</button>
+</div>
+<p id="intro"></p>
+<div class="controls">
+<button id="play">Play cuts</button>
+<label>Section height <i>z</i><input type="range" value="64" min="0" max="64" id="layer"><output id="level"></output></label>
+<label>View angle<input type="range" value="0" min="-180" max="180" id="spin"><output id="deg"></output></label>
+<label><input type="checkbox" checked id="unit" style="min-width:16px;flex:0">Show unit arrows</label>
+</div>
+<div class="legend"><b>Pressure</b> <span id="min"></span><span id="bar"></span><span id="max"></span> &nbsp; <b>⊙</b> Vertical director &nbsp; <b>↗</b> Horizontal part of the director &nbsp; <span class="gold">● &nbsp;One fiber’s crossing</span></div>
+<div class="panels">
+<section><h2>1. Prescribed disk</h2><canvas id="base" aria-label="Input directions and pressure at height zero"></canvas>
+<p>Viewed from above. The colored dots on the diameter identify the fibers at right. The gold dot stays fixed on this disk.</p></section>
+<section><h2 id="section">2. Computed section</h2><canvas id="cut" aria-label="Field and crossing positions at the selected height"></canvas>
+<p>The arrows are sampled at fixed horizontal coordinates. The dots mark the new intersections of the selected fibers. A dot can leave this window.</p></section>
+<section><h2>3. Unit directors and fibers</h2><canvas id="space" aria-label="Spatial view of the selected fibers with the two disks"></canvas>
+<p>Teal arrows start on the selected cut. The gold arrow is tangent to the gold fiber. The thin gray lines give the vertical. Rotate to see all three components. The pale curves continue above the cut.</p></section>
+</div>
+<div id="read"><div id="result"></div><div id="values"></div></div>
+<footer><div>Each disk has radius π. The component pointing towards you is the positive square root of one minus the squared arrow magnitude. Ringed dots point directly towards you. In the disk views the horizontal components share one length scale. In space the arrows all have unit length before projection and fine gray lines indicate the vertical.</div>
+<div>These are different particles in one fixed body. The height slider selects one of 65 stored sections from a numerical solution on a periodically continued plane. It does not represent time.</div></footer>
+</main>
+<script>
+"use strict";
+const data=__DATA__;
+const $=s=>document.getElementById(s),pi=Math.PI,ink='#173550',sea='#006e6d',gold='#b66a05',blue='#43709a';
+let mode='cells',Q,clock=null;
+const choices={
+normal:'N₀ = (0, 0, 1) everywhere. Pressure p₀ = 0.24(cos x + cos y). The gold fiber enters at M = (π/2, 0, 0). Compare its vertical start and its inward turn.',
+cells:'Horizontal part u₀ = 0.24(sin y, sin x). Pressure p₀ = −0.0576 cos x cos y. The gold fiber Γ starts at P₀ = (π/8, 0, 0). Follow the gold crossing at each height z.',
+shear:'Horizontal part u₀ = (0, 0.36 sin x). Pressure p₀ = 0. Every fiber is straight. The gold fiber starts at (π/2, 0, 0). Rotate the view to see the slopes.',
+cross:'Horizontal part u₀ = (0, 0.36 sin x). Set p₀ = 0.16(1 − cos y). Only the pressure prescription has changed from the straight control. Gold starts at (π/2, 0, 0).'};
+const ranges={normal:[-.48,.48],cells:[-.06,.06],shear:[-.1,.1],cross:[-.36,.36]};
+function decode(s){
+ let v=new DataView(Uint8Array.from(atob(s),x=>x.charCodeAt(0)).buffer);
+ return Float32Array.from({length:v.byteLength/2},(_,i)=>v.getInt16(i*2,true)/5000)
+}
+function surface(id){
+ const c=$(id),w=c.clientWidth,h=c.clientHeight,d=Math.min(2,devicePixelRatio||1);
+ c.width=Math.round(w*d);c.height=Math.round(h*d);
+ const a=c.getContext('2d');a.scale(d,d);a.lineCap='round';a.lineJoin='round';
+ function dot([x,y],col,r){a.fillStyle=col;a.beginPath();a.arc(x,y,r,0,pi*2);a.fill();a.strokeStyle='#fff';a.lineWidth=1;a.stroke()}
+ function text([x,y],s,col=ink){a.textAlign='center';a.fillStyle=col;a.font='italic 15px Georgia';a.fillText(s,x,y)}
+ function line(P,c,lw){a.beginPath();a.lineWidth=lw;a.strokeStyle=c;P.forEach(([x,y],i)=>i?a.lineTo(x,y):a.moveTo(x,y));a.stroke()}
+ return {a,w,h,dot,text,line}
+}
+const vec=(t,i,k,V)=>Array.from({length:k},(_,j)=>V[(t*k+j)*Q.count+i]);
+const top=()=>mode==='cells'?10:1.6,at=(t,i)=>[...vec(t,i,2,Q.P),top()*t/64];
+const key=()=>mode==='cells'?3:5;
+function color(i){return i===key()?gold:(i===(Q.count>>1)?ink:(mode==='cells'&&i===1?blue:sea))}
+function disk(id,t){
+ const {a,w,h,dot,text,line}=surface(id);
+ const cx=w/2,cy=h/2,r=Math.min(w,h)/2-24,pt=([x,y])=>[cx+x*r/pi,cy-y*r/pi];
+ const [lo,hi]=ranges[mode];
+ // Bilinear interpolation of the pressure samples. Restrict color to the disk.
+ const shade=document.createElement('canvas');shade.width=shade.height=164;
+ const b=shade.getContext('2d'),img=b.createImageData(164,164),d=img.data;
+ const val=(x,y)=>Q.color[t*1024+((y+32)%32)*32+((x+32)%32)];
+ for(let j=0;j<164;j++)for(let i=0;i<164;i++){
+  const x=(i+.5-82)*32/164,y=(82-j-.5)*32/164,m=Math.floor(x),n=Math.floor(y),u=x-m,v=y-n;
+  const p=(1-u)*((1-v)*val(m,n)+v*val(m,n+1))+u*((1-v)*val(m+1,n)+v*val(m+1,n+1));
+  const z=Math.min(1,Math.max(-1,p/hi)),base=[250,248,240],end=z<0?[131,201,208]:[237,172,136];
+  for(let k=0;k<3;k++)d[(164*j+i)*4+k]=base[k]+Math.abs(z)*(end[k]-base[k]);
+  d[(164*j+i)*4+3]=255
+ }
+ b.putImageData(img,0,0);
+ a.save();a.beginPath();a.arc(cx,cy,r,0,2*pi);a.clip();a.drawImage(shade,cx-r,cy-r,2*r,2*r);a.restore();
+ a.strokeStyle='#839aa2';a.lineWidth=1;a.stroke();
+ text([cx+r+11,cy+5],'x');text([cx,cy-r-7],'y');
+ let marks=Array.from({length:Q.count},(_,i)=>pt(at(t,i)));
+ for(let j=-3;j<=3;j++)for(let i=-3;i<=3;i++){
+  if(i*i+j*j>14)continue;
+  const [x,y]=pt([i*pi/4,j*pi/4]),ind=t*162+(j+4)*9+i+4;
+  const X=Q.field[ind]*2*r/pi,Y=-Q.field[ind+81]*2*r/pi,L=Math.hypot(X,Y);
+  if(marks.some(([a,b])=>Math.hypot(x-a,y-b)<7+L/2))continue;
+  if(L<1.2){dot([x,y],ink,4.2);dot([x,y],'white',2.7);dot([x,y],ink,1.8);continue}
+  const f=[x+X/2,y+Y/2],s=Math.min(.43,5/L);
+  line([[x-X/2,y-Y/2],f],ink,1.65);
+  line([[f[0]-s*(X+.55*Y),f[1]-s*(Y-.55*X)],f,[f[0]-s*(X-.55*Y),f[1]-s*(Y+.55*X)]],ink,1.65);
+ }
+ marks.forEach((p,i)=>{if(Math.hypot(p[0]-cx,p[1]-cy)<=r+.01)dot(p,color(i),i===key()?5.4:3.35)});
+}
+function draw(){
+ const t=+$('layer').value,ang=+$('spin').value*pi/180;
+ const P=at(t,key()),N=vec(t,key(),3,Q.N),H=top(),cell=mode==='cells';
+ $('level').textContent=P[2].toFixed(2);$('deg').textContent=$('spin').value+'°';
+ $('section').textContent=(t?'2. Computed at z = ':'2. Initial cut at z = ')+P[2].toFixed(2);
+ disk('base',0);disk('cut',t);
+ const {w,h,dot,line,text}=surface('space'),sc=Math.min(w/8.65,h/(cell?15.5:8.25)),ca=Math.cos(ang),sa=Math.sin(ang);
+ const ce=cell?.934:.81,se=Math.sqrt(1-ce*ce);
+ const proj=([x,y,z])=>[w/2+sc*(ca*x+sa*y),h/2-sc*(ce*(z-H/2+.35)+se*(ca*y-sa*x))];
+ const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i));
+ for(const z of [0,P[2]])line(seq(81,i=>proj([pi*Math.cos(i*pi/40),pi*Math.sin(i*pi/40),z])),'#819ca5',1);
+ for(let i=0;i<Q.count;i++){
+  if(t<64)line(seq(65-t,j=>proj(at(t+j,i))),'#c8d2d6',1.55);
+  if(t)line(seq(t+1,j=>proj(at(j,i))),color(i),i===key()?3:1.8);
+  dot(proj(at(0,i)),color(i),3.5);
+ }
+ for(let i=0;i<Q.count;i++)dot(proj(at(t,i)),color(i),i===key()?5:3.3);
+ if($('unit').checked){
+  // An orthonormal camera. Each tip is the projection of X+N.
+  const tip=(p,n,c)=>{
+   const s=proj(p),u=proj(p.map((x,i)=>x+n[i])),d=proj([p[0],p[1],p[2]+1]);
+   const x=u[0]-s[0],y=u[1]-s[1],L=Math.hypot(x,y),q=Math.min(.5,5.2/L);
+   line([s,d],'#99aebb',1);line([s,u],c,c===gold?2.6:1.55);
+   line([[u[0]-q*(x-.52*y),u[1]-q*(y+.52*x)],u,[u[0]-q*(x+.52*y),u[1]-q*(y-.52*x)]],c,1.68);
+   dot(s,c,c===gold?4.2:2.1)
+  };
+  for(const j of [-2,0,2])for(let i=-3;i<=3;i++){
+   const ind=t*162+(j+4)*9+i+4,u=Q.field[ind],v=Q.field[ind+81];
+   const base=[i*pi/4,j*pi/4,P[2]],a=proj(base),b=proj(P);
+   if(Math.hypot(a[0]-b[0],a[1]-b[1])<.46*sc)continue;
+   tip(base,[u,v,Math.sqrt(1-u*u-v*v)],sea)
+  }
+  const norm=Math.hypot(...N);tip(P,N.map(x=>x/norm),gold);
+ }
+ const show=V=>'('+V.map(x=>(Math.abs(x)<.0005?0:x).toFixed(3)).join(', ')+')';
+ $('result').textContent='Gold fiber at this height  ·  Particle '+show(P)+'    ·    Director '+show(N);
+ $('values').textContent=cell?'Distance to the central fiber is '+Math.hypot(...P.slice(0,2)).toFixed(3)+', or '+(8*Math.hypot(...P.slice(0,2))/pi).toFixed(2)+' times the initial spacing.':'The gold fiber begins at (π/2, 0, 0). The spatial view shows seven fibers from the same diameter.';
+}
+function stop(){clearInterval(clock);clock=null;$('play').textContent='Play cuts'}
+function select(k){
+ stop();mode=k;Q={count:data[k].count};
+ for(let name of ['P','N','field','color'])Q[name]=decode(data[k][name]);
+ document.querySelectorAll('[data-key]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.key===mode)));
+ $('intro').textContent=choices[k];$('min').textContent=ranges[k][0].toFixed(2);$('max').textContent=ranges[k][1].toFixed(2);draw()
+}
+document.querySelectorAll('[data-key]').forEach(b=>b.onclick=()=>select(b.dataset.key));
+$('unit').onchange=draw;$('spin').oninput=draw;$('layer').oninput=()=>{stop();draw()};
+$('play').onclick=()=>{if(clock!==null)return stop();if(+$('layer').value===64)$('layer').value=0;draw();$('play').textContent='Pause';
+clock=setInterval(()=>{$('layer').value=+$('layer').value+1;draw();if(+$('layer').value>=64)stop()},105)};
+$('reset').onclick=()=>{$('unit').checked=true;$('layer').value=64;$('spin').value=0;select('cells')};
+window.addEventListener('resize',draw);select('cells');
+</script></html>

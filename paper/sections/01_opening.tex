@@ -1,0 +1,88 @@
+\maketitle\vspace{-1.9em}
+\begin{abstract}
+We study universal deformations of incompressible transversely isotropic hyperelastic solids. A placement specifies the position of each particle and a material layout specifies one unoriented line at each particle of the reference body. The stored energy is a common smooth function of four invariants, two of which involve the material line. There is no separate dependence on position. In the absence of body forces, each law must admit its own balancing pressure. We classify all smooth placement--layout pairs satisfying this requirement locally.
+
+We show that sixteen fixed polynomial energies suffice to test universal equilibrium. The isotropic laws restrict the placement to the six families of Ericksen's problem. For each nonrigid member we determine all admissible layouts without imposing the symmetries of the strain on the material lines. Even with three distinct constant principal stretches and fixed axes, the fibers may be parallel within each plane normal to a principal axis and turn by an arbitrary smooth angle from plane to plane.
+
+For a rigid placement the divergence of the orthogonal projection onto the material line must be a gradient. This condition also suffices. A smooth unit vector field and a smooth potential prescribed on a disk determine a unique local solution when the directions make angles less than $45^\circ$ with its normal. Every admissible layout arises locally in this way, including layouts with no continuous symmetry. The equations also describe steady Euler flow with logarithmic pressure at Mach number $\sqrt2$ and, in the absence of spreading, incompressible Euler flow at unit speed. We classify the layouts obtained by suppressing bending, spreading, twist, or shear in turn. With zero shear the fibers are parallel lines, rays from a point, coaxial circles, or coaxial helices of common rise per turn. We classify layouts with two or more independent infinitesimal similarities and give necessary and sufficient conditions on the disk data for exactly one.
+\end{abstract}
+\thispagestyle{plain}
+
+\clearpage\phantomsection\pdfbookmark[1]{Contents}{paper-contents}\crumb{Contents}{\small\linespread{.777}\selectfont\tableofcontents}
+\authorpreface
+\section{Introduction}\crumb{Introduction}
+\subsection{Universal deformations of transversely isotropic solids}
+Ericksen's problem~\cite{Ericksen} asks which deformations of an incompressible isotropic hyperelastic solid can be maintained in static equilibrium, without body forces, for every choice of the stored energy. Prescribe the position of every particle. This assignment of positions is the \emph{placement}. Change the energy law while keeping the placement fixed. We may change the pressure enforcing incompressibility and the tractions applied to the boundary. If we can maintain the placement for every law, the deformation is \emph{universal}. In our study of Ericksen's problem~\cite[Theorem~10.1 and Table~11]{Evans} we proved that the six classical families exhaust the local possibilities.
+
+\run{Two preferred lines.} In an incompressible monoclinic solid one also specifies two oblique lines at each particle of the reference body~\cite{Mono}. Their arrangement is the \emph{material layout}. We can describe it locally by two unit vector fields. Either arrow can be reversed without changing its line. A curve tangent to one of the fields is a \emph{fiber} of that family. Which placements and layouts together give universal equilibrium?
+
+The stored energy can ignore both lines. Consequently the placement must still belong to one of the six families. We could fix the constants in each placement and determine all its supporting layouts. We found new layouts even for nonrigid placements. For example, a block stretched equally in two directions can carry pairs that turn together from layer to layer although the strain is uniform~\cite[\S22]{Mono}.
+
+The hardest case was the identity placement. Every particle stays where it is. Translating or rotating the whole body gives the same equilibrium problem. Even with the angle between the two lines held fixed, equilibrium imposes three geometric partial differential equations. Two test the forces due to tensions along the individual directions. The third tests their coupling. Which two unit vector fields meeting everywhere at the same oblique angle satisfy all three?
+
+Combining differential geometry with algebraic geometry, we found just three families~\cite[Theorems~14.1 and 28.1]{Mono}. The lines can lie in parallel planes, with their common orientation changing from plane to plane. They can lie on coaxial circular cylinders, winding at inclinations that change from cylinder to cylinder. In the third family they lie in parallel planes and meet the radii from a common axis at fixed angles. Two of the three families were new.
+
+\run{One preferred line.} Here we study incompressible \emph{transversely isotropic} solids. The material distinguishes one line at each particle and treats all directions perpendicular to it alike. Its energy is a common function of four measurements. Two describe the strain alone. Two measure the stretch of the fiber and the effect of shear relative to it. There is no separate dependence on position. In the monoclinic problem an energy can also detect changes in the relative angle of two lines. That source of stress is absent here.
+
+We again determine all supporting layouts for each of the six families. All results are local. We work in a neighborhood of an interior particle and may reduce its size. On inflating a spherical shell, for example, even a small patch must be reinforced radially. In bending a block into a cylindrical sector we can choose a different fiber inclination in each of a family of parallel planes in the block. Which features of the placement govern that freedom?
+
+For the identity placement the difference from the monoclinic case is more striking still. We can prescribe the directions of all the fibers crossing a small disk within a range of inclinations and still have an arbitrary function of two variables at our disposal. To see what this freedom means for design, we first look at a specimen in which the placement changes the shapes of the fibers.
+
+\subsection{The geometry of a placement and a material line}
+Cut a sector from a thick circular tube. In the left drawing of \fg{sector} the colored curves meet every radius at $45^\circ$. Repeat the drawing on each cross section perpendicular to the tube axis. Follow the dark particle on the gold fiber into the two other drawings.
+
+Let $\X$ and $\x$ denote the positions of a particle in the reference and current bodies. The placement $\x=\chi(\X)$ has derivative $\mathbf F$, the deformation gradient. If $N$ is a unit tangent to the material fiber, the image of that tangent is $\mathbf F N$. Its length is the fiber stretch. Its direction tells us how to continue the curve in the current body. We can choose three perpendicular unit steps with mutually perpendicular images. Their directions in the reference body are \emph{principal directions}. The lengths of the images are the \emph{principal stretches}.
+
+In the middle drawing we have widened the hole, keeping each particle at its original angle and height. In the right drawing we have turned successive cylindrical layers through different angles, keeping radius and height fixed. Both placements preserve volume. Both solve Ericksen's problem. Will both work for the material drawing on the left?
+
+Look where the gold fiber meets the inner circular edge. There a short step along either image gains two units circumferentially for each unit gained radially. Follow the gold curve outwards. In the right drawing the ratio stays two. In the middle drawing it decreases. Only the turn of the layers works for every energy.
+
+Here is how we can tell. In the current body the force per unit volume from the elastic stress must be balanced by pressure. A pressure gradient does zero work around any small closed path. In the widened sector, try an energy equal to the squared fiber stretch. The force passes this test. Multiply that energy by the sum of the squares of the three principal stretches. This sum varies from cylinder to cylinder. The work along two short circular arcs traversed in opposite senses now fails to cancel, even after we include the radial steps closing the path. This one law rules out the placement. For the turned layers we can construct a balancing pressure for every law. Section~\ref{sec:universal} gives both calculations.
+
+\readmark{fig:sector}\begin{figure}[!b]\recordfloat{fig:sector}\centering
+\includegraphics[width=1\linewidth]{figures/specimen.pdf}
+\caption{Two placements of the same marked sector. The dark dots follow one particle. The gold curves are images of one material fiber. Compare their inclinations first at the inner edge and then at the marked particle. Each small gray dot marks the axis of its own drawing.}\label{fig:sector}\end{figure}
+
+\subsection{From classification to materials design}\label{sec:introdesign}
+Suppose we want the wider hole. What can we draw on the original sector? The principal stretches now distinguish the cylindrical layers. The fibers must cross them normally or lie in them (Section~\ref{sec:widechoices}). In the first case mark the radii. In the second, unroll each cylindrical layer, draw parallel straight lines on it, and roll it up again. A smooth function of radius specifies their inclination. These choices exhaust the possibilities. In particular, we can wind helices around the tube.
+
+Now specify the rise per turn of a helix in the finished tube. Widening the hole changes the circumference but preserves the rise. On the original unrolled cylinder draw a line that climbs by the desired rise over a run of one original circumference. Equal inclination on the original cylinders, equal inclination on the finished cylinders, and equal rise per turn are three different specifications.
+
+\run{When the body stays where it is.} Every principal stretch is now one. Why should the layout matter at all? We have allowed energies whose derivative with respect to fiber stretch is nonzero at unit stretch. Thus the reference body need not be stress free. Imagine maintaining a unit tensile stress along every fiber. A curved fiber pulls towards its center of curvature. Even straight fibers can exert a net force on a short length of a bundle if the area normal to them increases from end to end.
+
+For vectors $u,v$ write $u\ot v$ for the tensor taking $w$ to $u(v\cdot w)$, where the dot denotes the Euclidean inner product. The unit tension gives the stress $N\ot N$. Its divergence, obtained by taking the divergence of each row in Cartesian axes, is the force per unit volume. With $\grad p$ denoting the gradient of a scalar potential $p$, the pressure test for this tension reads
+\[
+             \divx(N\ot N)=\grad p,\qquad |N|=1 ,
+\]
+where $|N|$ denotes length. Why does this one test suffice? With no deformation the four measurements are constant. The elastic stress for any law has one constant value along the line and another, also constant, in all perpendicular directions. Its isotropic part exerts no net force. What remains is a constant multiple of the unit tension. The same multiple of $p$ supplies a pressure for that law.
+
+Choose a small plane disk through a particle. Prescribe the two in-plane components of a unit arrow at each point, with the arrow pointing less than $45^\circ$ from a chosen normal. Its third component follows from unit length. Prescribe also the values of $p$ up to an additive constant. These three smooth functions, the \emph{Cauchy data}, determine a unique solution locally on both sides of the disk. Conversely, given any admissible layout, take the disk perpendicular to the fiber at the particle. The angle condition holds on a sufficiently small disk by continuity. Thus the construction captures every local layout.
+
+Try again to design a helix of given radius and rise. Its tangent supplies the arrow where it enters the disk. What should we prescribe at neighboring particles to make that fiber wind as required? Even fixing every arrow on the disk leaves the potential free. We shall see in Section~\ref{sec:litTI} just how much geometry that one remaining function can change.
+
+\run{Prescribing the geometry.} Follow one fiber and measure its bending. On cuts normal to it we can measure the change of area, relative rotation, and distortion of an infinitesimal bundle. We call these spreading, twist, and shear. What can we prescribe if we suppress each measurement in turn?
+
+Without bending, every fiber is straight. We must still decide how the lines pass one another. In one construction we arrange their entry sites in straight rows on a disk. Without twist, we can prescribe an initial surface cut normally by the fibers and the normal spacing to the next surface. Variation of this spacing along the surface determines how the fibers start to bend.
+
+Return now to the helix. Hold its radius and rise per turn fixed. Place neighboring helices on coaxial cylinders, giving each cylinder its own rise. These bundles have zero spreading. If we also require zero twist, the rise must vary as the square of the radius. If we require zero shear instead, the rise must be the same on all cylinders. On a cylinder of twice the given radius the two instructions would give four times the original rise and exactly the original rise, respectively. No measurement along the given fiber distinguishes the two arrangements.
+
+Must the neighbors lie on coaxial cylinders? For zero shear we prove that prescribing one circular helix of nonzero rise determines the entire local layout.
+
+\run{Repeating a pattern.} A \emph{similarity} combines translation, rotation, and uniform scaling. It preserves a layout if it carries each line into the line at the new site. We count independent velocity fields obtained by varying such a similarity continuously from the identity. These velocities, called \emph{generators}, describe the copying of the pattern. The solid remains at rest.
+
+Translation along a cylinder axis and rotation about it copy a single tangent line over the entire cylinder. Translation alone copies a line along one straight path, leaving a cross section to fill. How can we prescribe disk data to enforce one similarity and exclude every other independent one?
+
+Each construction must work for every permitted choice and recover \emph{every} equilibrium in the class. Where differential equations remain, we specify the data and their restrictions.
+
+\subsection{How to read the paper}
+Section~\ref{sec:litTI} compares the admissible layouts with earlier work on reinforcement. Section~\ref{sec:litmath} develops the fluid interpretation. For the classification follow \fg{route}. Part~\ref{part:I} starts with a particle, a tangent, and a cut through the sector. It reduces the test over all energies to finitely many experiments. Part~\ref{part:classification-overview} gives the complete local answer. The two branches can then be read independently.
+
+For a nonrigid placement find its constants in Table~\ref{tab:families} and the supporting layouts in Table~\ref{tab:atlas}. Part~\ref{part:nonrigid} proves these rows. Follow the same fiber before and after placement in Figures~\ref{fig:atlas_F0}--\ref{fig:atlas_F5}.
+
+For a rigid placement start in Part~\ref{part:line}. Compare arrows on successive disks and follow one fiber. Section~\ref{sec:euler} interprets the fibers as streamlines. Figures~\ref{fig:sixmeasures} and~\ref{fig:sixcounts} pose the two design questions. Part~\ref{part:vanish} suppresses one geometric measurement at a time. Parts~\ref{part:several} and~\ref{part:one} prescribe the number of independent similarities. Table~\ref{tab:onechoices} collects the data for a single similarity.
+
+For the cylinder with turning axes see \appsFull{A}{C}. For no spreading or no shear see \appsFull{D}{F}. For two similarities see \appsFull{G}{I}, and for one see \appsFull{J}{L}. The guide on page~\pageref{app:guide} pairs each argument with its construction. Longer proofs in \cite{Comp} are indexed by design question.
+
+\readmark{fig:route}\begin{figure}[!b]\recordfloat{fig:route}\centering
+\resizebox{.88\linewidth}{!}{\input{figures/route}}
+\caption{The two geometric problems. In Part III the strain constrains the lines. In Part IV the geometry comes from the fibers themselves. Parts V--VII impose additional requirements on the same rigid problem.}\label{fig:route}\end{figure}

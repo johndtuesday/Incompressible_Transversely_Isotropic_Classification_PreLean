@@ -1,0 +1,477 @@
+\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
+\clearpage\part{Foundations of transverse isotropy}\label{part:I}
+\crumb{Foundations}
+Follow the dark mark in \fg{sector}. We can ask where the particle goes, how its fiber turns, and what force acts across a cut through it. Each question calls for a different map.
+
+\section{Material and current configurations}\label{sec:config}\crumb{Material and current configurations}
+\subsection{A neighborhood of a particle}
+Write $\X$ for the position of a particle in the reference body $\mathcal B_0$ and $\x$ for its position in the current body $\mathcal B$. As in the isotropic problem~\cite[\S3]{Evans}, $\x=\chi(\X)$ is a static correspondence. The placement $\chi$ sends points to points. Its derivative will carry tangents. Both bodies are regions in three-dimensional Euclidean space. We shall use the point and its position vector interchangeably once an origin has been chosen.
+
+Our assertions are \emph{local}. We work about an interior particle and may shrink the region. In a tube we need not go all the way around the hole.
+
+\run{A ball and a disk.} Write $u\cdot v$ for the Euclidean dot product and $|u|=\sqrt{u\cdot u}$ for length. In either body choose a point $O$ and a length $L>0$. The open \emph{ball} of radius $L$ about $O$ consists of the points $q$ at distance $|q-O|<L$. The sphere at distance $L$ is its boundary. Any region containing such a ball about $O$ is a \emph{neighborhood} of $O$. Pass a plane through $O$ and choose a unit vector $\nu$ perpendicular to it. Within this plane the open \emph{disk} of radius $d$, with $0<d<L$, is the set of points satisfying
+\[
+                 (q-O)\cdot\nu=0,\qquad |q-O|<d .
+\]
+In \fg{ballsection} look first along $\nu$, then edge on. The rim is excluded. Reversing $\nu$ interchanges the sides of the same disk.
+
+\readmark{fig:ballsection}\begin{figure}[b]\recordfloat{fig:ballsection}\centering
+\input{figures/ballsection}
+\caption{Three views of a small neighborhood. The shaded disk is a section through the ball. In the side view the open ends mark the omitted rim. A positive step along $\nu$ takes us off the disk and into the ball on the side marked $+$.}\label{fig:ballsection}\end{figure}
+
+An open region contains a ball about each point. In a plane use disks. We will prescribe data on an interior disk and recover the drawing on both sides.
+
+\run{Smoothness.} A field assigns a value to each point. All fields and placements are smooth ($C^\infty$). Their Cartesian components have continuous derivatives of every order. On a disk we use the two in-plane coordinates.
+
+\run{Notation.} Bold $\X,\x$ denote positions. We use $X_A,x_i$ for Cartesian coordinates and reserve italic $X,Y$ for the two strain readings in this part. Write $\R$ for the real numbers.
+
+\subsection{Line elements and the deformation gradient}
+In each body choose three perpendicular unit axes, a right-handed orthonormal frame. Write $\X=(X_1,X_2,X_3)$ and $\x=(x_1,x_2,x_3)$. The vectors based at a point form its \emph{tangent space}. Write $T_{\X}\mathcal B_0$ and $T_{\x}\mathcal B$ for the two spaces at corresponding points. A material line element $U$ is the tangent $\X'(0)$ to a curve $\X(t)$ through $\X$ at $t=0$. Here $t$ labels points on the curve.
+
+The \emph{deformation gradient} $\mathbf{F}=\D\chi$ maps $T_{\X}\mathcal B_0$ to $T_{\x}\mathcal B$. Differentiating the image curve gives
+
+\begin{equation}\label{eq:push}
+ \mathbf{F}(\X)=\D\chi(\X),\qquad
+ \left.\frac{\dd}{\dd t}\chi(\X(t))\right|_{t=0}=\mathbf{F}(\X)U,\qquad
+ F_{iA}=\frac{\partial x_i}{\partial X_A}.
+\end{equation}
+Indices $A$ and $i$ refer to reference and current axes, respectively. Both run from one to three. Column $A$ lists the current components of the image of the $A$th reference unit vector. In \fg{step} follow the two dark dots across the upper arrow. Then compare the gold tangents across the lower one.
+
+\readmark{fig:step}\begin{figure}[tb]\recordfloat{fig:step}\centering
+\includegraphics[width=1\linewidth]{figures/map.pdf}
+\caption{A grid and a marked curve in the two configurations. The gold tangents $U$ and $\mathbf{F}U$ describe the local change of a line element. The marked points correspond even where the tangents differ.}\label{fig:step}\end{figure}
+
+For the map in Figure~\ref{fig:step}, up to translation and in common length units,
+\[
+ x_1=X_1+0.42X_2+0.25X_2^2,\qquad x_2=X_2,\qquad x_3=X_3 .
+\]
+A unit step in the first direction is unchanged. A unit step in the second goes to $(0.42+0.50X_2,1,0)$. Thus equal, parallel material steps at different heights can have different images.
+
+\subsection{A field in the current body}
+Write $J=\det \mathbf{F}$ for the determinant in these frames. We require $J>0$. The inverse function theorem gives a smooth local inverse $\chi^{-1}$. To read a material scalar $A$ at $\x$, first find the particle. Its value is
+\[
+                 (A\circ\chi^{-1})(\x)=A(\X),\qquad \X=\chi^{-1}(\x).
+\]
+Here $\circ$ denotes composition, with the rightmost map applied first. We often suppress this composition. Every current derivative includes it. For a line element the \emph{pushforward} of a field $U$ of material tangents is the current field $u$ given by
+\[
+               u(\chi(\X))=\mathbf{F}(\X)U(\X).
+\]
+Composing with the inverse placement locates the base of the arrow. Applying the derivative changes the arrow itself.
+
+\section{Deformation kinematics, strain, and incompressibility}\label{sec:kin}\crumb{Deformation kinematics, strain, and incompressibility}
+\subsection{Work, area, and volume at a cut}
+\run{Reading a step.} A force $v$ in the current body reads the work $v\cdot \mathbf{F}U$ on the image of a material step $U$. The same reading in the reference body defines the transpose $\mathbf{F}\T$ by
+\[
+                       (\mathbf{F}\T v)\cdot U=v\cdot \mathbf{F}U .
+\]
+Here and below we use the Euclidean dot product to represent a linear reading on steps by a vector. A scalar gradient is such a vector. Its dot product with a step gives the first-order change in the scalar. Write $\grad$ for the gradient, with a subscript indicating the coordinates of differentiation. The chain rule yields
+\[
+                \grad_{\X} A=\mathbf{F}\T\grad_{\x}(A\circ\chi^{-1})
+                          \quad\text{at corresponding points}.
+\]
+Thus a current gradient pulls back by the transpose, even though a tangent goes forward by the gradient of the placement.
+
+\run{Carrying a cut.} Let $U,V$ span a small parallelogram in the reference body. The cross product $U\times V$ is perpendicular to both sides and has length equal to the area. Use the right-hand rule in each frame. Write $\mathbf{F}^{-\mathsf T}=(\mathbf{F}^{-1})\T$. The corresponding oriented area element in the current body is
+\[
+ \mathbf{F}U\times \mathbf{F}V=(\det \mathbf{F}) \mathbf{F}^{-\mathsf T}(U\times V).
+\]
+Indeed, taking the dot product with $\mathbf{F}W$ for any third vector $W$ gives the change of the signed volume spanned by the three vectors. Thus the image of a normal line under $\mathbf{F}$ and the normal to the image surface can be different lines.
+
+Three unit steps along a positively oriented orthonormal reference frame span a unit cube. The parallelepiped spanned by their images under $\mathbf{F}$ has volume $\det \mathbf{F}$. We impose exact incompressibility,
+\begin{equation}\label{eq:incompressible}
+                         \det \mathbf{F}=1
+\end{equation}
+at every particle. Thus $J$, the oriented ratio of current to reference volume, is one.
+
+\run{Two initially perpendicular lines.} Return to \fg{step} at the dark dot, where $X_2=0$. The horizontal line has unit tangent $(1,0,0)$ and the cut $X_2=0$ has unit normal $(0,1,0)$. The horizontal tangent stays horizontal. A fiber initially normal to the cut acquires tangent $(0.42,1,0)$, whereas the normal to the deformed cut is still vertical. In general a material unit normal $n_0$ gives the current unit normal
+\[
+                 n=\frac{\mathbf{F}^{-\mathsf T}n_0}{|\mathbf{F}^{-\mathsf T}n_0|}.
+\]
+It is perpendicular to every carried tangent since $(\mathbf{F}^{-\mathsf T}n_0)\cdot \mathbf{F}U=n_0\cdot U$. When can we push a normal fiber forward and still obtain the normal line? Multiplication by $\mathbf{F}\T$ gives the test. The vector $\mathbf{F}\T \mathbf{F} n_0$ must be parallel to $n_0$. We next identify the directions with this property.
+
+
+\subsection{The two strain tensors and their axes}
+To compare lengths, form two second-order tensors, that is, linear maps on vectors. The right and left Cauchy--Green tensors are, respectively,
+\[
+                 C=\mathbf{F}\T \mathbf{F},\qquad B=\mathbf{F} \mathbf{F}\T .
+\]
+The tensor $C$ acts on material vectors and $B$ on current vectors. Both are symmetric (equal to their transposes) and positive definite (positive quadratic form on nonzero vectors). For instance $U\cdot CU=|\mathbf{F}U|^2>0$ if $U\ne0$. For a unit step $U$ its \emph{stretch} is the length $|\mathbf{F}U|$.
+
+A unit material vector $E_i$ is a \emph{principal direction} if $CE_i=b_i E_i$. The multiplier $b_i$ is its eigenvalue. Its positive square root $\lambda_i$ is the \emph{principal stretch}. Choose three such directions forming a positively oriented orthonormal frame. Normalize their images to give the current principal directions $e_i$. Then
+\[
+ e_i=\frac{\mathbf{F}E_i}{\lambda_i},\qquad Be_i=\lambda_i^2e_i,\qquad
+                   \lambda_1\lambda_2\lambda_3=1 .
+\]
+Indeed, $\mathbf{F}E_i\cdot \mathbf{F}E_k=E_i\cdot CE_k$. The vectors $e_i$ therefore form an orthonormal frame. The vectors belonging to a common eigenvalue, together with zero, form its \emph{eigenspace}. The three eigenvalues counted with multiplicity form the \emph{spectrum}. A stretch is simple, double, or triple according as it occurs once, twice, or three times. A principal plane is spanned by two orthogonal principal directions. For a double stretch the plane of equal stretch is distinguished, but any orthonormal pair in it will do. For a triple stretch every direction is principal.
+
+In \fg{stretch} the reciprocal changes of the two radii preserve the area of this particular section. Incompressibility alone preserves volume. The equal areas here follow from the third stretch being one.
+
+\readmark{fig:stretch}\begin{figure}[tb]\recordfloat{fig:stretch}\centering
+\includegraphics[width=.91\linewidth]{figures/stretch.pdf}
+\caption{An initially circular section of the unit ball in a principal plane. The principal stretches are $1.65$ and $1/1.65$ in the section and one perpendicular to it. The ellipse encloses the same area as the initial disk. Its axes belong to the current body.}\label{fig:stretch}\end{figure}
+
+\subsection{Strain invariants}
+The trace $\tr$ of a tensor is the sum of its diagonal entries in an orthonormal basis. It is unchanged when we rotate the basis. Keep bold $\X$ for position. Write italic $X,Y$ for our two strain readings, or \emph{invariants},
+\begin{equation}\label{eq:iso}
+ X=I_1=\tr B=\sum_i\lambda_i^2,\qquad
+ Y=I_2=\tr B^{-1}=\sum_i\lambda_i^{-2}.
+\end{equation}
+Apply the normal test for a carried cut. A material fiber initially perpendicular to a cut remains perpendicular precisely when its direction is principal. Every direction in a repeated eigenspace passes this test.
+
+By \eqref{eq:incompressible}, $Y$ is also the sum of the pairwise products of the squared stretches. Hence these two readings determine the unordered squared stretches. They are the roots of
+\begin{equation}\label{eq:charpoly}
+                         b^3-Xb^2+Yb-1=0 .
+\end{equation}
+
+
+\section{Geometry of the material layout}\label{sec:marks}\crumb{Geometry of the material layout}
+\subsection{The line and its two directions}
+A \emph{material layout} in this paper assigns to each particle a one-dimensional subspace of its material tangent space. We can describe that line by a unit vector $N$, called a \emph{director}. The vectors $N$ and $-N$ give the same drawing. For vectors $U,V$, define their \emph{dyad} $U\ot V$ by $(U\ot V)W=U(V\cdot W)$. For nonzero $U,V$ its images span just the line of $U$. This is what we mean by a tensor of rank one. The orthogonal projector
+\[
+                    P_N=N\ot N
+\]
+takes $V$ to its component $(N\cdot V)N$ along the line. It records the line without choosing an orientation. We require $P_N$ to be smooth. A smooth unit representative, or \emph{lift}, exists locally. Choose a fixed vector $V$ whose projection at the particle is nonzero and use $P_NV/|P_NV|$ nearby. On a connected patch, where any two points can be joined within the patch, two lifts differ by one constant sign.
+
+The name \emph{transverse isotropy} refers here to the absence of a distinguished direction in the plane perpendicular to the material line. In particular, we may rotate the two other axes of a material frame about $N$ independently at each particle. Only the line belongs to the prescribed material geometry.
+
+A \emph{fiber} is a curve tangent to the preferred line at every particle on it. With a lift chosen, we can use distance along the reference curve as parameter. In one sense of travel the curve satisfies $\X'=N(\X)$. Reversing the lift reverses the direction of travel along the same curve. Smoothness gives a unique short fiber through each particle, up to orientation and the choice of arclength origin.
+
+Follow one gold fiber in each drawing of \fg{fibers}. To detect any change of direction in the first specimen we must leave that fiber. In the other two we need only move along it.
+
+\readmark{fig:fibers}\begin{figure}[tb]\recordfloat{fig:fibers}\centering
+\includegraphics[width=.96\linewidth]{figures/fibers.pdf}
+\caption{Three material layouts. Directions can change between neighboring horizontal layers even when every individual fiber is straight. In the other drawings the fibers turn along their lengths. The gold curves each follow one fiber.}\label{fig:fibers}\end{figure}
+
+\subsection{The current line and its length}
+The image of a unit material tangent and its current unit direction are
+\begin{equation}\label{eq:line}
+              a=\mathbf{F}N,\qquad k=a/|a|,\qquad
+              N=\frac{\mathbf{F}^{-1}k}{|\mathbf{F}^{-1}k|}.
+\end{equation}
+Equation \eqref{eq:push} supplies the first formula. The last one answers a design question. Given an allowable drawing in the current body, how should we mark the material before deforming it?
+
+The dyad $a\ot a=\mathbf{F} P_N \mathbf{F}\T=|a|^2 k\ot k$ carries length information. The current orthogonal projector $k\ot k$ retains only direction. The difference matters even to a material that responds only to the extension of its preferred line.
+
+
+\section{Material invariants}\label{sec:readings}\crumb{Material invariants}
+\subsection{Extension and the fourth reading}
+First measure the squared length of the carried tangent. Then apply $C$ to the material unit tangent and measure the squared length of that vector. These operations give
+\begin{equation}\label{eq:lineinv}
+ \begin{aligned}
+ s=I_4&=a\cdot a=N\cdot C N,\\
+ j=I_5&=a\cdot Ba=N\cdot C^2N .
+ \end{aligned}
+\end{equation}
+The conventional numbering reserves $I_3$ for $\det C$, already fixed at one. Reversing the lift leaves all four readings unchanged. So does any common rotation of the current body, since all lengths and angles in these measurements are preserved.
+
+\run{The information in $j$.} Write $N_i=N\cdot E_i$ and recall that $b_i=\lambda_i^2$. Expanding $N$ in the principal frame gives
+\begin{equation}\label{eq:moments}
+ \sum_i N_i^2=1,\qquad s=\sum_i b_i N_i^2,\qquad j=\sum_i b_i^2 N_i^2 .
+\end{equation}
+Thus $j-s^2=\sum_i(b_i-s)^2N_i^2$. It vanishes exactly when the line lies in a single eigenspace, which can have dimension one, two, or three. In that event the line is principal.
+
+\readmark{fig:moments}\begin{figure}[tb]\recordfloat{fig:moments}\centering
+\includegraphics[width=.90\linewidth]{figures/moments.pdf}
+\caption{Two markings on a block with the same $\mathbf{F}$ at every particle. On the left the disk is drawn in a principal plane containing $E_2$. On the right the tangent mixes $E_1$ and $E_3$ in the plane they span. Both gold unit tangents retain their length.}\label{fig:moments}\end{figure}
+
+Take principal stretches $2,1,1/2$. The line $E_2$ has $s=j=1$. For the second drawing in \fg{moments}, choose $N=(E_1+2E_3)/\sqrt5$. Then
+\[
+    s=\frac{4+4(1/4)}5=1,\qquad
+    j=\frac{16+4(1/16)}5=\frac{13}4 .
+\]
+The extension alone cannot distinguish the two markings.
+
+\subsection{The material unit constraint}
+Write $\unit$ for the identity tensor. Since $\mathbf{F}\T B^{-1}\mathbf{F}=\unit$, substituting $a=\mathbf{F}N$ gives
+\begin{equation}\label{eq:norm}
+                       a\cdot B^{-1}a=1 .
+\end{equation}
+This is the material unit-length condition written using a current vector. It does not require $|a|=1$.
+
+
+\section{Rigid and nonrigid placements}\label{sec:rigidmaps}\crumb{Rigid and nonrigid placements}
+\subsection{Local preservation of length}
+An orthogonal matrix $Q$ satisfies $Q\T Q=\unit$. It is \emph{proper} if $\det Q=1$, so it represents a rotation. Call a placement \emph{rigid} on a connected open patch if one such rotation $Q$ and one translation $c$ give $\chi(\X)=Q\X+c$ throughout the patch. At a marked particle we call the placement rigid if it is rigid on some neighborhood of that particle. Otherwise we call it nonrigid there. All our classification questions are local in this sense. We may shrink the neighborhood without changing the question.
+
+\readmark{fig:rigid}
+\begin{proposition}\label{prop:rigid}
+On a connected open patch a placement satisfying \eqref{eq:incompressible} is rigid if and only if $C=\unit$ everywhere on that patch. Equivalently, $X=3$ throughout the patch.
+\end{proposition}
+\begin{proof}
+The arithmetic--geometric mean inequality gives $X\ge3$, with equality precisely when all stretches are one. For $C=\unit$, write $u_i=\partial_{X_i}\chi$. These vectors form an orthonormal frame. Set
+\[
+             A_{ijk}=(\partial_{X_i}u_j)\cdot u_k .
+\]
+Interchanging $i,j$ preserves $A_{ijk}$ by commutation of mixed derivatives. Interchanging $j,k$ reverses its sign by differentiation of $u_j\cdot u_k$. Consequently
+\[
+ A_{ijk}=A_{jik}=-A_{jki}=-A_{kji}=A_{kij}=A_{ikj}=-A_{ijk}.
+\]
+All derivatives of the frame vanish. Thus $\mathbf{F}$ is a single proper orthogonal matrix, and integration gives the stated form. The converse follows by differentiation.
+\end{proof}
+
+\begin{figure}[tb]\recordfloat{fig:rigid}\centering
+\includegraphics[width=.91\linewidth]{figures/rigidity.pdf}
+\caption{The gold cut has the same local deformation gradient in both drawings. In the second drawing the material immediately above and below it has been sheared.}\label{fig:rigid}\end{figure}
+
+The two grids in \fg{rigid} agree to first order along the entire gold cut. For the right grid take $x_1=X_1+\kappa X_2^2$, $x_2=X_2$, $x_3=X_3$ with $\kappa\ne0$. Then $\mathbf{F}=\unit$ on $X_2=0$, yet $X=3+4\kappa^2 X_2^2$. Every neighborhood of the cut contains stretched particles. Conversely, a nonuniform layout can occupy a rigid body. At every particle of that body the four readings are $(3,3,1,1)$, however the lines turn. Whether their turning produces a force is a question for the mechanics. To compute that force on curved fibers we will need to keep track of the turning of the coordinate axes themselves.
+
+
+\section{Cartesian, cylindrical, and spherical frames}\label{sec:coords}\crumb{Cartesian, cylindrical, and spherical frames}
+\subsection{Physical components}
+In a Cartesian formula we use $E_i,e_i$ for the chosen fixed axes. We say explicitly when the axes are principal. Choose the axis of the tube as the third coordinate axis. In the reference body write
+\[
+         \X=(R\cos\Theta,R\sin\Theta,Z).
+\]
+Here $R$ is the distance to the axis, $\Theta$ is the azimuth about it, and $Z$ is height. We take $R>0$ and choose one continuous value of the angle on our sector. This is a local angle branch. The radial, circumferential, and axial unit vectors there are
+\[
+ E_R=(\cos\Theta,\sin\Theta,0),\quad
+ E_\Theta=(-\sin\Theta,\cos\Theta,0),\quad E_Z=(0,0,1).
+\]
+Lower-case $r,\theta,z$ and $e_r,e_\theta,e_z$ will have the corresponding meanings in the current body. The \emph{physical components} of a step are its signed lengths along these orthonormal vectors. Differentiating the position gives
+\begin{equation}\label{eq:steps}
+ \dd\X=E_R\,\dd R+E_\Theta R\,\dd\Theta+E_Z\,\dd Z,\quad
+ \dd\x=e_r\,\dd r+e_\theta r\,\dd\theta+e_z\,\dd z .
+\end{equation}
+In particular, the second column of $\mathbf{F}$ is obtained by differentiating the placement with respect to $\Theta$ and \emph{dividing by $R$}. The reference unit step and the current unit step must each be measured at its own radius.
+
+The gold segment in \fg{polar} explains the division. Its length on the flattened sheet is $r\,\Delta\theta$, even though the two radial unit arrows in the body point in different directions.
+
+\readmark{fig:polar}\begin{figure}[tb]\recordfloat{fig:polar}\centering
+\includegraphics[width=.96\linewidth]{figures/polar.pdf}
+\caption{An angle increment sweeps out an arc. Cutting the cylinder along a straight line parallel to its axis and laying it flat preserves the length of that arc. In the body the orthonormal vectors turn with the angle, even for a cylinder of fixed radius.}\label{fig:polar}\end{figure}
+
+
+\subsection{Differentiation of the axes}
+For a scalar $f$ and a vector step $v$, the directional derivative is $\D_v f=v\cdot\grad f$. For a vector field differentiate each fixed Cartesian component in the same way. For a scalar $f(r,\theta,z)$ use subscripts to denote partial derivatives. The physical step lengths in \eqref{eq:steps} give
+\begin{equation}\label{eq:polargrad}
+       \grad f=f_r e_r+r^{-1}f_\theta e_\theta+f_z e_z .
+\end{equation}
+When differentiating a vector or a tensor, we must also differentiate the basis. The only nonzero derivatives of the three basis vectors with respect to the coordinates are
+\begin{equation}\label{eq:turn}
+                \partial_\theta e_r=e_\theta,\qquad
+                \partial_\theta e_\theta=-e_r .
+\end{equation}
+Consequently even a tensor with constant physical components can change as we move around a cylinder.
+
+
+\subsection{Spherical coordinates}
+For a spherical shell we use $R$ for distance to a point. Now $\X=R\omega$, where $\omega$ is a unit vector. A local coordinate system on a surface is called a \emph{chart}. In a chart away from the poles let $\varphi$ be the angle down from the positive third axis and $\Theta$ the azimuth. Then
+\[
+ \omega=(\sin\varphi\cos\Theta,\sin\varphi\sin\Theta,\cos\varphi),
+ \qquad 0<\varphi<\pi .
+\]
+A meridian is obtained by cutting the sphere with a plane through the polar axis. The orthonormal frame consists of the radial direction $\omega$, the meridian direction $\omega_\varphi$, and the azimuthal direction $\omega_\Theta/\sin\varphi$. Their physical steps are $\dd R$, $R\,\dd\varphi$, and $R\sin\varphi\,\dd\Theta$. In either configuration the radial unit field $n=\x/|\x|$ in coordinates centered at the sphere center satisfies
+\[
+ \D_v n=\frac{v-(v\cdot n)n}{|\x|}.
+\]
+Both unit tangent steps turn $n$. On a cylinder only the circumferential step does so.
+
+\subsection{The two placements of the marked sector}
+Measure all lengths in a common unit. Thus $\log R$ denotes the logarithm of the ratio of $R$ to that unit. The line and the curves of the original drawing in \fg{sector} can be written as
+\[
+ N=\frac{E_R+E_\Theta}{\sqrt2},\qquad
+        \Theta=\log R+\Theta_0,\qquad Z=Z_0 .
+\]
+Indeed, a tangent taken in the direction of increasing radius has equal radial and circumferential components if $R\,\dd\Theta=\dd R$. The constants $\Theta_0,Z_0$ select the fiber. These curves are logarithmic spirals. They meet every radius at the same angle.
+
+In the first experiment enlarge the hole without changing the angle or height of any particle. Write $\mathbf{F}_{\rm w}$ for the gradient in the physical bases of \eqref{eq:steps}. Differentiating $r^2=R^2+1$ gives $\partial_Rr=R/r$. The circumferential stretch is $r/R$, so
+\begin{equation}\label{eq:sector}
+   r^2=R^2+1,\quad \theta=\Theta,\quad z=Z,\qquad
+ \mathbf{F}_{\rm w}=\begin{pmatrix}R/r&0&0\\0&r/R&0\\0&0&1\end{pmatrix}.
+\end{equation}
+In the second experiment turn the layers while keeping radius and height fixed. The placement and its gradient $\mathbf{F}_{\rm t}$ are
+\begin{equation}\label{eq:sectorTurn}
+   r=R,\quad \theta=\Theta+\log R,\quad z=Z,\qquad
+ \mathbf{F}_{\rm t}=\begin{pmatrix}1&0&0\\1&1&0\\0&0&1\end{pmatrix}.
+\end{equation}
+Both determinants are one. In the second experiment a unit radial step gains one circumferential unit, since $r\,\partial_R\theta=1$.
+
+\readmark{fig:steps}\begin{figure}[tb]\recordfloat{fig:steps}\centering
+\includegraphics[width=.98\linewidth]{figures/steps.pdf}
+\caption{The unit circle of line elements at $R=1$ and its two images. The blue and green arrows are the columns of the plane block of the gradient. The gold diameter shows the marked line. The diagrams use the local physical bases and one scale.}\label{fig:steps}\end{figure}
+
+For the wider hole put $u=r^2/R^2$. Write $a_r=a\cdot e_r$ and $a_\theta=a\cdot e_\theta$. In both experiments $a_z=a\cdot e_z=0$. Applying the two gradients to the same $N$ and using \eqref{eq:iso} and \eqref{eq:lineinv} gives Table~\ref{tab:sector}.
+\readmark{tab:sector}\begin{table}[tb]\recordfloat{tab:sector}\centering\tabletext
+\begin{tabular}{@{}lcccc@{}}\toprule
+ & $(a_r,a_\theta)$ & $X=Y$ & $s$ & $j$\\\midrule
+Wider hole & $(1/\sqrt u,\sqrt u)/\sqrt2$ & $1+u+1/u$ & $(u+1/u)/2$ & $(u^2+1/u^2)/2$\\
+Layer turn & $(1,2)/\sqrt2$ & $4$ & $5/2$ & $13/2$\\\bottomrule
+\end{tabular}
+\caption{The two images of a unit material step and the four readings. Here $u=1+1/R^2$ depends on the particle. In the second experiment the readings are the same at every particle.}\label{tab:sector}\end{table}
+Compare the rows of Table~\ref{tab:sector}. For the wider hole we can infer the cylinder from $s$ alone since $u>1$ and $u+1/u$ increases with $u$. For the turned layers even all four readings together fail to distinguish two cylinders.
+
+\section{Geometric differentiation and surface geometry}\label{sec:diff}\crumb{Geometric differentiation and surface geometry}
+\subsection{Directional derivatives and tensor divergence}
+For current vector fields $u,v$ and a tensor field $M$, compute the directional derivative and the two divergences in a fixed orthonormal Cartesian frame,
+\[
+ \D_v u=(v\cdot\grad)u,\qquad
+ \divx v=\sum_i\partial_{x_i}v_i,\qquad
+ (\divx M)_i=\sum_j\partial_{x_j}M_{ij}.
+\]
+The divergence of a vector is a scalar. The divergence of a tensor is a vector, obtained here by taking the divergence of each row. In particular, the product rule gives
+\begin{equation}\label{eq:dyad}
+  \divx(u\ot v)=\D_v u+u\,\divx v .
+\end{equation}
+Take $u=v$ a unit tangent. Its rate of change along a curve per unit arc length is the \emph{curvature vector} $\D_v v$. This vector is perpendicular to $v$ since $\D_v(v\cdot v)=0$. The remaining term $(\divx v)v$ is along the curve. We will give it a geometric interpretation in Part~\ref{part:line}.
+
+\subsection{Circulation and potentials}
+Walk once around a closed curve in the current body. The \emph{circulation} of a vector field $f$ is the integral $\oint f\cdot\dd\x$ of its tangential component along the walk. If $f=\grad P$ for some scalar $P$, the integral along any path gives the difference of $P$ at its ends. We call $P$ a \emph{potential} for $f$. Its change around a closed path is zero.
+
+The \emph{curl} of $f$, written $\curl f$, is the vector whose components in a right-handed Cartesian frame are $\partial_{x_2}f_3-\partial_{x_3}f_2$ and its cyclic permutations. Its component normal to a small oriented disk measures the limiting circulation around the rim per unit disk area, with the sense of travel given by the right-hand rule about the normal. A gradient has zero curl by commutation of mixed derivatives.
+
+If $\curl f=0$ throughout a ball, we can recover a potential by integrating along a radius. With $\x_*$ its center and $h=\x-\x_*$, define
+\[
+             P(\x)=\int_0^1 f(\x_*+t h)\cdot h\,\dd t .
+\]
+When $\curl f=0$, the matrix $\D f$ is symmetric. Differentiation in the direction $v$ converts the integrand into $\frac{\dd}{\dd t}[t f(\x_*+th)\cdot v]$. Thus $\grad P=f$. The potential is unique up to a constant on a connected ball. On a region surrounding a hole one would also have to check circulation around the hole.
+
+
+\subsection{Tangent fields and the bending of a surface}
+The velocities of curves in a smooth surface $\Sigma$ through a point span its tangent plane there. Choose a unit normal $n$ locally. Then the map $\Pi=\unit-n\ot n$ projects a vector into the tangent plane. For tangent fields $u,v$ the part of $\D_u v$ seen within the surface is $\nabla^\Sigma_u v=\Pi\D_u v$. The normal component of the original derivative $\D_u v$ is $-v\cdot\D_u n$, by differentiation of $v\cdot n=0$. The linear map $u\mapsto\D_u n$ thus records the bending of the surface, with the outward convention giving $1/r$ on a sphere of radius $r$ in both tangent directions.
+
+A tangent field $v$ is \emph{parallel on the surface} if $\nabla^\Sigma_u v=0$ for every tangent direction $u$. A plane permits constant fields. On a cylinder the fields $e_\theta,e_z$ are both parallel, since the derivative of $e_\theta$ is normal. Thus on cutting and unrolling a cylinder, parallel fields become ordinary constant fields. The distinction between parallelism within a surface and constancy in space will matter when the surface itself is prescribed by the placement.
+
+\section{Constitutive response and ordinary equilibrium}\label{sec:response}\crumb{Constitutive response and ordinary equilibrium}
+\subsection{The constitutive class}\label{sec:law}
+An elastic solid is \emph{hyperelastic} when its elastic work is obtained by varying a stored energy. We require a superposed rigid motion to leave the energy unchanged. This requirement is called \emph{objectivity}. A superposed rotation $Q$ in the current body replaces $(B,a)$ by $(QBQ\T,Qa)$ and leaves all four readings unchanged. A rotation of the reference axes about the preferred line and a reversal of its lift also leave them unchanged. We specify the constitutive class directly. The stored energy per unit reference volume is
+\begin{equation}\label{eq:energy}
+                  W(X,Y,s,j).
+\end{equation}
+We allow every smooth real function of these four arguments on a neighborhood of the attained values. The same function is used at every particle. The reference projector $P_N$ can vary from particle to particle, but $W$ has no further position argument. We impose no sign or convexity restriction on these test functions. All results concerning material laws below refer to precisely this class.
+
+We use $W_X,W_Y,W_s,W_j$ for the four partial derivatives, evaluated at the readings unless otherwise indicated. The arguments of the function can be varied independently when specifying a law, even if the readings actually made in one experiment satisfy relations. For example, $X=Y$ in both rows of Table~\ref{tab:sector} does not identify the responses of the two linear laws $W=X$ and $W=Y$.
+
+\subsection{Work and the elastic Cauchy stress}
+The double contraction of two matrices $M,L$ is $M:L=\tr(M\T L)=\sum_{i,j}M_{ij}L_{ij}$. Give the current body a virtual displacement $\epsilon u(\x)$, keeping the reference marking fixed. Let $\delta$ denote differentiation at $\epsilon=0$ and let $L=\D_{\x}u$ be the displacement gradient. Differentiating $\chi+\epsilon u\circ\chi$ first in position and then in $\epsilon$ gives $\delta \mathbf{F}=LF$.
+
+Since the term linear in $\epsilon$ in $\det(\unit+\epsilon L)$ is $\epsilon\tr L$, volume preservation to first order requires $\tr L=0$. Every such matrix can occur. For instance, apply a further deformation with constant gradient $\exp(\epsilon L)$, defined by the exponential series with matrix powers. Its determinant is $\exp(\epsilon\tr L)=1$ and its derivative at zero is $L$.
+
+The elastic Cauchy stress $\Sigma_W$ is a symmetric tensor in the current body. It represents elastic work per unit current volume through $\delta W=\Sigma_W:L$. The volume convention is immaterial here by \eqref{eq:incompressible}. Adding a multiple of the identity does not change this work. We fix one representative by differentiating exactly the formulas for the four readings given above.
+
+Since $\delta a=La$ and $\delta B=LB+BL\T$, differentiation of $B^{-1}B=\unit$ gives $\delta B^{-1}=-B^{-1}L-L\T B^{-1}$. We name the two dyadic tensors $D,H$ and introduce a half stress $T_i$ for each reading $i\in\{X,Y,s,j\}$. The factor of two will be common to all four variations. Put
+\begin{equation}\label{eq:channels}
+ D=a\ot a,\quad H=a\ot Ba+Ba\ot a,\qquad
+ (T_X,T_Y,T_s,T_j)=(B,-B^{-1},D,H).
+\end{equation}
+The italic $D$ denotes a tensor. The upright $\D_v$ denotes a derivative. The variation of reading $i$ is $2T_i:L$. For example,
+\[
+ \delta j=2(La)\cdot Ba+a\cdot(LB+BL\T)a=2H:L .
+\]
+Thus our choice of elastic stress and its half $T[W]$ are
+\begin{equation}\label{eq:stress}
+ \boxed{\quad \Sigma_W=2T[W],\qquad
+       T[W]=W_X B-W_YB^{-1}+W_sD+W_jH .\quad}
+\end{equation}
+
+\subsection{Traction and force balance}
+Cut the current body by a small surface. The force per unit current area acting on the side with outward unit normal $\nu$ is the \emph{traction}. An incompressible solid can supply a normal traction through an unknown scalar pressure $\pi_W$. With positive pressure compressive, the total Cauchy stress and the resulting traction are
+\[
+        \sigma_W=\Sigma_W-\pi_W\unit,\qquad
+        t(\nu)=\sigma_W\nu=\Sigma_W\nu-\pi_W\nu .
+\]
+The spherical part of a stress $M$ is $(\tr M/3)\unit$. Changing its coefficient in the elastic stress would change $\pi_W$ by the same amount. Even with \eqref{eq:stress} fixed, the multiplier is generally different from the mean compressive stress $-\tr\sigma_W/3$.
+
+In the vector triangle of \fg{traction}, adjusting pressure moves the tip of the traction along the normal. Its projection onto the cut is fixed by the elastic response.
+
+\readmark{fig:traction}\begin{figure}[tb]\recordfloat{fig:traction}\centering
+\includegraphics[width=.94\linewidth]{figures/traction.pdf}
+\caption{Opposite faces carry opposite tractions. At right we turn the axes to put $\nu$ along the horizontal. The elastic traction (blue) and the pressure traction (red) add to the total traction (green).}\label{fig:traction}\end{figure}
+
+Integrate $M\nu$ over the boundary of a small ball and divide by its volume. By the divergence theorem the limit as the ball shrinks to its center is $\divx M$, the force per unit volume. In the absence of body forces static equilibrium on every small region requires $\divx\sigma_W=0$. Conversely this equation gives force balance on every such region. Symmetry of \eqref{eq:stress} supplies moment balance.
+
+\begin{definition}[Equilibrium for one law]\label{def:ordinary}
+A placement and a layout are in equilibrium for $W$ if a smooth $\pi_W$ exists on the current ball with
+\begin{equation}\label{eq:balance}
+               \divx\Sigma_W=\grad\pi_W .
+\end{equation}
+\end{definition}
+There is no prescription of boundary traction in this question. If the pressure has been found, the boundary tractions needed on any smaller piece are given by $t(\nu)$. Adding a spatial constant to the pressure preserves \eqref{eq:balance} and changes those tractions. The freedom to make that change will be understood throughout.
+
+
+\section{Universal equilibrium and constitutive tests}\label{sec:universal}\crumb{Universal equilibrium and constitutive tests}
+\subsection{The fixed body and its pressures}
+Now fix both the placement and the marked lines. Replace one material law by another. We are free to recompute the pressure, including its spatially varying part.
+
+\begin{definition}[Universal equilibrium]\label{def:universal}
+A smooth incompressible placement and a smooth material line layout form a universal pair if for every energy \eqref{eq:energy} there is a pressure satisfying \eqref{eq:balance}. The same placement and the same layout must work for all these laws.
+\end{definition}
+
+With the pair fixed, choose an energy and then find its pressure. Even replacing $W$ by $2W$ doubles the required pressure gradient. Conversely, changing $W$ does not allow us to choose a different line at a particle. These distinctions are particularly useful when a law is used to exclude a proposed layout.
+
+
+\subsection{The pressure test}
+On our current ball a force is a gradient exactly when it has zero curl. For any tensor $M$ write $\low M$ for the curl of its divergence. The test for one law is therefore
+\begin{equation}\label{eq:curltest}
+       \low M=\curl\divx M,\qquad
+       \text{equilibrium for }W\quad\Longleftrightarrow\quad
+                         \low T[W]=0 .
+\end{equation}
+We omitted the common factor two. If $P$ is a potential for $\divx T[W]$, the physical multiplier in \eqref{eq:balance} is $2P$ up to a constant.
+
+\run{A product law.} Write $f_i=\divx T_i$ for each of the four tensors in \eqref{eq:channels}. We call $f_i$ a force for short. The physical elastic force per unit volume for the law $W=i$ is $2f_i$. The laws $X$ and $s$ test $f_X$ and $f_s$. The law $Xs$ instead tests
+\begin{equation}\label{eq:product}
+  \divx(sB+XD)=s f_X+X f_s+B\grad s+D\grad X .
+\end{equation}
+The last two terms make this a different experiment, even on a body for which the linear laws both work.
+
+\subsection{Force in a cylindrical frame}
+In \eqref{eq:sector} and \eqref{eq:sectorTurn}, all entries of the half stress in the moving orthonormal basis $(e_r,e_\theta,e_z)$ depend at most on $r$. Let $M$ be any symmetric tensor of this kind, writing $M_{ij}=e_i\cdot M e_j$. A prime denotes differentiation with respect to $r$.
+
+
+By \eqref{eq:dyad} and \eqref{eq:polargrad}--\eqref{eq:turn}, $\divx e_r=1/r$ and $\divx e_\theta=\divx e_z=0$. Expand $M$ as the sum of $(Me_i)\ot e_i$ over the three current basis vectors. This gives
+\[
+           \divx M=\partial_r(Me_r)+\frac1r Me_r+
+                        \frac1r\partial_\theta(Me_\theta).
+\]
+The last derivative acts on the basis alone. Write $f=\divx M$ and $f_i=f\cdot e_i$ here for its three physical components. Then
+\begin{equation}\label{eq:cylforce}
+ \begin{aligned}
+ f_r&=M_{rr}'+(M_{rr}-M_{\theta\theta})/r,\\
+ f_\theta&=M_{r\theta}'+2M_{r\theta}/r,\\
+ f_z&=M_{rz}'+M_{rz}/r.
+ \end{aligned}
+\end{equation}
+Both the change of area and the turning basis contribute to the factor two.
+
+\begin{lemma}\label{lem:cyl}
+On a local sector a force with these components is a gradient exactly when
+\begin{equation}\label{eq:circulation}
+             (r f_\theta)'=0,\qquad f_z'=0 .
+\end{equation}
+The circumferential component of $Me_r$ is the shear $M_{r\theta}$. For equilibrium it must have the form $c_0+c_1/r^2$ with $c_0,c_1$ constant.
+\end{lemma}
+\begin{proof}
+If $P$ is a potential, \eqref{eq:polargrad} gives $P_r=f_r$, $P_\theta=rf_\theta$, $P_z=f_z$. Commuting partial derivatives gives \eqref{eq:circulation}. Conversely, when $rf_\theta=C$ and $f_z=D_0$, a potential is
+\[
+                    \int_{r_*}^{r} f_r(\rho)\,\dd\rho+C\theta+D_0z .
+\]
+Finally $rM_{r\theta}'+2M_{r\theta}=C$ integrates to the claimed form.
+\end{proof}
+The angular term in the potential is allowed on our local patch. Requiring a single pressure on a complete annulus would change the question.
+
+\subsection{The wider hole}
+Use $M=T[W]$. The forces in this calculation are divergences of the half stress. First try $W=s$. From the two components of $a$ in the wider hole, $M_{r\theta}=a_r a_\theta=1/2$ and $M_{rz}=0$. Thus $r f_\theta=1$ and $f_z=0$. The force is a gradient. For the product law $W=Xs$, the term $sB$ is diagonal and $XD$ gives $M_{r\theta}=X/2$. The first reading as a function of the current radius is
+\[
+                    X=3+\frac{1}{r^2(r^2-1)} .
+\]
+This time the axial component of the curl of the force is
+\begin{equation}\label{eq:reject}
+         \frac1r(r f_\theta)'=\frac1r\left(\frac r2 X'+X\right)'
+                             =\frac{4}{(r^2-1)^3} .
+\end{equation}
+It is nonzero on every open patch. No pressure can balance this force.
+
+Trace the path in \fg{circulation}. On an arc the work per unit angle is $r f_\theta$. Thus two different heights on the red graph give a closed path on which the force does nonzero work.
+
+\readmark{fig:circulation}\begin{figure}[tb]\recordfloat{fig:circulation}\centering
+\includegraphics[width=.91\linewidth]{figures/circulation.pdf}
+\caption{For the wider hole, compare the work along arcs at $r_1$ and $r_2$ through the same angle in opposite directions. The radial contributions around the closed path cancel. The two arcs cancel for the linear law and fail to cancel for the product law. Forces here are computed using half the elastic stress.}\label{fig:circulation}\end{figure}
+
+\subsection{The turned layers}
+For \eqref{eq:sectorTurn} we have $a=(1,2,0)/\sqrt2$ in physical components and $B$ has a constant plane block with $B_{rz}=B_{\theta z}=0$. The four readings are constant. For every law the entries of $M$ are therefore constant in the polar basis, and $M_{rz}=0$. By \eqref{eq:cylforce} a potential for the force is
+\[
+                 P=(M_{rr}-M_{\theta\theta})\log r+2M_{r\theta}\theta .
+\]
+Thus the second experiment succeeds for the whole class.
+
+We have answered two questions about the same drawing in different ways. To reject the first placement we found a single law. To accept the second we kept the law arbitrary. Can we decide every such question by trying a fixed finite list of laws?

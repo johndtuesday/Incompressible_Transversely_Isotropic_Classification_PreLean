@@ -1,0 +1,148 @@
+\section{How far the fibers can be inclined}\label{sec:oneangle}
+\crumb{Inclination to the comparison}
+\subsection{The best initial surface}
+Let $L=|K|>0$, $k=K/L$. Measure the angle $\theta$ to the \emph{line} of the motion by $\cos\theta=|N\cdot k|$, $0\le\theta\le\pi/2$. The angle is the same everywhere along a comparison orbit. Where $\cos\theta>0$ we may take the lift with positive dot product. At right angles keep a smooth lift even if the dot product changes sign.
+
+Every swept surface has $K$ as a tangent. Its normal can therefore see at most the component of $N$ perpendicular to $K$. Any prescribed plane through that tangent at the mark can be obtained by sweeping a suitable short arc. Hence
+\begin{equation}\label{eq:bestcut}
+         \max_{|n|=1,\ n\cdot K=0} N\cdot n
+             =|N-(N\cdot k)k|=\sin\theta .
+\end{equation}
+Look across the screw of \fg{sweepone} and tip an arrow toward the orbit. The best available normal is shown in \fg{inclineone}. Even after allowing the surface itself to change, the positive initial surface is lost at $45^\circ$.
+
+\begin{theorem}[Free data on an arc]\label{thm:freearc}
+A positive swept surface exists at the mark exactly when $\theta>\pi/4$. Prescribe $K,c$, choose a transverse arc, and on it give two smooth direction coordinates and one smooth pressure function up to a constant. Require positivity against the swept normal. These data give a unique local equilibrium with the prescribed comparison and exhaust this range. Retain count one by Theorem~\ref{thm:diskcount}.
+\end{theorem}
+\begin{proof}
+Strict positivity at the mark persists after restriction. The construction and uniqueness of Section~\ref{sec:prescribed} apply. For the converse take the maximizing normal in \eqref{eq:bestcut}, sweep an arc with this normal at the mark and restrict the given solution.
+\end{proof}
+
+\readmark{fig:inclineone}\plate{inclineone}{The same unit arrow tips towards the vertical comparison. The horizontal segment gives the largest projection on a swept normal. The dashed line in the direction of that projection marks the length $1/\sqrt2$.}
+
+\subsection{The same angle in the fluid}
+For the logotropic flow, $|U|/c_s=\sqrt2$, where $c_s$ is the sound speed. Resolve the velocity across the motion. Its transverse Mach number is
+\[
+       M_\perp=\frac{|U-(U\cdot k)k|}{c_s}=\sqrt2\sin\theta .
+\]
+For the unrestricted problem in Section~\ref{sec:euler} we could always choose a normal with supersonic normal velocity. For two comparisons in Section~\ref{sec:twotraction} the orbit surface gave us just one normal line. Here there is a circle of possible normals. At $\theta=\pi/4$ even the largest normal speed is just sonic.
+
+To see the effect on the equations, take a vector $\xi$ perpendicular to $K$. It describes a direction in which a scalar constant on the orbits can have its gradient. The determinant of the principal matrix $A(\xi)$ of Section~\ref{sec:disk}, using orthonormal tangent axes at $N$, is
+\begin{equation}\label{eq:onefactor}
+       (N\cdot\xi)\{2(N\cdot\xi)^2-|\xi|^2\}.
+\end{equation}
+Indeed resolve the tangent coordinates along and across the tangential part of $\xi$ on the unit sphere. Derivatives along $K$ are already prescribed. The same determinant therefore tests the highest derivatives in \eqref{eq:sectionone}, up to a nonzero coordinate factor.
+
+The first factor describes transport along the projected fiber. For the second, called the \emph{acoustic factor}, take a unit $\xi$ making angle $\beta$ with the projected direction. The equation is $2\sin^2\theta\cos^2\beta=1$. It has two distinct normal lines above $45^\circ$, one double line at equality, and none below. We call the two open ranges hyperbolic and elliptic, respectively, referring to this factor. Transport is still present in both. No change in the state of motion of the solid has occurred.
+
+\subsection{An attempt to eliminate the change of type}
+Suppose we keep the inclination constant. It appears we could now choose the type of equation once and for all and vary only the azimuth of the fiber about $k$. This request has an unexpected cost.
+
+\begin{theorem}[Constant oblique inclination]\label{thm:obliqueconstant}
+If $K$ carries the layout and is nonzero on a neighborhood on which $0<\theta<\pi/2$ is constant, there is locally another independent similarity.
+\end{theorem}
+
+Here is the argument for a translation. Normalize it to $K=e_z$ and put $a=\cos\theta$, $b_1=\sin\theta$. Then $N=a e_z+b_1 e$ for a horizontal unit field $e=(\cos\varphi,\sin\varphi,0)$ independent of height. Put $f=e_z\times e$, $A=\D_e\varphi$, and $B=\D_f\varphi$. The vertical force gives $c=a b_1 B$, so $B$ is constant. The planar force is $b_1^2(B e+A f)$. Its curl vanishes, giving $\D_e A=-2AB$. Commuting the two readings of $\varphi$ gives
+\[
+             [e,f]=-A e-B f,\qquad \D_f A=A^2+B^2 .
+\]
+Apply the same bracket to $A$. Substitution gives $3B(B^2-A^2)=0$. If $B\ne0$ then $A^2=B^2$ is constant, contradicting $\D_f A=A^2+B^2$. Thus $B=c=0$. If $A$ vanishes at one point it vanishes locally by the two differential equations. Otherwise the horizontal position plus $f/A$ is constant along both $e$ and $f$. The projected fibers are circles about that fixed point. Rotation about the corresponding vertical axis supplies the second comparison.
+
+For a pure dilation there is no such constant oblique solution. For a rotation we gain axial translation. For a screw or a rotating dilation we gain rotation about its axis. The moving-frame calculation in \appFull{K} explains why the same conclusion survives the turning of $k$. In particular a whole open patch at $45^\circ$ belongs to Part~\ref{part:several} locally. A surface at this angle may lie in a layout having just one comparison.
+
+\subsection{When an arc no longer supplies arbitrary data}
+What can replace the free data of Theorem~\ref{thm:freearc} for $0<\theta<\pi/4$? Look along the motion. In this view every orbit is represented by a point. We shall use a disk of these points to label the orbits. The fibers generally cross them. A projected fiber now passes through the disk rather like a streamline in a planar flow. There is a flux to prescribe around the rim and a twist to assign to each such curve.
+
+We need to specify which flux. Translate and rotate axes and choose the parameter speed so that $K(0)=e_z$. On the plane $z=0$ write
+\[
+   K=(B,h),\quad U=e^p N=(u,w),\quad D=|U|^2,\quad
+   I=K\cdot U,\quad j=w/D,\quad Y=B-hu/w,\quad P=jY .
+\]
+Here $u,B$ are two-component vectors, $w,h>0$. $U/D=e^{-p}N$ is the mass flux. To interpret $Y$, allow a particle of the drawing to take a step along $K$. Return along its new fiber to $z=0$. The horizontal displacement per unit comparison parameter is $Y$. Conversely returning a fiber step along the comparison gives the opposite direction. The two operations trace the same planar curves when both projections are regular. We will distinguish the point labeling an orbit from the point labeling a fiber.
+
+\run{Balance on the section.} Write $\curl_h u=\partial_x u_2-\partial_y u_1$ and use $J$ from \eqref{eq:verticaltest}. On this plane the equations for the weighted twist $T$ and the flux are
+\begin{equation}\label{eq:oneflux}
+\begin{aligned}
+ \curl_h u&=jT, &\divx_h P&=(2\gamma-c)j,\\
+ \grad_h I&=(\gamma+c)u-TJP,&
+ \D_Y T&=(2c-\gamma)T .
+\end{aligned}
+\end{equation}
+For example the first relation is the vertical curl of $U$, and the last follows by subtracting $hU/w$ from $K$ in the two transport equations. To get the third use $\grad(K\cdot U)=(\D K)\T U+\D_K U+K\times\curl U$ and $\curl U=T U/D$. Finally set $V=U/D$ and expand the divergence of $P=V_z B-h V_h$. Before imposing the divergence equation the identity is
+\[
+       \divx_h P=(\D_K V)_z-(\D_V K)_z+3\gamma V_z-h\divx V=(2\gamma-c)j-h\divx V .
+\]
+These steps reverse. The vertical curl and the cross product with $K$ determine the full curl since $h\ne0$. The divergence calculation recovers $\divx V=0$. Thus copying the solution really gives equilibrium.
+
+\run{A circle and an interval.} Fix a reference value $U_*=(u_*,w_*)$ at the origin in the stated angular range. A star on a reading means evaluation at this reference, with $K(0)=e_z$. Hold $I$ fixed and set $w=(I-B\cdot u)/h$. At the origin $B=0$ and $h=1$, so
+\[
+          -P_u\big|_* =G=D_*^{-1}(\unit-2u_*\ot u_*/D_*).
+\]
+Here $\unit$ is the planar identity. The eigenvalue along $u_*$ is $\cos(2\theta_*)/D_*$. The other is $1/D_*$. They are both positive. Choose $C$ with $CC\T=G$, $\det C>0$. The change of variables
+\[
+ \binom{x}{y}=\epsilon C q,\qquad
+        a=C\T u,\qquad V_q=C^{-1}Y,\qquad \Pi=C^{-1}P=jV_q
+\]
+makes $\partial\Pi/\partial a=-\unit$ at the reference. Here $q$ is a two-component coordinate and $\epsilon>0$ sets the size. The unit disk $|q|<1$ represents a small physical ellipse. We use $V_q$ only for the indicated planar velocity.
+
+The first prescription concerns what crosses the circle in \fg{rimone}. Set $n=q$ there. Write $b^0$ for any boundary function $b$ with its average over the unit circle subtracted. The missing average of the normal flux is already constrained. Indeed
+\begin{equation}\label{eq:rimmean}
+ \divx_q\Pi=\epsilon(2\gamma-c)j,\qquad
+ \frac{1}{2\pi}\int_{|q|=1}\Pi\cdot n\,\dd s
+       =\frac{\epsilon(2\gamma-c)}{2\pi}\int_{|q|<1}j\,\dd q .
+\end{equation}
+The integral on the right is generally known only after solving.
+
+For the second prescription follow each projected curve to its closest point $q_f$ to the center. Record the signed radius
+\[
+             \ell=q_f\cdot J V_q(q_f)/|V_q(q_f)| .
+\]
+The orientation is that of $V_q$. At the closest point the tangent is perpendicular to the radius. Thus $|\ell|=|q_f|$ and $\ell$ passes smoothly through zero. In the right drawing of \fg{rimone} the dashed curve passes through the measuring points. We specify a reading at each signed radius. The curve joining those points comes out of the solution.
+
+\readmark{fig:rimone}\plate{rimone}{The two measurements on a scaled disk. Left, outward and inward normal components of an illustrative flux $\Pi=(1,0.28+0.32q_1)$. Right, three integral curves of this same field. Gold dots mark closest approach. The short black segments are radii. The drawing illustrates the measurements before imposing equilibrium.}
+
+\begin{theorem}[Data on a rim and across the fibers]\label{thm:rimone}
+Fix $K,c$ and a reference state with $0<\theta_*<\pi/4$. Prescribe smooth data
+\begin{equation}\label{eq:rimspec}
+    I(0)=I_c,\qquad (\Pi\cdot n)^0=\Pi_*\cdot n+g,\qquad T(q_f)=f(\ell),
+\end{equation}
+where $g$ has zero circle mean and $f$ is given on $[-1,1]$. Fix $0<\alpha<1$ and a bound on $f$ in $C^{2,\alpha}$. For sufficiently small $\epsilon$, $|I_c-I_*|$, and $\|g\|_{C^{2,\alpha}}$, there is a unique solution near the constant reference in $C^{2,\alpha}$ for $(a,I)$ on the closed disk. It is smooth and gives a local equilibrium with the prescribed comparison. Every smooth local solution in this range occurs on all sufficiently small such disks when its own value at the mark is used as reference.
+\end{theorem}
+
+Here $C^{2,\alpha}$ controls derivatives through order two and bounds changes of second derivatives by a constant times distance to the power $\alpha$. The reference chooses the scaling. Prescribing the central direction as well could overdetermine the problem.
+
+\run{The advantage of a closest point.} For horizontal parallel lines at height $y$ the right endpoint has coordinate $\sqrt{1-y^2}$ and its derivative becomes unbounded near tangency. The closest point is simply $(0,y)$. In the perturbed problem the derivative which locates this point is bounded away from zero even at tangency. Appendix~\ref{app:L} uses this fact to solve the coupled equations and proves that no spurious solutions survive the reconstruction. For the count, the physical ellipse lies in a positive plane since $N\cdot e_z>1/\sqrt2$ on a sufficiently small patch. Theorem~\ref{thm:diskcount} therefore applies directly.
+
+\subsection{Prescribing just one translation at the rim}
+Suppose the material is to repeat by vertical translation. Can we keep all the fibers untwisted and prevent \emph{every} other continuous similarity by the way we distribute flux around the rim?
+
+Take $K=e_z$, $c=0$, $I_c=1$, $f=0$. In fixed units take $U_*=(-3/5,0,1)$, so that $\Pi_*=(3/4,0)$ and $C=\diag(10/17,5/\sqrt{34})$. Here $I=1$ throughout by \eqref{eq:oneflux}. With $\phi$ the polar angle of $q$, give the full normal flux
+\begin{equation}\label{eq:rimthird}
+        \Pi\cdot n=\tfrac34\cos\phi+\delta\cos 3\phi .
+\end{equation}
+Its mean is zero as required. The first term alone gives parallel straight fibers. The added term alternately raises and lowers the flux in six successive sectors of the rim.
+
+\begin{proposition}[A saddle in the inclination]\label{prop:rimsaddle}
+Every sufficiently small nonzero $\delta$ gives exactly one independent similarity. The fiber inclination to the vertical has a nondegenerate saddle at the center of the section.
+\end{proposition}
+\begin{proof}
+On the scaled disk the equations reduce to $\curl_q a=0$, $\divx_q\Pi=0$, and \eqref{eq:rimthird}, with $\Pi=-C^{-1}u/(1+|u|^2)$. The size $\epsilon$ has dropped out. The elliptic inverse in \appFull{L} gives smooth dependence on $\delta$ in $C^{2,\alpha}$. Replacing $a(q)$ by $a(-q)$ preserves the equations and the odd normal flux, so uniqueness makes $a$ even. The center is a critical point of $\theta=\arctan |u|$ for each small $\delta$.
+
+A dot now denotes differentiation at $\delta=0$. We have $\dot\Pi=-\dot a$. Its divergence and curl vanish, and its normal component is $\cos 3\phi$. Thus
+\[
+ \dot\Pi=\grad_q\big(q_1^3/3-q_1q_2^2\big)
+           =(q_1^2-q_2^2,-2q_1q_2)\T .
+\]
+Indeed the polynomial is harmonic and its radial derivative on the unit circle is the required flux. A difference of two candidates is a harmonic gradient with zero normal component, hence zero. From $\dot u=-C^{-\mathsf T}\dot\Pi$ we obtain
+\begin{equation}\label{eq:rimopening}
+       \theta(q)=\arctan(3/5)+\tfrac54\,\delta(q_1^2-q_2^2)+O(\delta^2)
+\end{equation}
+in $C^2$. Its matrix of second derivatives at zero has determinant $-25\delta^2/4+O(\delta^3)$. The saddle persists under the invertible change to physical coordinates.
+
+Any extra generator tilting the vertical gives a nonzero horizontal translation by taking its bracket with $e_z$. Such a translation would preserve the inclination, contradicting the isolated critical point. Every remaining generator projects to a planar similarity preserving $\theta$. It fixes the isolated critical point for every sufficiently small parameter. To see the remaining scale restriction, let $H$ be the physical matrix of second derivatives and let $\lambda Q$ be the planar derivative of a finite comparison. Then $\lambda^2 Q\T H Q=H$. Taking determinants gives $\lambda=1$. A continuous rotation preserving the two distinct eigendirections of $H$ is trivial. Only vertical translation remains.
+\end{proof}
+
+\readmark{fig:rimdesign}\plate{rimdesign}{A flux prescription and its computed field for $\delta=0.05$. Left, the added term only, with outward increments in teal. Middle, horizontal components of the upward unit arrows on the physical ellipse, colored by inclination to the vertical in degrees. Right, inclinations on the two diameters through the center. Each horizontal coordinate is signed distance divided by the corresponding semiaxis.}
+
+Read \fg{rimdesign} from left to right. The middle arrows point predominantly left because $P=-u/D$ in this experiment. Their vertical components are positive. To draw a fiber, lift its projected path at the inclination given by the color. The same direction is repeated at every height. The inclination increases from about $31.02^\circ$ to $35.13^\circ$ along the horizontal radius and decreases to $27.52^\circ$ along the vertical one. The computation in \appFull{L} uses the nonlinear equations. The small-amplitude proof gives no numerical cutoff for $\delta$.
+
+What made this design possible was a nonzero projection of the fiber across the comparison. As the inclination tends to zero, that projection disappears. What does a point left behind on the section represent in the body?

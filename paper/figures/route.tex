@@ -1,0 +1,16 @@
+\begin{tikzpicture}[font=\small,>=Stealth,box/.style={draw=navy!55,line width=.5pt,
+  fill=wash,inner sep=5pt,align=center,text=navy,rounded corners=1pt},
+  arr/.style={->,line width=.7pt,navy}]
+\node[box,text width=10cm] (a) at (0,0) {\textbf{I \quad The placement and the material line}\\Universal equilibrium for the prescribed pair};
+\node[box,text width=10cm] (b) at (0,-1.54) {\textbf{II \quad The local classification}\\Six families of placements and their admissible layouts};
+\node[box,fill=water!6,draw=water!60,text width=6.43cm] (c) at (-3.72,-3.48)
+{\textbf{III \quad Nonrigid placements}\\Strain layers and principal directions\\Layouts for each member};
+\node[box,fill=clay!5,draw=clay!60,text width=6.43cm] (d) at (3.72,-3.48)
+{\textbf{IV \quad Rigid placements}\\A line field in Euclidean space\\A plane section and fiber geometry};
+\draw[arr] (a)--(b);
+\draw[arr] (b.south)--++(0,-.28)-|(c.north);
+\draw[arr] (b.south)--++(0,-.28)-|(d.north);
+\node[box,fill=clay!4,draw=clay!60,text width=6.43cm] (e) at (3.72,-5.66)
+{\textbf{V \quad Vanishing measurements}\\\textbf{VI \quad Two or more similarities}\\\textbf{VII \quad Exactly one similarity}};
+\draw[arr] (d)--(e);
+\end{tikzpicture}

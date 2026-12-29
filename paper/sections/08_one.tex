@@ -1,0 +1,67 @@
+\clearpage
+\part[Layouts with exactly one independent similarity]{Universal equilibrium for rigid placements\\[.3em] \large Layouts with exactly one independent similarity}\label{part:one}
+\crumb{One similarity and none}
+\section{A single dilation of a straight bundle}\label{sec:single}
+The last two bundles of \fg{sixcounts} differ by one translation. Can we lose a dilation just as easily? In the row construction of Section~\ref{sec:chords} keep $g=1$ and $V_*=0$. Take
+\[
+ (f(s),V_1(s))=(2s,s^2)\qquad\text{or}\qquad
+                 (s^2,s^3/3),\qquad V_2(s)=s .
+\]
+Both drawings have no bending and no spreading. The fibers from a common chord lie in a plane. Writing $h=V_1$, their direction $W$ and the plane are
+\begin{equation}\label{eq:sheetplanes}
+ W(s)=(h,s,1),\qquad
+                x-fy+(sf-h)z=s .
+\end{equation}
+Indeed a point on a fiber is $(s+\eta f+zh,\eta+zs,z)$. Here and below take a box near the origin where these are coordinates.
+
+\subsection{The common center}
+When $f=2s$, all the planes contain $C=(0,-1/2,0)$. A dilation about $C$ preserves each plane and the direction of all the fibers in it. We have found at least one generator, even though a typical fiber does not pass through $C$. In the second drawing there is no common center. If $(x_c,y_c,z_c)$ were one, we would have
+\[
+                   x_c-s^2y_c+\tfrac23s^3z_c=s
+\]
+on an interval, which is impossible. This test alone says nothing about a possible translation or rotation. For that we need to look at the directions themselves.
+
+In \fg{twocounts} follow the lower edge of each narrow strip. Only its extension in the starting cut is used to locate $C$. The long edges give the fiber directions. Concurrence of the lower edges imposes no concurrence of the long edges.
+
+\readmark{fig:twocounts}\lowplate[.89]{twocounts}{Two admissible bundles. Each strip contains fibers with one common direction. Dotted extensions on the left meet at the center of dilation in the starting plane. On the right the initial chords have lost that concurrence. Only small pieces of the planes are used.}
+
+\clearpage
+\crumb{The curve of directions}
+\subsection{The curve of directions}
+As $s$ varies, $W/|W|$ traces a curve on the unit sphere. A continuous similarity may permute the planes. Its rotation must still carry the curve of directions into itself. In particular $\omega\times W$ must lie in the plane spanned by $W,W'$, since differentiation of the length normalization adds only a multiple of $W$. The cross product
+\[
+                   W'\times W=(1,-f,sf-h)=:\nu(s)
+\]
+gives a normal to this plane. With $\omega=(l,m_2,n)$ we obtain
+\[
+             0=\nu(s)\cdot(\omega\times W)
+              =m_2-ns-f(nh-l)+(sf-h)(ls-m_2h).
+\]
+For the first drawing the polynomial on the right is
+\[
+                 m_2(1-s^4)+(2l-n)s+(l-2n)s^3 .
+\]
+For the second its coefficients of $1,s,s^2$ are $m_2,-n,l$. In each case $\omega=0$.
+
+The unit direction determines its label by the ratio of its second to its third component. With the rotational part gone a generator must therefore be tangent to each labeled plane. Using \eqref{eq:sheetplanes}, the final condition is
+\[
+                 v_x-fv_y+(sf-h)v_z+\gamma s=0 .
+\]
+For $f=2s$ it gives $v_x=v_z=0$ and $2v_y=\gamma$. Thus every generator is a multiple of $\X-C$. For $f=s^2$ the four coefficients give $v_x=v_y=v_z=\gamma=0$.
+
+\begin{proposition}\label{prop:onezero}
+The first drawing of Figure~\ref{fig:twocounts} admits exactly one independent infinitesimal similarity, a dilation. The second admits none.
+\end{proposition}
+
+\subsection{Loss of the dilation under arbitrarily small changes}
+The distinction persists even if we change the first drawing very little. Join the prescriptions by
+\[
+ f_\epsilon=2(1-\epsilon)s+\epsilon s^2,\qquad
+ h_\epsilon=(1-\epsilon)s^2+\epsilon s^3/3 .
+\]
+Keep $g=1$. On one sufficiently small box the slopes and fibers depend smoothly on $(\X,\epsilon)$ for $0\le\epsilon\le1$, by the inverse function theorem and the common nonsingular Jacobian at the origin. Hence the layouts converge smoothly on compact subsets to the first as $\epsilon\to0$. For every $\epsilon>0$ the constant term of the rotation test gives $m_2=0$. The coefficient of $s^5$ then gives $-n\epsilon^2/3=0$ and that of $s^4$ gives $2l\epsilon/3=0$. In the tangency test the cubic, quadratic, linear, and constant coefficients now force $v_z,v_y,\gamma,v_x$ to vanish in turn. The last similarity is lost immediately.
+
+\subsection{The drawing and the orbits}
+For the first drawing the comparisons run along rays through $C$. In any one of the planes the fibers are parallel, so most of those rays are not fibers. For both drawings $p$ is constant. The pressure shift in \eqref{eq:drift} is therefore zero for the admitted dilation.
+
+We put a dilation into the first drawing by bringing the extensions of the chords to a common point. Could we put a comparison into \emph{any} of our disk experiments as deliberately? In the straight bundles the potential was constant. For curved fibers the colors on the disk will be as important as the arrows.

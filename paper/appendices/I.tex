@@ -1,0 +1,106 @@
+\paperappendix{Two similarities. Choosing the fibers on either side of a cone}\label{app:I}
+\crumb{Appendix I. Two similarities. Choosing the fibers on either side of a cone}
+Return to the crossing of Section~\ref{sec:twocones}. The derivatives found in \appFull{H} determine how the fiber first departs from $45^\circ$. The question here is how many smooth drawings realize the same infinite list of derivatives. We prove a rule giving one real number on each side where a change is possible, including existence for every value. The width of the resulting patch can depend on that value.
+
+\subsection{How to decide on which side a choice remains}
+Use $t=u-u_0$ and the following form of the equations. In this appendix $X,Y$ denote scalar unknowns. We write $X_t$ for differentiation in $t$.
+\begin{equation}\label{eq:twofast}
+      D X_t=F(t,X,Y),\qquad Y_t=G(t,X,Y).
+\end{equation}
+At mixed stationary tangency, \eqref{eq:gtangent}, take $(X,Y)=(y,g)$, $D=Y$, and $(F,G)=(J,H)$ from \eqref{eq:gturn}, with arguments reordered. At the stationary $45^\circ$ crossings in \eqref{eq:mixedcone} and \eqref{eq:singcone}, take $(X,Y)=(d,z)$, $D=X$, and $(F,G)=(F,P_1)$ from \eqref{eq:coneflux} with $W$ eliminated. Thus $F,G$ are analytic. Let $D\sim d_m t^m$ with $d_m\ne0$ as already determined. Along the required initial expansion we have
+\[
+ F_X-D_X X_t=b t^a+O(t^{a+1}),\qquad G_X=O(t^a),\qquad m\ge a+2,
+\]
+where the values of $(a,b)$ are
+\[
+ (0,-3f_0)\ \text{in \eqref{eq:gtangent}},\qquad
+ (0,-3z_0)\ \text{in \eqref{eq:mixedcone}},\qquad
+ (1,-6)\ \text{in \eqref{eq:singcone}} .
+\]
+In the last case use $z=2t+O(t^2)$, $(P_1)_d=O(t^2)$, and $d'=O(t^2)$.
+
+\begin{proposition}\label{prop:freecone}
+On the side $t=\sigma r$, $\sigma=\pm1$, $r=|t|>0$, put
+\[
+             P=m-a,\qquad \kappa=\sigma^{1-P}b/d_m .
+\]
+For $\kappa<0$ there is exactly one smooth local continuation on this side. For $\kappa>0$ there is exactly one for each real amplitude defined below. The choices on the two sides are independent. All solutions have the same Taylor coefficients at zero.
+\end{proposition}
+
+For example at tangency away from the equator the free side has $tc_0>0$. At an equatorial tangency neither side is free. In \eqref{eq:singcone} the cubic departure has one free side $tC<0$, and the quartic departure has both. In \eqref{eq:flatcone} the cubic crossing has $P=3$ and $\kappa=5/8$ on both sides.
+
+\subsection{Constructing at least one smooth continuation}
+\begin{proof}[Proof of Proposition~\ref{prop:freecone}]
+\emph{The formal coefficients.}
+Given $X$ as a series, integrate the regular equation for $Y$ coefficient by coefficient from its initial value. A change $\alpha t^l$ in $X$ first changes $Y$ at order at least $l+a+1$. Its first effect in $F-D X_t$ is $b\alpha t^{l+a}$, since $m+l-1>l+a$. This calculation starts at degree one for tangency, where $Y'(0)=0$ and $D_X=0$. At the other marks start after the forced initial terms in \appFull{H}. The order estimates hold throughout these recursions. Thus every further coefficient is uniquely determined and there is no further compatibility test.
+
+Realize both series as smooth functions $X_*,Y_*$. For completeness multiply the monomial of degree $l\ge1$ by a smooth cutoff equal to one near zero. Choose its support sufficiently small that the term and all its derivatives through order $l-1$ have norm at most $2^{-l}$. This is possible by scaling one fixed cutoff. Summation gives the required smooth functions, and both residuals are flat. There is no need to assume convergence of the formal series.
+
+\run{An inverse on one side.} In $r$ coordinates, a prime now denotes $\dd/\dd r$. The coefficient $\kappa$ includes the factor $\sigma$ from differentiating with respect to $r$. For $\|U\|_n=\sup_{0<r\le R}r^{-n}|U(r)|$, the equation
+\[
+       U'=\kappa r^{-P}U+e
+\]
+has the particular solution
+\[
+ \mathcal T e=h(r)\int_{r_*}^r\frac{e(s)}{h(s)}\,\dd s,\quad
+ h(r)=\exp\!\left[-\frac{\kappa}{P-1}r^{1-P}\right],\qquad
+ r_*=\begin{cases}0&\kappa<0,\\R&\kappa>0.\end{cases}
+\]
+For fixed $n\ge0$ and small $R$,
+$\|\mathcal T e\|_n\le 2\|e\|_{n-P}/|\kappa|$.
+Indeed the derivative of $s^n/h$ is $(n s^{P-1}-\kappa)s^{n-P}/h$. Take $nR^{P-1}<|\kappa|/2$ and integrate with the indicated endpoint. For negative $\kappa$ this is the only bounded solution for such sources. For positive $\kappa$ we can add $h(r)U(R)/h(R)$, of norm $|U(R)|/R^n$.
+
+\run{Correcting the residuals.} Fix an integer $n>2m+3$. In the closed unit ball of continuous corrections $U=X-X_*$ in this weighted norm, solve the regular equation for $V=Y-Y_*$ from $V(0)=0$. For two inputs write $\Delta$ for their difference. Integration and Gronwall give
+\[
+ |\Delta V(r)|\le C r^{n+a+1}\|\Delta U\|_n .
+\]
+Indeed $G_X$ has order at least $a$ throughout the small region in use. For $a=1$ this follows from the factor $z^2$ and $z=O(r)$. The response to zero is flat. Thus the divisor remains comparable in magnitude to $r^m$.
+
+Subtract the approximate equation before dividing. The first equation reads
+\[
+ U'=\kappa r^{-P}U+E[U],\qquad
+ \|\Delta E\|_{n-P}\le C R\|\Delta U\|_n,\qquad E[0]\ \text{flat}.
+\]
+To see the gain, the remainder in the linear coefficient of $U$ is $O(r^{a+1-m})$. A change in the regular variable costs at most $C r^{-m}|\Delta V|$. Varying the reciprocal divisor against the corrected numerator costs at most $C r^{2n+a-2m}\|\Delta U\|_n$ plus a flat coefficient times that norm. Here the numerator after subtraction is of order $r^{n+a}$ up to a flat residual. All three bounds gain at least one power over $r^{n-P}$. The estimates cover both choices of divisor.
+
+Consequently $U=\mathcal T E[U]$ contracts into the ball after decreasing $R$. For positive $\kappa$ one may also add the homogeneous term with $|U(R)|\le R^n/2$. When $X=d$, this prescribes the crossing inclination on the nearby cone at $r=R$, since $d$ varies strictly with angle there. For negative $\kappa$ every smooth candidate belongs to this ball on restriction, since its formal coefficients agree. This proves uniqueness in that case. The estimate with weight $l\ge n$ improves $U=O(r^l)$ to $O(r^{l+1})$ on a possibly shorter interval by the same gain and inverse, using the actual endpoint there. Any retained homogeneous term is flat. Thus $U,V$ are flat in value. The equations then give flatness of every derivative successively, since each division costs only a finite power. We have actual smooth solutions on both sides with identical derivatives at zero.
+
+\subsection{An amplitude independent of the outer endpoint}
+\emph{Distinguishing two solutions.}
+For $\kappa>0$ fix an actual reference solution. Write $U,V$ now for the differences from it of a second solution. Integrate the derivatives of the divided equations along the segment joining the two solutions at each $r$. The divisor keeps its leading term throughout. The result is an exact linear system
+\[
+ U'=A U+B V,\qquad V'=C U+D_0 V,\qquad
+ B=O(r^{-m}),\quad C=O(r^a),\quad D_0=O(1).
+\]
+Here $A=A_-+O(1)$, where $A_-=\sum_{j=1}^{P}a_j r^{-j}$, $a_P=\kappa$, consists of the negative powers in $\sigma(F_X-D_X X_t)/D$ along the reference. Every solution has the same expansion to these orders. Put
+\begin{equation}\label{eq:amplitudepair}
+ \mathcal E(r)=r^{a_1}\exp\!\left[-\sum_{j=2}^{P}
+          \frac{a_j}{j-1}r^{1-j}\right],\qquad
+ A_*=\lim_{r\downarrow0} U(r)/\mathcal E(r).
+\end{equation}
+
+To justify the limit first solve
+\[
+       S'=C+(D_0-A)S-BS^2,\qquad S=O(r^m).
+\]
+Use the preceding inverse with coefficient $-\kappa$ and weight $m$. The source $C$ has weight $m-P=a$. On a fixed ball at weight $m$, the remaining linear term has Lipschitz bound $O(R)$ into that source norm, and the quadratic term has bound $O(R^P)$. Choose the ball large enough for $C$ and then reduce $R$. Contraction gives $S$. Now $(V-SU)'=(D_0-SB)(V-SU)$. The coefficient is bounded and the difference tends to zero, so $V=SU$. Thus $U'=(A+BS)U$ and $A+BS-A_-$ is bounded. Integration proves existence of the limit and gives a nonzero limit for every distinct solution. Applying the same argument to two candidates with equal amplitude proves uniqueness.
+
+\run{Attaining the requested value.} Write $U=\mathcal E u_*$, with $u_*(0)=A_*$ any real number. For $\|u_*-A_*\|_\infty\le1$ solve the regular difference equation first. Since $(r^m\mathcal E)'=(\kappa+O(r))r^a\mathcal E$, integration gives
+\[
+ |V(r)|\le C_1 r^m\mathcal E(r)\|u_*\|_\infty,\qquad
+ |\Delta V(r)|\le C_1 r^m\mathcal E(r)\|\Delta u_*\|_\infty .
+\]
+Write $L=\sigma F/D$ in this chart. Subtract its reference value from its value at the corrected pair, divide the difference by $\mathcal E$, and subtract $A_-u_*$. The result is $u_*'$. This right side is bounded and uniformly Lipschitz in the indicated ball. Indeed $L_X-A_-=O(1)$ at the reference and $L_Y=O(r^{-m})$ is compensated by the bound for $V$. The second derivatives of $L$ cost only fixed powers of $r^{-1}$ against the flat factor $\mathcal E$. Integrating from zero therefore contracts on a sufficiently short interval, proving attainment. As before the corrections are smooth and flat. Since every derivative agrees at zero, the two choices join independently, with a common pressure constant.
+\end{proof}
+
+\run{Reading the two numbers in the example.} For \eqref{eq:flatcone}, matching degrees four and five in \eqref{eq:coneflux} gives
+\[
+ d=-\tfrac{12\sqrt{10}}{25}t^3+\tfrac{592}{75}t^4
+           -\tfrac{9607\sqrt{10}}{750}t^5+O(t^6).
+\]
+The negative powers before changing sides are those of $(-3z-d')/d$ in $t$. Hence on $t=\sigma r$ the normalization is
+\[
+ \mathcal E_\sigma(r)=r^{11629/5184}
+       \exp\!\left(-\frac5{16r^2}-\sigma\frac{175\sqrt{10}}{144r}\right).
+\]
+Divide the difference of the two readings $2g^2-1$ by this number on each side. The limits are precisely the two independent amplitudes. Changing the reference translates these coordinates. They are data for a local continuation, with no common interval of existence asserted for all choices.

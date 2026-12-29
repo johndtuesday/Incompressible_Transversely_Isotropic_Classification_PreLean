@@ -1,0 +1,440 @@
+\subsection{The thirty-four polynomial tests}\label{sec:howmany}
+Fix the placement and the layout on a current ball. Call an energy a \emph{test} when we check \eqref{eq:curltest} for that energy throughout the ball. The map $W\mapsto\low T[W]$ is linear over the real numbers. We may therefore combine successful tests with arbitrary \emph{constant} real coefficients. A monomial is a product of powers of the readings with nonnegative integer exponents. Its total degree is the sum of those exponents. For example, $Xs^2$ has degree three.
+
+\begin{proposition}\label{prop:34}
+Universal equilibrium is equivalent to equilibrium for the $34$ nonconstant monomials of total degree at most three in $X,Y,s,j$.
+\end{proposition}
+\begin{proof}
+At a chosen particle take the Taylor polynomial of $W$ through degree three about the four readings there. It has the same partial derivatives as $W$ through order three at those values. The stress \eqref{eq:stress} contains first derivatives of $W$. The two spatial differentiations in \eqref{eq:curltest} can raise that order at most to three. Thus the polynomial gives precisely the same curl of the force at the chosen particle. Its constant term contributes nothing. Every other term is a constant multiple of one of the listed monomials. If the monomial tests pass on the ball, the polynomial passes at the particle. Repeat for every particle. Necessity follows by choosing those laws.
+\end{proof}
+For $q$ arguments there are $q$ linear monomials, $\binom{q+1}{2}$ quadratics, and $\binom{q+2}{3}$ cubics. Thus the two strain readings alone give $2+3+4=9$ tests. With all four readings we get $4+10+20=34$. The 25 additional tests comprise two linear laws, seven quadratics, and sixteen cubics involving $s$ or $j$.
+
+Even when some readings happen to be constant, we must differentiate the energy before evaluating it on the body. For instance, on an unmoved specimen $s$ is one everywhere, but the law $W=s$ still tests the direction field.
+
+The Taylor polynomial may change as we move to another particle. For the differentiation just made its coefficients were fixed.
+
+
+\subsection{An experiment with twenty laws}\label{sec:twenty}
+Call a placement \emph{isotropically universal} if it works for every smooth energy of $X,Y$ alone. A constitutive test involving only these two readings is an isotropic test. In each list below we count these tests in the total.
+
+The count of thirty-four used only the order of differentiation. How many tests can we save by using the geometry of the four stress tensors? We shall use all four linear laws, eight quadratic laws, and eight cubic laws. As before, the placement and the drawing are arbitrary.
+
+\begin{theorem}[Twenty laws]\label{thm:20}
+For any smooth orientation-preserving incompressible placement and any smooth material line layout, universal equilibrium on a current ball is equivalent to equilibrium for the twenty laws of Table~\ref{tab:20}. Each law may have its own pressure.
+\end{theorem}
+\readmark{tab:20}\begin{table}[b]\recordfloat{tab:20}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}l L r@{}}\toprule
+Arguments & Laws & Number\\\midrule
+Placement alone &
+ $X,\ Y,\ (X^2-Y^2)/2,\ XY,$\newline
+ $(X^3-3XY^2)/6,\ (3X^2Y-Y^3)/6$ & 6\\[2pt]
+Squared length included & $s,\ s^2,\ s^3,\ Xs,\ Ys,\ Xs^2,\ Ys^2,\ (X^2+Y^2)s$ & 8\\
+Fourth reading included & $j,\ j^2,\ j^3,\ Xj,\ Yj,\ Xj^2$ & 6\\\midrule
+Total & & 20\\\bottomrule
+\end{tabularx}
+\caption{One list for an arbitrary placement and an arbitrary drawing. The first six laws are included in the total.}\label{tab:20}\end{table}
+
+The first six are precisely the isotropic tests of Evans~\cite[Theorem~9.4]{Evans}. We give the argument below. For the additional tests we follow the same strategy as in the reduction to forty-four laws for monoclinic materials~\cite[Theorem~11.2]{Mono}. We subtract the reading at a marked particle before cubing a linear form. The resulting \emph{centered cubic} locates directions of variation. Quadratic laws restrict the forces. The geometry available here is different. One line gives the rank-one tensor $a\ot a$, and its action on a plane will take the place of the two marked directions. As in the monoclinic argument, this reduction precedes any classification of the placements.
+
+\subsection{Two sources of information}
+We explain two uses of polynomial laws before starting the proof. The first uses the highest derivatives of a law to identify directions. The second examines the forces along surfaces perpendicular to those directions. All derivatives and cross products here refer to the current body.
+
+\run{A cube centered at one particle.} Here $U,V$ denote scalar linear combinations of the readings with constant coefficients. Write $T_U=T[U]$, $T_V=T[V]$. A star means evaluation at the marked particle. For example, if $U=X+s$, then $T_U=B+D$ and $U_*=X_*+s_*$. The law $(U-U_*)^3/6$ has half stress $(U-U_*)^2T_U/2$. Taking one divergence gives
+\[
+ \tfrac12(U-U_*)^2\divx T_U+(U-U_*)T_U\grad U.
+\]
+At the particle the curl reduces to just
+\begin{equation}\label{eq:cube}
+                         \grad U\times T_U\grad U .
+\end{equation}
+Whenever the cube and its lower powers are available, the gradient of $U$, if nonzero, is therefore an eigenvector of $T_U$. For a centered product $(U-U_*)(V-V_*)^2/2$ the corresponding expression is
+\begin{equation}\label{eq:mixed}
+ \grad V\times T_U\grad V+\grad U\times T_V\grad V+
+                                    \grad V\times T_V\grad U .
+\end{equation}
+Indeed, introduce a real parameter $\xi$, replace $U$ in \eqref{eq:cube} by $U+\xi V$ and take the coefficient of $\xi^2$. The star values in this calculation are numbers, even if we repeat the calculation at each particle.
+
+\run{The force along a layer.} Think of $u$ as the reading of a gauge moved from particle to particle in the current body. At a \emph{regular point} the gauge changes to first order in some direction, so $g=\grad u\ne0$. The points where $g=0$ form the \emph{critical set}. Its interior consists of points with a whole ball of critical points around them.
+
+Near a regular point the surfaces of equal reading, or \emph{levels} of $u$, form layers. The vector $g$ is normal to each layer. For example, the levels of the squared fiber length in the wider hole are cylinders. One can label a point by its reading and by two coordinates on its cylinder. More generally the inverse function theorem allows $u$ to replace one Cartesian coordinate whose partial derivative of $u$ is nonzero. Restrict each of the three new coordinates to a small open interval. We call the resulting patch a \emph{coordinate box}. Each layer in it is connected.
+
+On this box a smooth scalar with gradient parallel to $g$ depends only on $u$, since its derivatives in the two layer directions vanish. In this use of parallelism we allow the zero vector. We say that a force is normal to the layers when its component within the layers vanishes.
+
+Suppose that a collection of readings depends only on $u$ and
+\begin{equation}\label{eq:layerhyp}
+           T_i g=\ell_i(u)g,\qquad \curl f_i=0,\qquad f_i=\divx T_i
+\end{equation}
+for the corresponding tensors. For any law $W$ of these readings, a prime on $W_i$ means differentiation of its evaluated value along $u$. The product rule gives
+\begin{align}
+ \divx T[W]&=\sum_i W_i f_i+\left(\sum_i W_i'\ell_i\right)g,\notag\\
+ \low T[W]&=\sum_i W_i'\,g\times f_i . \label{eq:layer}
+\end{align}
+The term in parentheses is a function of $u$, so its product with $g$ is a gradient. Thus as soon as every $f_i$ is normal to the layers, \emph{every} law of the readings passes. If all the readings in question are constant on an open set, the linear laws alone suffice there.
+
+\subsection{The six isotropic tests}\label{sec:iso}
+\begin{lemma}\label{lem:iso}
+Passing the first row of Table~\ref{tab:20} gives equilibrium for every law of $X,Y$. Wherever at least one of $X,Y$ is regular, they are locally functions of a single regular reading $u$. The normal $\grad u$ is principal for $B$, and both $f_X$ and $f_Y$ are normal to the layers.
+\end{lemma}
+\begin{proof}
+We put the two real readings into one complex number so that the same calculation tests both. Write $\zeta=X+\I Y$, $\I^2=-1$. The six laws are the real and imaginary parts of $\zeta$, $\zeta^2/2$, and $\zeta^3/6$. Complex notation collects two real equations. All products of vectors here extend bilinearly, without conjugation. By centering the complex cube as in \eqref{eq:cube},
+\[
+             w\times (B-\I B^{-1})w=0,\qquad w=\grad X+\I\grad Y .
+\]
+Use a real orthonormal eigenbasis of $B$ at the particle, with eigenvalues $b_i>0$. The equations for pairs of indices reduce to
+\[
+        (b_l-b_k)\left(1+\frac{\I}{b_kb_l}\right)w_k w_l=0
+                     \qquad (k\ne l).
+\]
+All nonzero components of $w$ thus belong to one eigenspace. Taking real and imaginary parts shows that the two gradients lie in that same real eigenspace.
+
+Could the gradients be independent? They would stay independent on an open set. At a triple eigenvalue $X$ and $Y$ both attain their minimum three, so both gradients vanish. The open set would therefore have a double eigenvalue $d$ and a simple one $d^{-2}$. The latter is a smooth simple root of \eqref{eq:charpoly}, hence $d$ is smooth, and
+\[
+                  X=2d+d^{-2},\qquad Y=d^2+2/d .
+\]
+Their gradients could not be independent there.
+
+Take either regular reading as $u$ and apply the layer observation. Along a connected layer the eigenvalue of $B$ on $g=\grad u$ varies continuously in the finite set of roots of \eqref{eq:charpoly}, so is constant there. Its value $g\cdot Bg/|g|^2$ varies smoothly in $u$ by restriction to a transverse curve. This verifies the eigenvalue condition of \eqref{eq:layerhyp} for $B$ and $-B^{-1}$. The linear laws give the curl condition.
+
+For the two quadratic laws, the rows of coefficients in \eqref{eq:layer} are $(X',-Y')$ and $(Y',X')$. Their determinant is $X'^2+Y'^2>0$. Both $g\times f_X$ and $g\times f_Y$ must vanish. Thus all isotropic laws pass on these boxes. They also pass on open sets where both readings are constant. Together the regular boxes and the open patches of constant readings are \emph{dense}, meaning that every open ball in the body meets their union. Indeed, on a ball missing the regular boxes both gradients vanish everywhere, and both readings are constant. For each fixed law the curl of its elastic force is continuous, so it vanishes throughout the ball.
+\end{proof}
+
+
+\subsection{The squared length on a strain layer}\label{sec:extra}
+Assume all twenty tests pass. On a box where either strain invariant is regular, take that invariant as the layer coordinate. Could $s$ still change as we move along the layer? The following elementary observation will answer the question. Write $D=a\ot a$. For vectors $g,h$, a symmetric matrix $M$, and a real parameter $\xi$ consider the identity
+\begin{equation}\label{eq:pencil}
+             (g+\xi h)\times(M+\xi D)(g+\xi h)=0
+                      \qquad\text{for every real }\xi .
+\end{equation}
+Follow $g+\xi h$ in \fg{plane}. As it turns in the plane spanned by independent $g,h$, the image under $D$ projects onto at most one line in that plane.
+
+\readmark{fig:plane}\begin{figure}[tb]\recordfloat{fig:plane}\centering
+\includegraphics[width=.80\linewidth]{figures/plane.pdf}
+\caption{Left, three choices of $\xi$ in the plane of $g,h$. Right, let $a_{\parallel}$ be the orthogonal projection of $a$ onto this plane. Applying $D$ to a vector $v$ in the plane and projecting the result back gives $(a_{\parallel}\cdot v)a_{\parallel}$. The resulting vectors all lie on at most one line.}\label{fig:plane}\end{figure}
+
+\begin{lemma}\label{lem:pencil}
+Let $M$ be symmetric, $D=a\ot a$ with $a\ne0$, and $g\ne0$. Suppose \eqref{eq:pencil} holds. If $h$ is parallel to $g$, then $Dg$ is parallel to $g$. If $g,h$ are independent, $a$ is perpendicular to their plane and $M$ is scalar on it.
+\end{lemma}
+\begin{proof}
+For $h=tg$, cancel $(1+\xi t)^2$ as a polynomial factor. The remaining equation gives $g\times Dg=0$.
+
+For independent $g,h$, the vector $(M+\xi D)(g+\xi h)$ lies in their plane. Its two coefficients in the basis $g,h$ are polynomials of degree at most two. The second equals $\xi$ times the first, so the first has degree at most one. Write it as $\lambda+\mu\xi$. Equating coefficients gives
+\[
+ Mg=\lambda g,\qquad Dh=\mu h,\qquad
+             (M-\lambda\unit)h=-(D-\mu\unit)g .
+\]
+The common vector in the last equation is perpendicular to $g$ by the first equality and symmetry of $M$. It is perpendicular to $h$ by the second equality and symmetry of $D$. Thus projecting $D$ back to the plane after applying it to a vector in the plane gives $\mu$ times that vector. This projected map has rank at most one, so $\mu=0$. For every vector $v$ in the plane, $(a\cdot v)^2=v\cdot Dv=0$. Hence $a$ is normal to the plane, and the last equality gives $Mh=\lambda h$.
+\end{proof}
+
+Apply Lemma~\ref{lem:iso}. First work on a box where $X$ or $Y$ is regular. Set $h=\grad s$. At a chosen point pick real constants $\alpha,\beta$, with $\alpha^2+\beta^2=1$, so that
+\[
+ U=\alpha X+\beta Y,\qquad V=-\beta X+\alpha Y,\qquad
+                      g=\grad U\ne0,\quad \grad V=0
+\]
+at the point. This is possible since $\grad X,\grad Y$ are parallel. Write
+\[
+             M=T_U=\alpha B-\beta B^{-1},\qquad
+             L=T_V=-\beta B-\alpha B^{-1}.
+\]
+Then $Mg$ is parallel to $g$. We claim the full identity \eqref{eq:pencil} at the point, for this $M$.
+
+The constant and cubic coefficients follow from the laws of $U$ alone and of $s$ alone. The coefficient of $\xi^2$ follows from the centered product of $U$ with $s^2$. For the coefficient of $\xi$, we need just one sum,
+\[
+              \big[(U-U_*)^2+(V-V_*)^2\big](s-s_*).
+\]
+This law is available because $U^2+V^2=X^2+Y^2$ and Lemma~\ref{lem:iso} supplies the purely isotropic square $X^2+Y^2$ needed in centering. The remaining lower terms use only linear laws, $Xs$, and $Ys$. The contribution of $(V-V_*)^2(s-s_*)$ to the force curl is zero at the point by \eqref{eq:mixed}, since $\grad V=0$. This proves the claim. The individual law $U^2s$ need not have been tested.
+
+The centered product of $V$ with $s^2$ also gives $h\times Lh=0$. If $h$ and $g$ are independent, Lemma~\ref{lem:pencil} makes $M$ scalar on their plane and $a$ perpendicular to it. Since $B=\alpha M-\beta L$, we see that $Bh$ is parallel to $h$. Also $Bg$ is parallel to $g$ by Lemma~\ref{lem:iso}. Hence the plane is invariant under $B$ and $a$ is principal.
+
+If independence held at one point it would hold on a box. There $s$ would be an eigenvalue of $B$ by \eqref{eq:norm}, constant along each connected isotropic layer by \eqref{eq:charpoly}. This contradicts independence. Thus $s$ depends only on the regular layer coordinate. The coefficients $\alpha,\beta$ were chosen separately at each point and held fixed during every spatial differentiation.
+
+
+\subsection{The line on a regular layer}\label{sec:tangent}
+Thus $s$ is constant along each connected layer. Lemma~\ref{lem:pencil} now gives $Dg$ parallel to $g$. In the following formulas $g$ can equally well be the gradient of the regular layer coordinate.
+Since $Dg=a(a\cdot g)$, the line must be either normal or tangent to the layer. The squared cosine $(a\cdot g)^2/(s|g|^2)$ is continuous and takes values only in $\{0,1\}$. A connected regular box makes one choice throughout.
+
+In \fg{levels} apply $D$ to $g$. The normal line gives $Dg=sg$, the tangent line $Dg=0$.
+
+\readmark{fig:levels}\begin{figure}[!b]\recordfloat{fig:levels}\centering
+\includegraphics[width=.92\linewidth]{figures/levels.pdf}
+\caption{The two alternatives in the current body. The planes represent local tangent planes to neighboring levels. A direction with both a normal and a tangential component would fail \eqref{eq:pencil} once the dependence of $s$ on $X$ is known.}\label{fig:levels}\end{figure}
+
+Write $Bg=\lambda g$. Here $\lambda$ is a squared stretch, an eigenvalue of $B$. Denote the other two eigenvalues by $b_1,b_2$, counting multiplicity. We need their sum and product, not individually differentiable choices of the roots. They are $b_1+b_2=X-\lambda$ and $b_1b_2=1/\lambda$.
+
+\run{Normal line.} Here $Ba=\lambda a$. The unit condition \eqref{eq:norm} gives $s=\lambda$ and hence $j=s^2$. On the normal $Dg=sg$ and $Hg=2\lambda s g$.
+
+\run{Tangent line.} The symmetric tensor $B$ preserves the plane perpendicular to $g$. On that plane, by evaluating on its two eigenvectors,
+\[
+              B=(b_1+b_2)\unit-b_1b_2B^{-1}.
+\]
+Taking the scalar product against $a$ on both sides and using \eqref{eq:norm} gives
+\begin{equation}\label{eq:tangent}
+                  j=(b_1+b_2)s-b_1b_2 .
+\end{equation}
+Here $Dg=Hg=0$. All these statements remain valid if the two tangential stretches agree.
+
+
+In both cases the four readings are functions of the layer coordinate and the eigenvalue conditions in \eqref{eq:layerhyp} hold. If $X$ is regular, use $Xs,Xj$ in \eqref{eq:layer}. Since $g\times f_X=0$, these laws give
+\[
+        g\times f_s=0,\qquad g\times f_j=0 .
+\]
+If $Y$ is regular, $Ys,Yj$ serve the same purpose. Thus every law passes on these boxes.
+
+\subsection{The layers supplied by the material line}
+\run{Both isotropic readings constant.} Wherever $s$ is regular put $h=\grad s$. The tests $s^3$ and $Xs^2$ with their lower terms give $Dh$ and $Bh$ parallel to $h$. The line must be tangent to the $s$ layers, and \eqref{eq:tangent} gives $\dd j/\dd s=b_1+b_2>0$. The complementary eigenvalues are fixed by the constant spectrum and the continuous choice of the eigenvalue on $h$. The normal option would fix $s$ at an eigenvalue. Now $s^2,Xs,Ys,j^2$ control all four forces directly by \eqref{eq:layer}. No relation between $f_X$ and $f_Y$ is needed.
+
+\run{Variation of the fourth reading.} If $X,Y,s$ are constant and $g=\grad j\ne0$, center $Xj^2$ and $j^3$ to obtain
+\[
+                         Bg=\lambda g,\qquad Hg\parallel g .
+\]
+By symmetry of $B$ and the definition of $H$,
+\[
+                       Hg=(a\cdot g)(B+\lambda\unit)a .
+\]
+If $a\cdot g\ne0$, the positive definite tensor $B+\lambda\unit$ has inverse preserving the line of $g$. Hence $a$ is parallel to $g$ and $j=s^2$. Otherwise $a$ is tangent and \eqref{eq:tangent} fixes $j$ as well. The eigenvalue $\lambda$ is locally constant, and the squared cosine again prevents switching on a connected regular box. Both cases contradict $\grad j\ne0$.
+
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:20}]
+The four linear laws suffice on interiors of constant readings. At each successive split the union of the regular set and the interior of the critical set is dense. Every open set missing the regular set lies in that interior. Thus for each fixed law the continuous force curl vanishes on a dense set and hence everywhere. A pressure on the ball follows from \eqref{eq:curltest}. Necessity is immediate.
+\end{proof}
+
+\subsection{The number of constitutive tests}\label{sec:number}
+Is the list minimal? The preceding argument stopped as soon as the stresses and the readings alone gave equilibrium for every law. But the first six experiments carry more information. If all six succeed, Lemma~\ref{lem:iso} gives equilibrium for \emph{every} isotropic law. At that point we may appeal to the local classification of the placements that pass those laws.
+
+\begin{theorem}[Sixteen laws]\label{thm:16}
+For the same arbitrary smooth incompressible placement and smooth material line layout as in Theorem~\ref{thm:20}, universal equilibrium is equivalent to equilibrium for the sixteen laws of Table~\ref{tab:16}.
+\end{theorem}
+\readmark{tab:16}\begin{table}[b]\recordfloat{tab:16}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}l L r@{}}\toprule
+Arguments & Laws & Number\\\midrule
+Placement alone & The first row of Table~\ref{tab:20}. & 6\\
+Squared length included & $s,\ s^2,\ s^3,\ Xs,\ Xs^2,\ X^2s$ & 6\\
+Fourth reading included & $j,\ j^2,\ Xj,\ Xj^2$ & 4\\\midrule
+Total & & 16\\\bottomrule
+\end{tabularx}
+\caption{The shorter experiment, including all six isotropic laws. Neither experiment presupposes an isotropically universal placement.}\label{tab:16}\end{table}
+
+\par\lead{The saving.} The new list contains four linear, six quadratic, and six cubic laws. Fifteen laws are common to the lists. Omit $Ys,Ys^2,Yj,j^3$ and replace $(X^2+Y^2)s$ by $X^2s$. Why can we treat $X$ differently from $Y$?
+
+Fix any placement and layout and suppose the sixteen tests succeed. The first six give equilibrium for all isotropic laws by Lemma~\ref{lem:iso}. Only now do we know that the placement belongs to the six families in the isotropic classification. We shall need just one consequence of that classification, on open sets where $X$ is constant. First consider what can happen elsewhere.
+
+\par\lead{A regular first invariant.}
+Where $g=\grad X\ne0$ put $h=\grad s$. We have the laws $X^2,X^3$ by the isotropic conclusion, regardless of their absence as individual entries in the table. Combining them with the second row we may center $(X+\xi s)^3$ for every fixed real $\xi$. The result is \eqref{eq:pencil} with $M=B$.
+
+If $g,h$ were independent on a box, Lemma~\ref{lem:pencil} would make $a$ lie along the remaining principal direction of $B$. Its eigenvalue would be $X-2\lambda$, where $\lambda$ is the eigenvalue along $g$. By \eqref{eq:norm},
+\[
+                          s=X-2\lambda .
+\]
+But $\lambda$ depends only on $X$ by Lemma~\ref{lem:iso}. This contradicts independence. Independence at even one point would persist on a box. Therefore $s=s(X)$ locally, and $Dg$ is parallel to $g$, including where $h=0$.
+
+Section~\ref{sec:tangent} now applies verbatim on this box. In that argument $Xs$ and $Xj$ suffice where $X$ is regular. In particular this step needs no product law involving $Y$.
+
+
+\subsection{A constant first invariant}\label{sec:input}
+Can $Y$ change while $X$ stays fixed? In the twenty-law proof we covered that possibility explicitly. The isotropic placement theorem excludes it for the placements still under consideration.
+
+\begin{lemma}[Constant first reading]\label{lem:input}
+For a smooth incompressible isotropically universal placement, on any open set where $X$ is constant the spectrum of $B$ is locally constant. On a dense open subset, in suitable local coordinates, either $B$ is Cartesian constant or it has the following constant entries in a physical cylindrical frame,
+\begin{equation}\label{eq:polarB}
+ B=\begin{pmatrix}u&w&0\\w&v&0\\0&0&b\end{pmatrix},
+ \qquad uv-w^2>0,\quad b>0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+We invoke the incompressible conclusion of the smooth local isotropic classification~\cite[Theorem~10.1 and Table~11]{Evans}. The placement in the lemma satisfies its hypotheses. It gives six maps up to fixed choices of origins and axes. We use the formulas at positive radii. A \emph{regular Cartesian extension} across a coordinate singularity means that the placement is smooth in Cartesian coordinates there with determinant one. We need just the following calculation before listing the maps in Section~\ref{sec:maps}. Recall that $X=\tr(\mathbf{F}F\T)$ is the sum of the squares of all entries of $\mathbf{F}$ in orthonormal frames.
+
+An \emph{affine} placement has the form $\x=\mathbf{F}\X+c$ with $\mathbf{F}$ and $c$ constant. Thus $B$ is constant in Cartesian axes. For bending a block into a circular sector and opening a sector into a block, take constants $\alpha,\beta,\gamma$ with $\alpha\beta\ne0$. In Cartesian and cylindrical frames on the respective sides the gradients are
+\[
+ \begin{pmatrix}\alpha/r&0&0\\0&\beta r&0\\0&\gamma&1/(\alpha\beta)\end{pmatrix},
+ \qquad
+ \begin{pmatrix}\alpha R&0&0\\0&\beta/R&0\\0&\gamma/R&1/(\alpha\beta)\end{pmatrix}.
+\]
+Their sums of squared entries contain both a positive square and an inverse square of the radius, so neither is constant. For a spherical radius change $r^3=\pm R^3+C_0$ the sum is $\rho^{-2}+2\rho$, $\rho=r^2/R^2$. Constancy on an interval requires $r/R$ constant and gives a rigid member.
+
+For the cylindrical change
+\[
+ r^2=AR^2+C_0,\quad\theta=k_0\Theta+\delta Z,\quad z=a_0\Theta+b_0Z,
+ \qquad A(k_0b_0-\delta a_0)=1 ,
+\]
+the radial entry of $\mathbf{F}$ is $AR/r$ and its tangential columns in the $(e_\theta,e_z)$ plane are $(k_0r/R,a_0/R)$ and $(\delta r,b_0)$. Here $A,C_0,k_0,\delta,a_0,b_0$ are constants. With $t=R^2$, the terms in $X$ that can depend on $t$ are
+\[
+          A^2 t/(At+C_0)+A\delta^2t+(k_0^2C_0+a_0^2)/t .
+\]
+For $C_0\ne0$, multiply a proposed constant identity by $t(At+C_0)$. It would be a polynomial identity since it holds on an interval. At $t=-C_0/A$ only the term $A^2t^2$ survives, an impossibility. The substitution tests the polynomial and need not correspond to an actual radius. For $C_0=0$ constancy requires $\delta=a_0=0$, giving a member of the last map.
+
+The last map has constants $A_r,R_*>0$ and $M,K,E$ with $r=A_rR$, $\theta=M\Theta+K\log(R/R_*)$, $z=EZ$ with $A_r^2ME=1$. Its horizontal two-by-two block in the physical frames has rows $(A_r,0)$ and $(A_r K,A_r M)$, with axial entry $E$. It gives \eqref{eq:polarB}. The constant spectral identities extend across removable coordinate singularities by continuity.
+\end{proof}
+
+\par\lead{The force of the second strain reading.}
+Assume $X$ is constant on a box of the kind in Lemma~\ref{lem:input}. All three squared stretches are now constant, but the principal vectors may turn. In the Cartesian case $f_X=f_Y=0$. In the cylindrical case \eqref{eq:cylforce} gives
+\begin{equation}\label{eq:blockforce}
+  f_X=\frac1r\big((u-v)e_r+2w e_\theta\big),\qquad
+  f_Y=\frac{f_X}{uv-w^2} .
+\end{equation}
+For the second equality invert the plane block. The difference $-B^{-1}-B/(uv-w^2)$ is a constant linear combination of $\unit$ and $e_z\ot e_z$, both of which have zero divergence.
+
+\run{Variable $s$.} On a box with $h=\grad s\ne0$ use $(s-s_*)^3$ and $(X-X_*)(s-s_*)^2$. Equations \eqref{eq:cube} and \eqref{eq:mixed} show that both $Dh$ and $Bh$ are parallel to $h$. The term involving $B$ survives because the law was differentiated with respect to its arguments before being evaluated on the placement. The value of $X-X_*$ on the body happens to be zero.
+
+The line is normal or tangent to the $s$ levels. The normal choice would fix $s$ at an eigenvalue by \eqref{eq:norm}, contrary to regularity. In the tangent choice \eqref{eq:tangent} now gives
+\[
+                     \frac{\dd j}{\dd s}=b_1+b_2>0 ,
+\]
+since the two complementary eigenvalues are locally fixed. The eigenvalue conditions of \eqref{eq:layerhyp} follow as before. Apply \eqref{eq:layer} with $s^2/2$, $Xs$, and $j^2/2$. They give, in that order,
+\[
+  h\times f_s=0,\qquad h\times f_X=0,\qquad h\times f_j=0 .
+\]
+Equation \eqref{eq:blockforce} or Cartesian constancy gives the remaining condition on $f_Y$. Every law therefore passes.
+
+\run{Constant $s$.} With at most two distinct eigenvalues, the quadratic identity used for \eqref{eq:tangent} holds on the whole space, taking the two distinct values as its roots or using a repeated root for a scalar tensor. This makes $j$ constant.
+
+Three distinct eigenvalues leave a genuine question. The first two equations of \eqref{eq:moments} impose only two linear conditions on the three squared components of the unit direction. In principle the last measurement can change while the other three stay fixed. The force equations decide whether that happens.
+
+\subsection{Variation of the last reading alone}\label{sec:last}
+Keep $X,Y,s$ constant and the eigenvalues distinct. Suppose $g=\grad j\ne0$ on a smaller box. The last row of Table~\ref{tab:16} together with the linear law $X$ allows $(X-X_*)(j-j_*)^2$. By \eqref{eq:mixed}, $Bg$ is parallel to $g$. The selected eigenvalue is constant on the box, so $Bg$ is a gradient. The law $Xj$ has half stress $jB+XH$. Taking its force curl and using the linear laws gives $g\times f_X=0$.
+
+In a fixed Cartesian principal frame $g$ follows one fixed axis by simplicity and continuity. Label it axis 1. In the cylindrical case $f_X$ in \eqref{eq:blockforce} cannot vanish, as that would give $u=v$ and $w=0$. Its plane direction $d=(u-v,2w)\T$ must itself be principal. With $B_2$ the plane block, direct multiplication gives
+\[
+           0=\det[\,d,\ B_2d\,]=-w\big((u-v)^2+4w^2\big).
+\]
+Thus $w=0$ and $g$ is radial. The physical cylindrical frame is now principal. Use indices $1=r$, $2=\theta$, $3=z$ in this case.
+
+\run{The component constraints.} Write $a_i$ for the components of $a$ in the corresponding principal frame. By \eqref{eq:norm} and \eqref{eq:lineinv},
+\[
+       \sum_i a_i^2/b_i=1,\qquad \sum_i a_i^2=s,\qquad
+       \sum_i b_i a_i^2=j .
+\]
+Subtract $(b_k+b_l)$ times the middle equation from the last, then add $b_kb_l$ times the first. For distinct $i,k,l$ this gives
+\begin{equation}\label{eq:affinesquares}
+         a_i^2=\frac{b_i\{j-(b_k+b_l)s+b_kb_l\}}
+                          {(b_i-b_k)(b_i-b_l)} .
+\end{equation}
+Each square is affine in $j$, that is, a constant plus a constant times $j$. The slope is nonzero. Since $j$ is regular we can restrict to a smaller box avoiding their finitely many zero values. On it the signs of all components are fixed. Consequently the entries of $H$ in this frame depend only on $x_1$ in the Cartesian case and only on $r$ in the cylindrical case.
+
+In particular, the shear $P=H_{12}$ is nonzero and
+\begin{equation}\label{eq:quadratic}
+                     P^2=(b_1+b_2)^2a_1^2a_2^2
+\end{equation}
+is a polynomial of degree exactly two in $j$. This statement holds even when the two factors have the same root.
+
+\par\lead{The two shear tests.}
+The laws $j$ and $j^2/2$ give $\low H=0$ and $\low(jH)=0$. Consider what these two equations say about the same shear.
+
+\run{Fixed frame.} For a symmetric tensor $M$ depending only on $x_1$ the second force component is $\partial_{x_1}M_{12}$. Its derivative in $x_1$ must vanish when the force is a gradient, since the derivative of the first force component in $x_2$ is zero. Thus both $P$ and $jP$ are affine in $x_1$.
+
+\run{Turning frame.} Lemma~\ref{lem:cyl} applies to each of the two tensors. It makes $P$ and $jP$ affine in $r^{-2}$. In this calculation affine dependence on $r$ itself would give an incorrect condition.
+
+In either frame write
+\[
+ P=A_0+A_1\xi,\qquad jP=C_0+C_1\xi,\qquad
+ \xi=\begin{cases} x_1&\text{in the fixed frame},\\
+                     r^{-2}&\text{in the turning frame} .
+      \end{cases}
+\]
+Since $P\ne0$ and $j$ varies, the two coefficient pairs cannot be proportional. Eliminating $\xi$ gives
+\[
+       (C_1-A_1j)P=A_0C_1-A_1C_0\ne0 .
+\]
+Square this identity. By \eqref{eq:quadratic} the left side is the product of a genuine quadratic in $j$ and the square of a nonzero polynomial. It cannot be constant on an interval of $j$ values. We have contradicted $\grad j\ne0$.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:16}]
+The first row of the table makes the placement isotropically universal. On regular $X$ layers we proved sufficiency in Section~\ref{sec:tangent}. On constant $X$ interiors Lemma~\ref{lem:input} applies. Regular $s$ layers there give sufficiency as well. Where $X$ and $s$ are both locally constant, we have just proved that $j$ is locally constant, so the four linear laws suffice.
+
+At each split the regular set of a smooth scalar together with the interior of its critical set is dense. Indeed every open set missing the regular set lies in that interior. Thus for each fixed $W$ the continuous field $\low T[W]$ vanishes on a dense subset, hence throughout the ball. Equation \eqref{eq:curltest} supplies one pressure there. Necessity follows by using the sixteen specified energies.
+\end{proof}
+
+\par\lead{Minimality.} Thus twenty is not minimal. We can even discard two entries of the twenty without changing any other law. On boxes where $X$ is regular the twenty-law proof uses $Xs,Xj$ for the final two forces and never needs $Yj$ or $j^3$. On constant-$X$ interiors the preceding argument uses only the remaining entries of Table~\ref{tab:20}. This proves redundancy within the original list as well as the saving obtained by changing the list. Whether sixteen is minimal remains open here.
+
+\subsection{Four force balances and a geometric test}\label{sec:design}
+Suppose that we have already tested the four linear energies $X,Y,s,j$. Is there a way to finish the check using just the geometry at each particle? For a reading $i$ put $g_i=\grad i$. At a particle let
+\[
+                  \mathcal G=\operatorname{span}\{g_X,g_Y,g_s,g_j\}
+\]
+be the space of all linear combinations of these gradients. Its dimension counts the independent first-order changes of the readings with position.
+
+\begin{theorem}\label{thm:criterion}
+A placement and layout form a universal pair if and only if the four linear laws pass and the following conditions hold at every particle.
+\begin{enumerate}
+\item The dimension of $\mathcal G$ is at most one.
+\item When $\mathcal G$ is a line, it is a principal direction of $B$. The carried material tangent $a$ lies either on this line or in its perpendicular plane.
+\item When $\mathcal G$ is a line, all four forces $f_X,f_Y,f_s,f_j$ lie in it. Any of them may vanish.
+\end{enumerate}
+When all four gradients vanish the last two conditions impose no restriction. The linear laws are still required.
+\end{theorem}
+
+\begin{proof}
+For necessity, apply the proof of Theorem~\ref{thm:20}. On its regular boxes there is just one normal direction, common to the tensors $B,D$, and each force is normal. On constant interiors $\mathcal G=0$. To include every intervening particle, write the conditions without choosing a unit normal. For all indices $i,l$ in $\{X,Y,s,j\}$ they are
+\begin{equation}\label{eq:geometric}
+ g_i\times g_l=0,\quad g_i\times Bg_i=0,\quad
+ g_i\times Dg_i=0,\quad g_i\times f_l=0 .
+\end{equation}
+Each is a continuous equality on the whole ball, valid on a dense set.
+
+Conversely, let any one reading $u$ be regular on a box, and put $g=\grad u$. All readings are functions of $u$ by the first condition. The eigenvalue of $B$ along $g$ is a function of $u$ by \eqref{eq:charpoly} and connectedness of a layer. The normal or tangent alternative is fixed on a smaller box. As in Section~\ref{sec:tangent} this gives the eigenvalue condition in \eqref{eq:layerhyp} for every tensor. The linear laws give the curl condition. The last hypothesis and \eqref{eq:layer} now give equilibrium for every law. Linear tests suffice on constant interiors and continuity finishes the proof.
+\end{proof}
+
+The extra checks in \eqref{eq:geometric} use only first spatial derivatives of $B$ and $a$. The four linear balances still require a pressure or, equivalently, a curl test. Thus one can trade experiments with nonlinear energies for measurements of the placement and the drawing.
+
+\subsection{The admissible layouts for the wider hole}\label{sec:widechoices}
+Return to the wider hole. The first reading has nonzero radial derivative for $r>1$, so the line of reading gradients of any universal pair must be radial. The carried gold tangent in \fg{steps} has both a radial and a circumferential component. Theorem~\ref{thm:criterion} therefore gives a second explanation of the failure in \eqref{eq:reject}.
+
+Let us keep the placement and change the drawing. The radial line $N=E_R$ is one possibility. For another, draw the fibers within the material cylinders, at an angle $\psi$ to the circumferential direction. Allow this angle to change from cylinder to cylinder,
+\begin{equation}\label{eq:helical}
+ N=\cos\psi(R)\,E_\Theta+\sin\psi(R)\,E_Z,\qquad
+ a=\frac rR\cos\psi(R)\,e_\theta+\sin\psi(R)\,e_z .
+\end{equation}
+On a cylinder where $\cos\psi\ne0$, integration gives $Z=Z_0+R\tan\psi(R)(\Theta-\Theta_0)$. Thus a straight line on the unrolled cylinder becomes a helix, or a circle when $\sin\psi=0$. The limiting axial drawing is also allowed.
+
+\readmark{fig:redraw}\begin{figure}[b]\recordfloat{fig:redraw}\centering
+\includegraphics[width=.98\linewidth]{figures/redraw.pdf}
+\caption{The two material cylinders on the left are shown separately. On the right the same particles span longer arcs after inflation, while their axial separations are unchanged.}\label{fig:redraw}\end{figure}
+
+For either the radial line or \eqref{eq:helical}, $B$ is diagonal in the polar frame, and $a$ and $Ba$ are both radial or both tangent. Thus the half stress for any law has entries depending only on $r$ and $M_{r\theta}=M_{rz}=0$. Equation \eqref{eq:cylforce} gives a radial force depending only on radius. A single integration supplies its potential. Every smooth choice of $\psi(R)$ works.
+
+\run{The angle along a cylinder.} The alternative is fixed on a connected box, and the diagonal map preserves the radial and tangent subspaces. For any tangent drawing write $N=N_\Theta E_\Theta+N_ZE_Z$. Then
+\[
+                 s=1+\big(r^2/R^2-1\big)N_\Theta^2 .
+\]
+By Theorem~\ref{thm:criterion}, $s$ is constant on each connected cylindrical patch. Since $r^2/R^2-1=1/R^2>0$, both squared components are fixed there. By continuity a smooth lift takes only one of the finitely many possible component pairs on that patch. Restrict it to a radial segment and choose a smooth local angle. This gives precisely \eqref{eq:helical}. The radial line and the drawings in \eqref{eq:helical} exhaust the possibilities.
+
+
+\subsection{The equilibrium tests and the classification problem}
+\crumb{From a test to a design}
+The two short lists answer a question about a \emph{given} placement and drawing. A single failed experiment suffices to reject the pair. If we use only the four linear experiments we must supplement them with the geometric conditions of \eqref{eq:geometric}. How would we go about making the drawing in the first place?
+
+\run{Specify the fiber in the finished tube.} In \fg{redraw} follow the dark dot on the smaller of the two material cylinders. Unroll a strip about that dot. A turn occupies horizontal length $2\pi R$ and, after inflation, $2\pi r$. Its signed axial rise, say $H$, is the same in both configurations. If the requested current angle to the circumference is $\beta$, then
+\[
+           H=2\pi r\tan\beta=2\pi R\tan\psi,\qquad
+           \tan\psi=\frac rR\tan\beta .
+\]
+The ratios are local slopes. No complete turn need fit inside the sector. Draw the axial line separately when the tangent is vertical.
+
+\clearpage
+\crumb{Choosing the inclination before inflation}
+
+For the two cylinders of \fg{redraw}, prescribe the same inclination in the finished tube. At $R=1.12$ a current angle of $45^\circ$ would require a material angle of about $53.3^\circ$. At $R=1.91$ the same request gives about $48.5^\circ$. In the figure we made a different choice, $\psi=0.36+0.36(R-1.12)$ in radians. Thus $\psi$ increases from one illustrated cylinder to the next. Within either pair the gold line becomes less steep upon inflation. A line that starts out axial stays axial.
+
+\run{What is free on the next cylinder.} Prescribing the angle on one cylinder fixes a whole family of parallel lines on its development. It leaves the angles on neighboring cylinders free subject to smoothness. In particular, equal rise, equal reference inclination, and equal current inclination give three different design instructions. The first specifies $H$, the second $H/R$, and the third $H/r$. Each can be imposed throughout a shell.
+
+\run{The load required by the drawing.} One experiment illustrates what the design choice costs in pressure. Set $W=s/2$. In this case the elastic stress is $a\ot a$. On each inflated cylinder $a$ is tangent with constant physical components. Thus $\divx a=0$ and only its circumferential component turns. Hence
+\[
+ \divx(a\ot a)=-\frac{(a\cdot e_\theta)^2}{r}\,e_r,\qquad
+ \frac{\dd\pi_W}{\dd r}=-\frac{r}{r^2-1}\cos^2\!\psi\big(\sqrt{r^2-1}\big).
+\]
+The first equation gives the inward force of a tension following a curved path. For an axial drawing it vanishes. For circles the pressure difference between current radii $r_1$ and $r_2$ is
+\[
+       \pi_W(r_2)-\pi_W(r_1)
+          =-\tfrac12\log\frac{r_2^2-1}{r_1^2-1}.
+\]
+Inclining the fiber towards the axis reduces the required pressure gradient at that radius. No derivative of the inclination across the shells enters this particular experiment. The force due to a change of tension across the cylinders would require a traction on their radial faces. Here the elastic traction on each such face is zero.
+
+For the request $\beta=45^\circ$ on \emph{every} cylinder, the slope relation gives $\cos^2\psi=R^2/(R^2+r^2)$. It follows that
+\[
+ \frac{\dd\pi_W}{\dd r}=-\frac{r}{2r^2-1},\qquad
+ \pi_W(r_2)-\pi_W(r_1)=-\tfrac14\log\frac{2r_2^2-1}{2r_1^2-1}.
+\]
+The two $45^\circ$ prescriptions in this experiment have very different consequences. The original spiral makes that angle with a radius and crosses the cylinders. It fails the universal test. The new helix makes that angle with a circle and stays on a cylinder. It passes. At the same particle even the plane in which we measure the angle is part of the specification.
+
+\run{Where the list ends.} For the wider hole we can answer both parts of the design question. Every smooth angle profile constructs an admissible layout. Conversely the layer argument forces every admissible layout into this construction or into the radial alternative. Solving for a pressure can wait until the law is chosen.
+
+What made the construction possible was our ability to locate the cylinder by a strain reading. In the turned sector every strain reading is constant. In the unmoved sector even the readings on the marked line are constant. We shall see how much of the geometry can still be recovered in these two experiments.
+
+First set the line aside. The laws that ignore it give the list of placements. We then put the line back, one placement at a time.

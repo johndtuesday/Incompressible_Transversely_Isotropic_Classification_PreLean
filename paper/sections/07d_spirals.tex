@@ -1,0 +1,63 @@
+\clearpage
+\section{Translation and a change of scale}\label{sec:twosheets}
+\crumb{Carrying a direction along a spiral}
+\subsection{Drawing on the vertical sheets}
+Retain the axial translation of the cylinder and combine the turn with a dilation. Stand a sheet over a radius and let the radius turn as we go outwards. Specifically choose $k$ and draw
+\[
+         \theta=\eta+k\log(r/r_*).
+\]
+The number $\eta$ tells where we start on the reference circle of radius $r_*$. Through each point of this spiral draw a vertical line. This gives one sheet. Adding the same angle everywhere gives another. In \fg{pairsheets} read the direction at the marked point, then copy it with the rotating basis over the whole sheet. We seek the directions to put on neighboring sheets.
+
+Take $T_z,H+kR$. An axial mark forces uniformity since an axial shift centers the rotating dilation there. Off the axis write $N=f e_r+g e_\theta+w e_z$, now with components depending only on $\eta$. For any generators $K,L$, \eqref{eq:drift} gives $\D_{[L,K]}p=\D_L c_K-\D_K c_L=0$. Since $[T_z,H+kR]=T_z$, the pressure is independent of height. With $M=c_{H+kR}$ and a profile $\Phi$ we have
+\[
+                     p=M\log(r/r_*)+\Phi(\eta).
+\]
+Set $D=1+k^2$. Measure the components of the direction along the spiral, across the sheet, and vertically by
+\[
+ v=\frac{f+kg}{\sqrt D},\qquad s=\frac{g-kf}{\sqrt D},\qquad w=N\cdot e_z .
+\]
+Thus the horizontal tangent is $(e_r+k e_\theta)/\sqrt D$ and the normal is $(-k e_r+e_\theta)/\sqrt D$. In the enlargement of \fg{pairsheets} the two teal arrows have signed lengths $v,s$ along these axes. Their sum is the horizontal projection $N_h$. The two tangential traction components across this sheet are $sv,sw$.
+
+\run{What to prescribe.} Choose a point on the reference circle, a unit direction there, and the pressure change $M$ per unit log scale. Equivalently at that point prescribe how fast $sv$ changes with $\eta$ in place of $M$. With primes denoting $\eta$ derivatives the complete equations are
+\begin{equation}\label{eq:sheetpair}
+ \begin{aligned}
+     D(sv)'&=M-v^2+s^2+2ksv, & D(sw)'&=-(v-ks)w,\\
+     v^2+s^2+w^2&=1, & \Phi'&=\sqrt D\,(gs)'+2fg .
+ \end{aligned}
+\end{equation}
+
+\readmark{fig:pairsheets}\lowplate[.96]{pairsheets}{Views along the vertical translation. Dots mark the reference circle. Gold identifies the sheet through $P$. Right, an enlargement at $P$ for $k=0.8$ with $v=0.68$, $s=0.48$. The normal points towards increasing $\eta$.}
+
+\clearpage
+\crumb{A straight ray with rising or falling neighbors}
+\subsection{Derivation and reconstruction}
+Indeed $r\partial_r\eta=-k$, $\partial_\theta\eta=1$. Differentiating $P_N$ gives the components of $r\divx P_N$ in cylindrical axes,
+\[
+ \sqrt D\,(fs)'+f^2-g^2,\qquad \sqrt D\,(gs)'+2fg,\qquad
+ \sqrt D\,(ws)'+fw .
+\]
+Equate these to $M-k\Phi',\Phi',0$. Adding $k$ times the second equation to the first gives \eqref{eq:sheetpair}. All operations reverse by $f=(v-ks)/\sqrt D$, $g=(s+kv)/\sqrt D$. Thus every solution of \eqref{eq:sheetpair} gives equilibrium. To draw actual fibers use
+\[
+  \dot r=f,\quad r\dot\theta=g,\quad \dot z=w,\quad
+                   r\dot\eta=\sqrt D\,s ,
+\]
+where a dot denotes differentiation along the fiber by arclength. In particular when $s=0$ the fiber remains on one sheet.
+
+On the unit sphere of components the map to $(sv,sw)$ is locally invertible except at $s=0$ and $s^2=1/2$. Adjoin half the squared length as a third output. The determinant up to sign is $s(2s^2-1)$. Thus at every other inclination the first two equations are a regular ordinary differential equation with a unique smooth local solution, including normal incidence. \appFull{G} supplies all choices at the exceptional directions. One is especially easy to draw.
+
+\subsection{A choice of even or odd departure}
+Set $k=0$. Choose a central ray at $\theta=0$ with $s=w=0$, $v=1$. For a positive integer $j$ and real $B$ put
+\[
+ M=\frac{j}{j+1},\quad b=1-2(j+1)s^2,\qquad
+ w=B s^j b^{-j/2},\qquad v=\sqrt{1-s^2-w^2}.
+\]
+Near zero take $b,v>0$. Determine $\theta$ from $\theta(0)=0$ and
+\begin{equation}\label{eq:pairedrise}
+     \frac{\dd\theta}{\dd s}=-\frac{(j+1)(1-2s^2)}{v b},\qquad
+     p=M\log(r/r_*)+\tfrac M2\log b .
+\end{equation}
+Substitution verifies \eqref{eq:sheetpair}. The angular derivative is nonzero. For $B\ne0$ the varying vertical component excludes uniformity and constant cylindrical components. Hence $m=2$.
+
+\run{Reading the height.} Along a fiber $\dd s/\dd\log r=-s b/[(j+1)(1-2s^2)]$ by \eqref{eq:pairedrise}, and $\dd z/\dd r=w/v$. Opposite starting values of $s$ therefore stay opposite. In \fg{pairrise} the two heights are opposites for odd $j$ and identical for even $j$. The coefficient $B$ controls the rise. What if we retain a change of scale but give up the axial translation?
+
+\readmark{fig:pairrise}\lowplate[.89]{pairrise}{Height along fibers from $r=1$, $z=0$. Labels give the starting $s$. Left, $B=0.8$. Right, $B=4$ and the two height graphs coincide exactly. Gold is the horizontal ray.}

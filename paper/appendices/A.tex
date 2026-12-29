@@ -1,0 +1,105 @@
+\clearpage
+\paperappendix{Family 5. How much can the line vary on one sheet?}\label{app:A}\crumb{Appendix A. Family 5. How much can the line vary on one sheet?}
+Return to the cylinder in Section~\ref{sec:fam5}. Two equal stretches allow the line to turn in their plane without changing its length. On a sheet tangent to these planes, can the inclination and its rate of change across the sheets carry two independent pieces of information? Lemma~\ref{lem:sheet} rules this out. The restriction is the step needed in \appFull{B} to prove Lemma~\ref{lem:rotating}. All calculations concern the current Euclidean field $k$ and its single projector equation. In particular the sheet coordinates below are independent of a choice of material coordinates.
+
+\subsection{The force and the moving frame}
+Keep the notation $b=c e_r+d e_\theta$, $\ell=-d e_r+c e_\theta$, and set
+\[
+ k=\cos\psi\,\ell+\sin\psi\,e_z,\qquad
+ \phi=2\psi,\quad h=\cos\phi,\quad g=\sin\phi,\quad P=2p .
+\]
+The factor two accounts for
+\[
+              2P_k=(1+h)P_\ell+g S(\ell,e_z)+(1-h)P_{e_z}.
+\]
+Since $\D_\ell\ell=-cb/r$ and $\divx\ell=-d/r$, the three components of $\divx(2P_k)=\grad P$ are
+\begin{align*}
+ \D_b P&=-c(1+h)/r,\\
+ \D_\ell P&=\D_\ell h+\partial_zg-d(1+h)/r,\\
+ \partial_z P&=\D_\ell g-\partial_z h-dg/r .
+\end{align*}
+In particular the last component includes $g\divx\ell$.
+
+Take $c\ne0$ throughout this appendix. In a chosen length unit introduce
+\[
+ u=c(c\log r+d\theta),\quad v=-d\log r+c\theta,\quad
+ r=e^{u-dv},\quad \theta=(d/c)u+cv .
+\]
+A sheet is a level of $u$. Its tangent directions are $\ell,e_z$. For this calculation let
+\[
+ \mathcal K=\partial_u=(r/c)\D_b,\quad
+ \mathcal D=\partial_v=r\D_\ell,\quad
+ \mathcal E=r\partial_z,\qquad
+ T=\mathcal K\phi,\quad m=\mathcal D\phi,\quad n=\mathcal E\phi .
+\]
+The commutators $[\mathcal K,\mathcal D]$, $[\mathcal K,\mathcal E]$, and $[\mathcal D,\mathcal E]$ are $0,\mathcal E,-d\mathcal E$. Consequently the pressure equations are
+\begin{equation}\label{eq:sheetP}
+ \mathcal KP=-1-h,\quad
+ \mathcal DP=-gm+hn-d(1+h),\quad
+ \mathcal EP=hm+gn-dg .
+\end{equation}
+Apply $\mathcal K$ to the last two. On the left we obtain $gm$ and $gn+\mathcal EP$. On the right use $\mathcal K m=\mathcal D T$ and $\mathcal K n=\mathcal E T+n$. The coefficient matrix with rows $(-g,h),(h,g)$ is its own inverse. Writing $C=h^2-g^2$, $S=2hg$ gives
+\begin{equation}\label{eq:sheetT}
+ \binom{\mathcal D T}{\mathcal E T}
+  =\mathcal A\binom{m}{n}+d v_0,\qquad
+ \mathcal A=\begin{pmatrix} C&S-T\\ S+T&-C\end{pmatrix},\qquad
+ v_0=\binom{T-gh}{-g^2}.
+\end{equation}
+
+\begin{lemma}[Rank on a sheet]\label{lem:sheet}
+On every sheet of a smooth solution, the differential of $(\phi,T)$ restricted to the sheet has rank at most one.
+\end{lemma}
+
+If the two readings were independent, they could label the points in an open patch of the sheet. We test that possibility by asking which pairs of readings can occur at its center. It will be enough to exclude an open set of pairs.
+
+\subsection{Ordinary Taylor coefficients on a sheet}
+Here we give the complete recipe for the finite calculation, so the particular choice of elimination can be checked. Translate $v$ to zero at the mark and put $y=(z-z_0)/r_0$, where $r_0$ is the marked radius. On that sheet $\mathcal D=\partial_v$, $\mathcal E=e^{-dv}\partial_y$. Substitute
+\[
+ m=\phi_v,\quad n=e^{-dv}\phi_y
+\]
+in \eqref{eq:sheetP} and \eqref{eq:sheetT}, multiplying the two $\mathcal E$ rows by $e^{dv}$. Denote the resulting ordinary pairs by $(P_v,P_y)$ and $(T_v,T_y)$. For each pair $(A,B)$ form $\partial_vB-\partial_yA$. At the origin the two coefficient triples of $(\phi_{vv},\phi_{vy},\phi_{yy})$ are
+\begin{equation}\label{eq:triples}
+                 (h,2g,-h),\qquad (T+S,-2C,T-S).
+\end{equation}
+
+Use ordinary Taylor coefficients, with factorials in the denominators. Hold $h,g,T$ at the mark as parameters. The positive-degree coefficients of $\phi$ begin with $m v+n y$, where from here through the calculation $m,n$ denote their marked values. Keep $Q=\phi_{vv}+\phi_{yy}$ at the mark as a fourth variable with $m,n,d$. It is convenient to let $d$ vary formally even when the particular plane has fixed inclination.
+
+For each $j=2,\ldots,7$ perform the following steps.
+\begin{enumerate}[leftmargin=2em]
+\item Compute the degree $j-1$ coefficients of $T$. For a power $v^iy^k$ with $i>0$ take the coefficient of $v^{i-1}y^k$ of the $T_v$ row and divide by $i$. For $i=0$ take the corresponding coefficient of $T_y$ at $v=0$ and divide by $k$. Only the angle through degree $j-1$ and the rate through degree $j-2$ enter. These choices reproduce the coefficients of any actual smooth solution.
+\item Set degree $j$ of $\phi$ temporarily to zero and compute degree $j-2$ of both curls. These are the lower terms. List the pressure curl first and the rate curl second, each in increasing power of $v$. For a triple $(a,b_1,c_1)$ in \eqref{eq:triples}, restore the degree $j$ coefficients $f_{ik}$ by adding to row $(i,k)$ the expression
+\[
+ a(i+2)(i+1)f_{i+2,k}
+ +b_1(i+1)(k+1)f_{i+1,k+1}
+ +c_1(k+2)(k+1)f_{i,k+2}.
+\]
+At $j=2$ append $2f_{20}+2f_{02}=Q$ as the last row.
+\item Order the $j+1$ new columns in increasing power of $v$. Solve the first $j+1$ rows when this block is invertible, retaining each unused row as a polynomial constraint. For general parameters the inverse can be taken by adjugates. Only these leading block determinants are denominators involving the parameters.
+\end{enumerate}
+
+Give $(m,n,d,Q)$ weights $(1,1,1,2)$. Every degree $i$ coefficient of $\phi-\phi(0)$ or $T-T(0)$ has weight $i$. Indeed the series of $e^{\pm dv}$ has this property, products add weights, and one differentiation or one factor $d$ increases the weight relative to degree by one. This proves the assertion inductively and gives weight $j$ to each unused row at step $j$.
+
+\readmark{tab:minor}\begin{table}[t]\recordfloat{tab:minor}\centering\tabletext
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Order $j$ & 2&3&4&5&6&7\\\midrule
+Rows including the trace & 3&4&6&8&10&12\\
+New coefficients &3&4&5&6&7&8\\
+Leading determinant modulo $1009$ &615&119&903&805&910&936\\
+Unused constraints &0&0&1&2&3&4\\
+Rows of weight nine &0&0&34&44&39&28\\\bottomrule
+\end{tabular}
+\caption{The leading blocks and the $145$ rows of the final linear system. A nonzero determinant modulo the indicated prime also proves nonvanishing over the rationals.}\label{tab:minor}\end{table}
+
+\subsection{A nonzero minor and the open image}
+Multiply each unused row by all monomials of weight $9-j$. Order weight-nine monomials $m^i n^k d^l Q^q$ by increasing $i+16k+256l+4096q$. There are $\sum_{q=0}^4\binom{11-2q}{2}=125$ columns. Use the same ordering for the multipliers, with rows ordered first by the step and then by the unused row. To obtain a certificate it suffices to evaluate at
+\[
+                 h=3/5,\quad g=4/5,\quad T=2 .
+\]
+Read Table~\ref{tab:minor} by columns. Subtract the unknown count from the row count, then multiply the unused equations to weight nine. Only the determinants are reduced modulo $1009$.
+
+
+For specificity, use the right side minus the left side for each unused equation after substitution. Scan columns in order. At step $k$ exchange row $k$ with the first row at or below it having a nonzero entry in that column, then eliminate below. All 125 pivots exist. The product of the pivots is $385$ modulo $1009$, the determinant of the original selected rows in their pivot order. The calculation in \href{https://github.com/johndtuesday/Incompressible_Transversely_Isotropic_Classification_PreLean/blob/main/verification/code/sheet.py}{\texttt{code/sheet.py}} also reinserts the solved terms into the unreduced curls. The selected indices are recorded in \href{https://github.com/johndtuesday/Incompressible_Transversely_Isotropic_Classification_PreLean/blob/main/verification/checks/sheet.txt}{\texttt{checks/sheet.txt}}. No division by a multiple of the prime is made. This is a nonvanishing certificate for a rational minor. It tests no candidate solution at the sample.
+
+\begin{proof}[Proof of Lemma~\ref{lem:sheet}]
+Multiply the numerator of the selected minor by all leading block determinants, clearing denominators. The resulting polynomial in $(h,g,T)$ restricts to a nonzero real analytic function on the connected cylinder $h^2+g^2=1$, by the certificate. Its zero set has empty interior. If the differential in the lemma had rank two anywhere, a small rank-two patch would have open image in $(\phi,T)$ by the inverse function theorem. Passing locally to $(h,g,T)$ preserves that property. Choose an image point off the zero set. At its preimage all the Taylor steps are valid and the weight-nine column vector is killed by an invertible matrix. In particular $m^9=n^9=0$. Then the first coordinate $\phi$ has zero differential on the sheet at this point, a contradiction. This argument also covers points where individual elimination steps fail. It uses only finite derivatives of the solution.
+\end{proof}
